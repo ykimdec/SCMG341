@@ -1,0 +1,1312 @@
+lot,supplier,origin,processing,aroma,flavor,aftertaste,acidity,body,balance,quality
+1,Metad plc,Ethiopia,Washed / Wet,8.67,8.83,8.67,8.75,8.5,8.42,90.58
+2,Metad plc,Ethiopia,Washed / Wet,8.75,8.67,8.5,8.58,8.42,8.42,89.92
+3,Grounds for Health Admin,Guatemala,,8.42,8.5,8.42,8.42,8.33,8.42,89.75
+4,Yidnekachew Dabessa,Ethiopia,Natural / Dry,8.17,8.58,8.42,8.42,8.5,8.25,89.0
+5,Metad plc,Ethiopia,Washed / Wet,8.25,8.5,8.25,8.5,8.42,8.33,88.83
+6,Ji-Ae Ahn,Brazil,Natural / Dry,8.58,8.42,8.42,8.5,8.25,8.33,88.83
+7,Hugo Valdivia,Peru,Washed / Wet,8.42,8.5,8.33,8.5,8.25,8.25,88.75
+8,Ethiopia Commodity Exchange,Ethiopia,,8.25,8.33,8.5,8.42,8.33,8.5,88.67
+9,Ethiopia Commodity Exchange,Ethiopia,,8.67,8.67,8.58,8.42,8.33,8.42,88.42
+10,Diamond Enterprise Plc,Ethiopia,Natural / Dry,8.08,8.58,8.5,8.5,7.67,8.42,88.25
+11,Mohammed Lalo,Ethiopia,Natural / Dry,8.17,8.67,8.25,8.5,7.75,8.17,88.08
+12,CQI Q Coffee Sample Representative,United States,Washed / Wet,8.25,8.42,8.17,8.33,8.08,8.17,87.92
+13,CQI Q Coffee Sample Representative,United States,Washed / Wet,8.08,8.67,8.33,8.42,8.0,8.08,87.92
+14,Grounds for Health Admin,United States (Hawaii),,8.33,8.42,8.08,8.25,8.25,8.0,87.92
+15,Ethiopia Commodity Exchange,Ethiopia,,8.25,8.33,8.5,8.25,8.58,8.75,87.83
+16,CQI Q Coffee Sample Representative,United States,Washed / Wet,8.0,8.5,8.58,8.17,8.17,8.0,87.58
+17,Grounds for Health Admin,Indonesia,,8.33,8.25,7.83,7.75,8.5,8.42,87.42
+18,Ethiopia Commodity Exchange,Ethiopia,,8.17,8.33,8.25,8.33,8.42,8.33,87.33
+19,Yunnan Coffee Exchange,China,Washed / Wet,8.42,8.25,8.08,8.17,7.92,8.0,87.25
+20,EssenceCoffee,Ethiopia,Natural / Dry,8.17,8.17,8.0,8.17,8.08,8.33,87.25
+21,CQI Q Coffee Sample Representative,United States,Washed / Wet,8.0,8.25,8.08,8.5,8.25,8.0,87.25
+22,The Coffee Source Inc.,Costa Rica,Washed / Wet,8.08,8.25,8.0,8.17,8.0,8.33,87.17
+23,ROBERTO LICONA FRANCO,Mexico,Washed / Wet,8.17,8.25,8.17,8.0,7.83,8.17,87.17
+24,CQI Q Coffee Sample Representative,United States,Washed / Wet,8.25,8.33,8.17,8.17,7.83,8.17,87.08
+25,Ji-Ae Ahn,Ethiopia,Natural / Dry,8.42,8.17,7.92,8.17,8.33,8.0,87.08
+26,NUCOFFEE,Brazil,Natural / Dry,8.5,8.5,8.0,8.0,8.0,8.0,86.92
+27,Ethiopia Commodity Exchange,Ethiopia,,7.83,8.25,8.08,8.17,8.17,8.17,86.92
+28,Kabum Trading company,Uganda,Washed / Wet,8.42,8.17,8.17,8.17,7.83,7.92,86.83
+29,Bismarck Castro,Honduras,,8.17,8.08,8.08,8.0,8.08,8.0,86.67
+30,"Lin, Che-Hao Krude",Taiwan,Pulped natural / honey,8.0,8.0,8.0,8.25,8.0,8.17,86.58
+31,Nora Zeas,Nicaragua,,7.92,8.25,8.0,8.33,8.0,8.08,86.58
+32,Specialty Coffee-Korea,"Tanzania, United Republic Of",Natural / Dry,8.42,8.17,8.17,8.0,7.58,8.0,86.5
+33,NUCOFFEE,Brazil,Natural / Dry,8.5,8.17,8.0,7.75,8.0,8.0,86.42
+34,Francisco A Mena,Costa Rica,Washed / Wet,8.17,7.83,8.0,8.08,7.83,8.0,86.33
+35,Hider Abamecha,Ethiopia,Natural / Dry,8.0,8.08,7.92,8.0,8.08,8.08,86.25
+36,Daniel Magu,Kenya,Washed / Wet,8.08,8.0,8.0,8.25,7.92,7.92,86.25
+37,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,8.08,8.17,8.0,7.92,7.92,7.83,86.25
+38,Kona Pacific Farmers Cooperative,United States (Hawaii),,8.25,8.42,8.08,7.75,7.67,7.83,86.25
+39,Ethiopia Commodity Exchange,Ethiopia,,7.92,7.75,8.08,8.08,8.08,8.17,86.25
+40,CQI Q Coffee Sample Representative,United States,Washed / Wet,7.67,8.17,8.0,8.0,8.17,8.08,86.17
+41,ITDP International,Thailand,Washed / Wet,7.83,8.33,7.83,8.25,7.58,7.92,86.17
+42,Jacques Pereira Carneiro,Brazil,,8.17,7.92,7.92,7.75,8.33,8.0,86.17
+43,Jacques Pereira Carneiro,Brazil,,8.42,7.92,8.0,7.75,7.92,8.0,86.17
+44,"Lin, Che-Hao Krude",Taiwan,Semi-washed / Semi-pulped,8.08,8.17,7.75,8.08,7.75,7.83,86.08
+45,Jungle Estate,Kenya,Natural / Dry,8.08,8.08,8.0,8.0,7.83,8.08,86.08
+46,NUCOFFEE,Brazil,Semi-washed / Semi-pulped,8.33,8.0,8.0,8.0,7.75,8.0,86.08
+47,Great Lakes Coffee Uganda,Uganda,Semi-washed / Semi-pulped,8.08,8.08,7.83,7.92,8.08,7.92,86.0
+48,LUSSO LAB,Colombia,Washed / Wet,7.75,7.92,7.83,8.08,8.08,8.17,86.0
+49,LUSSO LAB,Kenya,Washed / Wet,7.92,8.17,7.83,8.5,7.5,7.92,86.0
+50,AFCA,Uganda,Washed / Wet,8.25,8.0,7.83,8.08,8.0,7.92,86.0
+51,Ethiopia Commodity Exchange,Ethiopia,,7.75,8.08,8.0,8.25,8.0,8.0,86.0
+52,Grounds for Health Admin,United States (Hawaii),,8.33,8.17,7.75,8.0,7.75,7.83,86.0
+53,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.92,8.08,7.92,8.08,8.08,7.83,85.92
+54,Kawacom Uganda LTD,Uganda,Natural / Dry,8.17,8.17,7.92,8.08,7.83,7.75,85.92
+55,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,8.0,8.0,8.0,8.17,7.83,8.0,85.92
+56,Gonzalo Hernandez,Panama,Washed / Wet,8.0,8.0,7.92,8.08,7.83,8.0,85.83
+57,Ibrahim Hussien Speciality Coffee Producer &Export,Ethiopia,Washed / Wet,7.83,8.08,7.92,8.08,8.0,7.92,85.83
+58,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.83,8.0,8.0,8.17,7.83,8.0,85.83
+59,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,8.0,8.0,7.83,8.33,7.83,7.83,85.83
+60,SEID DAMTEW COFFEE PLANATAION,Ethiopia,Natural / Dry,7.83,8.0,7.83,8.17,7.92,8.0,85.75
+61,Dane Loraas,Peru,Washed / Wet,8.0,8.0,8.0,8.08,7.92,7.75,85.75
+62,"Colbran Coffeelands, Ltd.",Papua New Guinea,Washed / Wet,8.33,8.42,7.83,8.33,8.0,8.25,85.75
+63,Atlantic Specialty Coffee,El Salvador,Washed / Wet,7.92,8.17,8.0,7.92,7.75,7.83,85.58
+64,LUSSO LAB,El Salvador,Semi-washed / Semi-pulped,7.83,8.0,8.0,7.75,7.92,8.17,85.58
+65,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.83,8.0,7.92,7.75,8.08,8.0,85.58
+66,EssenceCoffee,Panama,Natural / Dry,8.0,7.75,7.83,7.83,7.67,8.58,85.5
+67,EssenceCoffee,Kenya,Natural / Dry,7.92,7.92,7.83,8.08,7.83,7.92,85.5
+68,Assefa Belay Coffee Producer,Ethiopia,Natural / Dry,7.83,8.0,7.83,7.92,7.83,8.08,85.5
+69,Kyagalanyi Ltd,Uganda,Washed / Wet,8.33,7.92,7.67,7.92,7.67,7.92,85.5
+70,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,8.0,7.83,7.67,8.33,7.83,8.0,85.5
+71,Assefa Belay Coffee Producer,Ethiopia,Washed / Wet,7.75,7.83,7.83,8.17,7.92,7.83,85.42
+72,Great Lakes Coffee Uganda,Uganda,Washed / Wet,8.08,8.0,7.83,7.67,8.0,7.83,85.42
+73,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.92,7.92,7.75,7.92,7.75,7.92,85.42
+74,NUCOFFEE,Brazil,Semi-washed / Semi-pulped,8.0,8.0,8.0,7.67,7.75,8.0,85.42
+75,Grounds for Health Admin,El Salvador,,8.08,7.83,7.83,8.08,7.83,7.83,85.42
+76,Yunnan Coffee Exchange,China,Natural / Dry,8.0,8.0,8.0,7.83,7.83,7.75,85.33
+77,EssenceCoffee,Guatemala,Natural / Dry,7.83,7.75,7.83,7.67,7.83,8.58,85.33
+78,The Coffee Source Inc.,Costa Rica,Washed / Wet,7.92,8.08,8.0,7.92,8.0,8.08,85.33
+79,The Coffee Source Inc.,Costa Rica,Washed / Wet,8.0,7.58,7.58,7.67,8.08,8.5,85.33
+80,RASHID MOLEDINA & CO. (MSA) LTD.,Kenya,Washed / Wet,7.83,8.08,7.75,8.08,7.92,7.75,85.33
+81,Ibero Kenya Limited,Kenya,Washed / Wet,8.0,7.92,7.92,8.08,7.83,7.75,85.33
+82,Ethiopia Commodity Exchange,Ethiopia,,7.83,7.83,7.92,8.08,7.75,7.83,85.33
+83,Ethiopia Commodity Exchange,Ethiopia,,7.92,7.83,7.75,8.33,7.75,7.75,85.33
+84,Juan Luis Alvarado Romero,Guatemala,,8.0,7.92,7.75,8.0,7.92,7.83,85.25
+85,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,8.17,7.92,7.83,8.0,7.58,7.83,85.25
+86,Compania Colombiana Agroindustrial S.A,Colombia,Natural / Dry,7.58,8.08,7.92,7.83,8.0,7.92,85.25
+87,"Nomura Trading Co., Ltd.",Indonesia,Semi-washed / Semi-pulped,7.75,7.83,7.67,8.0,8.08,7.83,85.17
+88,The Coffee Source Inc.,Guatemala,Washed / Wet,8.25,8.0,7.67,7.92,7.75,7.67,85.17
+89,SEID DAMTEW COFFEE PLANATAION,Ethiopia,Natural / Dry,7.75,8.0,7.58,8.0,8.0,7.92,85.08
+90,CARCAFE LTDA CI,Colombia,Natural / Dry,8.17,7.83,7.58,8.08,8.0,7.75,85.08
+91,Steven Kil,Ethiopia,Natural / Dry,8.42,8.0,7.42,8.0,7.92,7.92,85.08
+92,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.58,7.83,7.83,7.92,7.83,8.17,85.08
+93,CARCAFE LTDA CI,Colombia,Natural / Dry,7.83,8.0,7.75,7.75,7.83,7.83,85.08
+94,Kona Pacific Farmers Cooperative,United States (Hawaii),,8.08,8.17,7.92,8.0,8.08,8.0,85.08
+95,Ethiopia Commodity Exchange,Ethiopia,,7.67,8.0,7.83,8.0,7.92,7.83,85.08
+96,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.5,7.92,8.25,7.83,7.92,7.75,85.08
+97,Kyagalanyi Coffee Ltd,Uganda,Washed / Wet,8.17,7.92,7.75,7.75,7.67,7.75,85.0
+98,Racafe & Cia S.C.A,Colombia,Washed / Wet,8.0,7.92,7.75,7.92,7.75,7.83,85.0
+99,Troy Quimby,Costa Rica,Washed / Wet,7.83,8.0,7.58,7.92,7.92,7.83,85.0
+100,"El Equimite, Cafetal Biodinámico",Mexico,Washed / Wet,7.83,8.0,7.83,7.75,7.67,7.83,85.0
+101,SIMON MAHINDA,Kenya,Washed / Wet,8.17,7.83,7.92,7.75,7.67,7.83,85.0
+102,RASHID MOLEDINA & CO. (MSA) LTD.,Kenya,Washed / Wet,7.75,7.83,7.75,8.08,8.0,7.75,85.0
+103,NUCOFFEE,Brazil,Natural / Dry,8.0,8.0,7.83,7.83,7.67,7.67,85.0
+104,Young Kim,Mexico,,7.92,8.17,7.75,8.08,7.42,7.83,85.0
+105,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.75,7.92,7.75,7.75,8.0,8.0,85.0
+106,Carl Walker,Guatemala,,7.83,8.08,7.67,8.0,7.75,7.67,85.0
+107,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.92,7.92,7.67,7.83,7.92,7.83,84.92
+108,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.92,7.83,7.75,7.83,7.75,8.0,84.92
+109,"Lin, Che-Hao Krude",Taiwan,Semi-washed / Semi-pulped,7.67,7.83,8.0,7.58,8.0,7.92,84.92
+110,Taylor Winch (T) Ltd,"Tanzania, United Republic Of",Washed / Wet,8.0,7.83,7.83,7.92,7.75,7.75,84.92
+111,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.75,7.92,7.83,7.75,7.75,8.0,84.92
+112,ARTEMIO ZAPATA TEJEDA,Mexico,Semi-washed / Semi-pulped,7.75,8.0,7.75,7.83,7.5,7.92,84.92
+113,NUCOFFEE,Brazil,Natural / Dry,8.0,7.92,7.75,7.75,8.0,7.75,84.92
+114,NUCOFFEE,Brazil,Natural / Dry,8.0,8.0,7.75,8.0,7.5,7.75,84.92
+115,Brian Speckman,Kenya,,8.0,7.67,7.83,8.17,7.92,7.75,84.92
+116,"Lin, Che-Hao Krude",Taiwan,Natural / Dry,7.92,7.58,7.83,7.83,7.83,7.83,84.83
+117,Kawacom Uganda LTD,Uganda,Natural / Dry,7.75,7.92,7.67,7.67,8.25,7.75,84.83
+118,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.67,7.75,7.75,7.75,7.83,8.0,84.83
+119,Ethiopia Commodity Exchange,Ethiopia,,7.75,7.92,7.83,7.92,7.75,7.67,84.83
+120,Philip Schluter,Ethiopia,,7.42,7.92,7.92,8.0,7.83,7.83,84.83
+121,Koju Matsuzawa,Thailand,Pulped natural / honey,7.75,7.75,7.75,7.75,8.0,7.75,84.75
+122,Lydiah Mwangi,Kenya,Washed / Wet,7.92,7.83,7.58,7.92,7.75,7.83,84.75
+123,CADEXSA,Honduras,Washed / Wet,7.83,7.75,8.0,7.67,7.67,7.67,84.75
+124,The Coffee Source Inc.,El Salvador,,7.75,8.0,8.0,8.33,7.67,7.92,84.75
+125,Grounds for Health Admin,Nicaragua,,7.83,7.58,7.58,7.83,7.75,7.67,84.75
+126,Consejo Salvadoreno del Cafe,El Salvador,Washed / Wet,7.83,7.83,7.5,8.0,7.83,7.67,84.67
+127,SanJava Coffee,Indonesia,Washed / Wet,7.92,7.83,7.75,7.75,7.75,7.75,84.67
+128,Koju Matsuzawa,Japan,Pulped natural / honey,7.75,7.75,7.75,7.42,8.08,7.83,84.67
+129,Rodrigo Soto,Costa Rica,Washed / Wet,8.08,7.75,7.67,7.83,7.5,7.92,84.67
+130,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.75,7.83,7.58,8.0,7.92,7.75,84.67
+131,Fabian Calderon Mora,Costa Rica,Washed / Wet,8.17,8.0,7.83,7.17,7.83,7.75,84.67
+132,EssenceCoffee,Ethiopia,Washed / Wet,8.08,7.83,7.75,7.83,7.58,7.67,84.67
+133,EssenceCoffee,Costa Rica,Other,7.67,7.58,7.75,7.75,7.67,8.58,84.67
+134,Eric Thormaehlen,Costa Rica,Washed / Wet,8.0,7.58,7.83,7.75,7.75,7.75,84.67
+135,Rob Tuttle,Costa Rica,Washed / Wet,8.08,7.83,7.75,7.83,7.92,8.0,84.67
+136,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,8.0,7.92,7.75,7.75,7.75,7.75,84.67
+137,Compania Colombiana Agroindustrial S.A,Colombia,Washed / Wet,7.75,7.83,7.75,7.83,7.75,7.83,84.67
+138,Dream Together,Kenya,Washed / Wet,7.75,7.92,7.83,8.0,7.58,7.75,84.67
+139,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,8.0,7.83,7.67,7.83,7.67,8.0,84.67
+140,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.83,7.67,8.0,7.67,7.83,84.67
+141,ORGANIZACIONES DE PRODUCTORES DE CAFE COLIMENSE,Mexico,Washed / Wet,7.83,7.58,7.67,7.92,7.92,7.83,84.67
+142,AFCA,Uganda,Washed / Wet,7.92,7.83,7.75,7.92,7.67,7.75,84.67
+143,Benjamin Schmerler,Peru,,7.67,7.83,7.75,7.75,7.92,7.83,84.67
+144,Ethiopia Commodity Exchange,Ethiopia,,7.42,7.75,7.75,8.0,8.0,7.92,84.67
+145,Jungle Estate,Kenya,Washed / Wet,7.92,7.75,7.83,7.75,7.58,7.92,84.58
+146,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.83,7.67,7.58,7.92,7.67,7.83,84.58
+147,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.92,7.83,7.58,8.0,7.83,7.67,84.58
+148,Daniel Magu,Kenya,Washed / Wet,7.83,7.83,7.83,7.75,7.58,7.83,84.58
+149,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.75,7.83,7.67,7.92,7.75,7.83,84.58
+150,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,8.0,7.92,7.67,7.58,7.58,7.67,84.58
+151,Compania Colombiana Agroindustrial S.A,Colombia,Washed / Wet,7.67,7.67,7.58,7.75,7.58,8.5,84.58
+152,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.75,7.75,7.83,7.75,7.58,8.0,84.58
+153,Taylor Winch (Coffee) Ltd.,Kenya,Washed / Wet,7.75,7.75,7.75,8.08,7.75,7.75,84.58
+154,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.67,7.83,7.83,8.0,7.58,7.92,84.58
+155,LUSSO LAB,Costa Rica,Semi-washed / Semi-pulped,7.75,7.83,7.75,8.0,7.83,7.67,84.58
+156,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.42,7.67,7.75,7.75,8.08,7.83,84.58
+157,NUCOFFEE,Brazil,Semi-washed / Semi-pulped,8.0,8.0,7.75,7.75,7.58,7.75,84.58
+158,NUCOFFEE,Brazil,Semi-washed / Semi-pulped,8.5,8.0,7.5,7.75,7.5,7.83,84.58
+159,Max Gurdian,Costa Rica,Washed / Wet,7.92,7.67,7.92,7.75,7.67,7.58,84.5
+160,ECOM Japan Limited,Uganda,Washed / Wet,7.92,7.75,7.67,7.75,7.83,7.75,84.5
+161,Yunnan Coffee Exchange,China,Washed / Wet,7.75,7.92,7.67,7.83,7.75,7.67,84.5
+162,Fabian Calderon Mora,Costa Rica,Washed / Wet,7.92,7.83,7.83,7.83,7.58,7.58,84.5
+163,Federacion Nacional de Cafeteros,Colombia,Washed / Wet,8.08,7.67,7.83,7.83,7.67,7.67,84.5
+164,Eric Wu,China,Washed / Wet,7.67,8.0,7.75,7.83,7.75,7.58,84.5
+165,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,8.17,7.83,7.67,7.83,7.67,7.83,84.5
+166,Dream Together,Kenya,Washed / Wet,7.92,7.83,7.67,8.0,7.67,7.75,84.5
+167,MARIA IMELDA USCANGA MARTINEZ,Mexico,Washed / Wet,8.0,7.92,7.42,8.08,7.5,7.67,84.5
+168,ALFREDO BOJALIL,Mexico,Washed / Wet,7.92,7.83,7.75,7.75,7.75,7.83,84.5
+169,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,8.0,7.67,8.0,7.5,7.83,84.5
+170,Daniel Friedlander,Brazil,,7.81,7.81,7.88,7.75,7.38,8.25,84.5
+171,Alexandra Katona-Carroll,Brazil,,8.17,7.67,7.75,7.75,7.67,7.75,84.5
+172,Max Gurdian,Costa Rica,Washed / Wet,7.58,7.83,7.83,8.0,7.67,7.58,84.42
+173,Aulia Arif Syahri,Indonesia,Other,7.67,7.67,7.83,7.58,7.83,7.83,84.42
+174,CARCAFE LTDA CI,Colombia,Natural / Dry,7.92,7.83,7.75,7.67,7.92,7.67,84.42
+175,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.92,7.75,7.67,7.92,7.67,7.75,84.42
+176,Kao Ming Lee,Taiwan,Washed / Wet,7.83,7.83,7.75,8.0,7.5,7.75,84.42
+177,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.92,7.92,7.5,7.83,7.5,7.92,84.42
+178,MARIA AMALIA GUADALUPE TORIELLO ELORZA,Mexico,Washed / Wet,7.75,7.92,7.75,7.67,7.83,7.67,84.42
+179,Ethiopia Commodity Exchange,Ethiopia,,7.5,7.75,7.83,7.92,7.92,7.75,84.42
+180,Lydiah Mwangi,Kenya,Washed / Wet,7.33,7.58,7.83,7.75,7.75,7.92,84.33
+181,Bismarck Castro,Honduras,,7.92,8.0,7.75,7.67,7.67,7.75,84.33
+182,Raaol Vargas,Colombia,Washed / Wet,7.58,7.75,7.5,7.83,7.67,8.5,84.33
+183,Bismarck Castro,Honduras,Washed / Wet,7.58,7.92,7.58,7.75,7.92,7.75,84.33
+184,Racafe & Cia S.C.A,Colombia,,7.67,7.67,7.75,7.83,7.75,7.83,84.33
+185,CARCAFE LTDA CI,Colombia,Natural / Dry,7.75,7.67,8.0,7.67,8.08,7.83,84.33
+186,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.75,7.58,7.33,7.83,7.58,8.08,84.33
+187,VICTOR HUGO MELCHOR CORDOVA,Mexico,Washed / Wet,8.0,7.75,7.75,7.83,7.5,7.67,84.33
+188,NUCOFFEE,Brazil,,8.17,8.0,7.5,7.75,7.5,7.67,84.33
+189,NUCOFFEE,Brazil,,8.0,8.0,7.5,7.5,7.67,7.75,84.33
+190,Benjamin Schmerler,Ethiopia,,7.75,7.75,7.92,7.75,7.5,7.92,84.33
+191,The Coffee Source Inc.,Guatemala,,7.5,7.67,7.75,7.67,7.92,7.92,84.33
+192,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,7.92,7.75,7.75,7.67,7.67,7.83,84.25
+193,Koju Matsuzawa,Thailand,Natural / Dry,7.83,7.75,7.75,7.42,7.83,7.67,84.25
+194,CARCAFE LTDA CI,Colombia,Natural / Dry,7.83,7.58,7.75,7.58,7.67,8.0,84.25
+195,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.75,7.75,7.58,7.92,7.75,7.75,84.25
+196,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.75,7.92,7.5,8.08,7.58,7.67,84.25
+197,Yunnan Coffee Exchange,China,Natural / Dry,7.83,7.83,7.58,7.75,7.75,7.75,84.25
+198,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.67,7.67,7.75,7.75,7.67,7.92,84.25
+199,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.83,7.67,7.75,7.58,7.92,7.75,84.25
+200,Federacion Nacional de Cafeteros,Colombia,Washed / Wet,7.83,7.75,7.83,7.58,7.67,7.75,84.25
+201,CARCAFE LTDA CI,Colombia,Natural / Dry,7.42,7.67,7.83,7.75,7.92,7.83,84.25
+202,Tembo Coffee Company Ltd,"Tanzania, United Republic Of",Washed / Wet,7.83,7.67,7.75,7.83,7.67,7.67,84.25
+203,Taylor Winch (T) Ltd,"Tanzania, United Republic Of",Washed / Wet,7.83,7.75,7.75,7.75,7.67,7.75,84.25
+204,Juan Luis Alvarado Romero,Guatemala,Other,7.83,7.83,7.5,7.92,7.58,7.75,84.25
+205,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.58,7.5,7.75,7.83,7.92,7.83,84.25
+206,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.33,7.92,7.92,7.92,7.92,8.08,84.25
+207,JESUS SALAZAR VELASCO,Mexico,Semi-washed / Semi-pulped,7.83,7.92,7.67,7.83,7.5,7.75,84.25
+208,MANUEL HERRERA JUAREZ,Mexico,Washed / Wet,7.83,7.83,7.75,7.67,7.83,7.58,84.25
+209,ALFREDO BOJALIL,Mexico,Washed / Wet,7.83,7.92,7.67,7.75,7.5,7.75,84.25
+210,AFCA,Uganda,Natural / Dry,8.17,7.75,7.58,7.67,7.83,7.58,84.25
+211,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.75,7.83,7.58,7.83,7.67,7.75,84.17
+212,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.83,7.75,7.58,7.67,7.75,7.83,84.17
+213,Wayner Jimenez,Costa Rica,Washed / Wet,7.92,7.75,7.67,7.67,7.5,7.67,84.17
+214,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.75,7.75,7.58,8.0,7.67,7.83,84.17
+215,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.75,7.92,7.58,7.92,7.67,7.67,84.17
+216,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.58,7.83,7.58,7.83,7.83,7.67,84.17
+217,Racafe & Cia S.C.A,Colombia,Washed / Wet,8.0,7.5,7.5,7.67,8.0,7.83,84.17
+218,COOPERATIVA EL GORRION R.L,Nicaragua,Natural / Dry,7.67,7.83,7.83,7.5,7.67,7.83,84.17
+219,Cafebras,Brazil,Natural / Dry,7.67,7.75,7.75,7.67,7.83,7.75,84.17
+220,"CECA,S.A.",Costa Rica,Washed / Wet,7.67,7.75,7.67,7.75,7.5,8.0,84.17
+221,Asefa Dukamo Keroma,Ethiopia,Natural / Dry,7.5,7.92,7.58,7.83,7.75,7.83,84.17
+222,Selian Coffee Estate,"Tanzania, United Republic Of",Washed / Wet,7.92,7.75,7.75,7.75,7.75,7.58,84.17
+223,Olam Agro Colombia,Colombia,Washed / Wet,7.67,7.5,7.67,7.42,7.83,8.58,84.17
+224,Chris Finch,Guatemala,Washed / Wet,7.67,7.75,7.67,7.75,7.75,7.75,84.17
+225,ITOCHU Corporation,Kenya,Washed / Wet,7.58,7.75,7.75,7.75,7.75,7.83,84.17
+226,Owen Carver,Brazil,Natural / Dry,7.58,7.83,7.75,7.67,7.67,8.0,84.17
+227,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.92,7.75,7.67,7.67,7.83,7.92,84.17
+228,Atlantic Specialty Coffee,El Salvador,Natural / Dry,8.42,8.08,7.5,7.17,7.58,8.17,84.17
+229,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.75,7.75,7.75,7.75,7.83,7.75,84.17
+230,Juan Luis Alvarado Romero,Guatemala,Natural / Dry,7.83,7.5,7.5,8.0,7.83,7.83,84.17
+231,AFCA,Uganda,Washed / Wet,7.83,7.75,7.5,7.83,7.83,7.75,84.17
+232,PT.ROYAL PACIFIC INDAH INTERNATIONAL,Indonesia,Natural / Dry,7.81,7.88,7.56,7.75,7.63,7.75,84.13
+233,CARCAFE LTDA CI,Colombia,Washed / Wet,7.83,7.5,7.42,7.5,7.83,8.5,84.08
+234,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,7.58,7.67,7.67,7.67,7.75,7.83,84.08
+235,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,8.0,7.75,7.5,7.58,7.92,7.67,84.08
+236,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.92,7.75,7.67,7.75,7.67,7.67,84.08
+237,LUSSO LAB,Guatemala,Washed / Wet,7.58,7.75,7.67,8.0,7.75,7.67,84.08
+238,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.83,7.75,7.83,7.83,7.42,8.08,84.08
+239,ANDRES MARTINEZ LEON,Mexico,Washed / Wet,7.67,7.75,7.67,7.75,7.67,7.75,84.08
+240,Steven Kil,Ethiopia,Natural / Dry,7.92,7.92,7.83,8.0,7.92,7.92,84.08
+241,Amanda Powers,Costa Rica,Washed / Wet,7.58,7.75,7.67,7.75,7.83,7.75,84.0
+242,Kyagalanyi Coffee Ltd,Ethiopia,Natural / Dry,7.83,7.75,7.67,7.75,7.33,7.75,84.0
+243,Bismarck Castro,Honduras,Washed / Wet,7.42,7.83,7.75,7.92,7.75,7.58,84.0
+244,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.83,7.58,7.92,7.75,7.67,84.0
+245,Olam Agro Colombia,Colombia,Washed / Wet,7.67,7.67,7.83,7.58,7.58,7.83,84.0
+246,Juan Luis Alvarado Romero,Guatemala,Natural / Dry,7.92,7.67,7.42,7.92,7.75,7.83,84.0
+247,Juan Luis Alvarado Romero,Guatemala,Other,7.75,7.83,7.5,7.83,7.58,7.67,84.0
+248,Olam Agro Colombia,Colombia,Washed / Wet,7.67,7.75,7.67,7.67,7.67,7.75,84.0
+249,Compania Colombiana Agroindustrial S.A,Colombia,Natural / Dry,7.58,7.42,7.75,7.92,7.75,7.92,84.0
+250,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.67,7.67,7.5,7.5,7.67,7.67,84.0
+251,LUSSO LAB,Ethiopia,Natural / Dry,7.75,7.75,7.5,7.58,7.67,7.92,84.0
+252,Ipanema Coffees,Brazil,Natural / Dry,7.58,7.83,7.67,7.25,8.0,7.75,84.0
+253,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.67,7.83,7.67,7.75,7.67,7.75,84.0
+254,Ibero Kenya Limited,Kenya,Washed / Wet,7.67,7.83,7.5,7.75,7.92,7.67,84.0
+255,Doi Tung Development Project,Thailand,Washed / Wet,7.92,8.17,8.17,8.42,8.08,8.17,84.0
+256,Taylor Winch (Coffee) Ltd.,Kenya,Washed / Wet,7.67,7.75,7.67,7.75,7.83,7.67,84.0
+257,AFCA,Uganda,Washed / Wet,7.92,7.75,7.58,7.67,7.67,7.83,84.0
+258,Doi Tung Development Project,Thailand,,7.58,7.75,7.58,7.75,7.58,7.75,84.0
+259,Ipanema Coffees,Brazil,Natural / Dry,7.5,7.75,7.58,7.5,7.58,7.5,83.92
+260,CAFES TOMARI SA DE CV,Mexico,Washed / Wet,7.83,7.83,7.58,7.92,7.42,7.5,83.92
+261,Sarawut Premjit,Thailand,Natural / Dry,7.67,7.75,7.5,7.67,7.67,7.83,83.92
+262,Ipanema Coffees,Brazil,Natural / Dry,7.58,7.67,7.67,7.75,7.58,7.83,83.92
+263,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,7.83,7.75,7.83,7.75,7.83,7.75,83.92
+264,CARCAFE LTDA CI,Colombia,,7.75,7.67,7.5,7.75,7.83,7.75,83.92
+265,ALMACAFE,Colombia,,7.75,7.58,7.5,7.83,7.75,7.92,83.92
+266,CQI Taiwan ICP CQI,Taiwan,Natural / Dry,7.75,7.75,7.58,7.75,7.75,7.67,83.92
+267,Federacion Nacional de Cafeteros,Colombia,Washed / Wet,7.92,7.67,7.5,7.83,7.58,7.67,83.92
+268,Federacion Nacional de Cafeteros,Colombia,Washed / Wet,7.83,7.75,7.58,7.58,7.75,7.75,83.92
+269,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.75,7.58,7.67,7.83,7.83,7.67,83.92
+270,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,8.0,7.92,7.92,7.92,7.67,7.33,83.92
+271,Compania Colombiana Agroindustrial S.A,Colombia,Natural / Dry,7.67,7.83,7.67,7.75,7.67,7.83,83.92
+272,OSCAR ORTEGA CARBALLO,Mexico,Washed / Wet,7.67,7.75,7.58,7.67,7.75,7.83,83.92
+273,ALFREDO BOJALIL,Mexico,Washed / Wet,7.5,7.67,7.58,7.83,7.75,7.75,83.92
+274,ORGANIZACIONES DE PRODUCTORES DE CAFE COLIMENSE,Mexico,Washed / Wet,7.75,7.92,7.83,7.92,7.75,7.67,83.92
+275,CARCAFE LTDA CI,Colombia,Washed / Wet,7.92,7.58,7.5,7.83,7.58,7.67,83.83
+276,Racafe & Cia S.C.A,Colombia,,7.83,7.67,7.5,7.75,7.75,7.75,83.83
+277,"CECA, S.A.",Costa Rica,Washed / Wet,7.67,7.67,7.75,7.67,7.5,7.75,83.83
+278,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.75,7.75,7.5,7.75,7.83,7.58,83.83
+279,CQI Taiwan ICP CQI,Taiwan,,7.75,7.67,7.5,7.75,7.75,7.67,83.83
+280,Ipanema Coffees,Brazil,Natural / Dry,7.25,7.58,7.42,8.0,7.75,7.83,83.83
+281,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,7.67,7.75,7.67,7.75,7.42,7.75,83.83
+282,yasmin Cofffee Plantation Plc,Ethiopia,Natural / Dry,7.75,7.75,7.67,7.67,7.58,7.67,83.83
+283,Ipanema Coffees,Brazil,Semi-washed / Semi-pulped,7.67,7.67,7.58,7.5,7.83,8.17,83.83
+284,Eric Thormaehlen,Costa Rica,Washed / Wet,7.83,7.42,7.5,7.83,7.75,7.83,83.83
+285,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.58,7.83,7.33,8.0,7.58,7.75,83.83
+286,Ipanema Coffees,Brazil,Natural / Dry,7.92,7.5,7.33,7.67,8.17,7.5,83.83
+287,Garet Alban,Ecuador,Natural / Dry,7.5,7.67,7.58,7.75,7.83,7.83,83.83
+288,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.67,7.58,7.58,7.83,7.58,7.67,83.83
+289,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.83,7.5,7.83,7.83,7.67,83.83
+290,FILEMON MENDOZA CAMPOS,Mexico,Natural / Dry,7.67,8.0,7.67,7.42,7.67,7.5,83.83
+291,ALFREDO BOJALIL,Mexico,Natural / Dry,7.67,7.58,7.5,7.75,7.75,7.75,83.83
+292,Jacques Pereira Carneiro,Brazil,Semi-washed / Semi-pulped,7.83,7.83,7.58,7.67,7.5,7.58,83.83
+293,Doi Chaang Coffee Company,Thailand,,7.75,7.75,7.58,8.0,7.67,7.58,83.83
+294,Doi Tung Development Project,Thailand,,7.5,7.83,7.58,7.58,7.75,7.83,83.83
+295,Ethiopia Commodity Exchange,Ethiopia,,7.58,7.83,7.58,8.0,7.83,7.5,83.83
+296,Kennedy Macharia,Kenya,Washed / Wet,7.75,7.58,7.5,7.58,7.75,7.75,83.75
+297,Ipanema Coffees,Brazil,Natural / Dry,7.67,7.67,7.58,7.75,7.67,7.67,83.75
+298,CARCAFE LTDA CI,Colombia,Washed / Wet,7.83,7.83,7.58,7.58,7.58,7.58,83.75
+299,"Lin, Che-Hao Krude",Taiwan,Natural / Dry,7.67,7.67,7.58,7.58,7.67,7.83,83.75
+300,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.92,7.75,7.5,7.67,7.75,7.5,83.75
+301,Yunnan Coffee Exchange,China,Washed / Wet,7.83,7.75,7.67,7.5,7.58,7.67,83.75
+302,CARCAFE LTDA CI,Colombia,Natural / Dry,7.75,7.67,7.5,7.67,7.58,7.83,83.75
+303,Nile Highland Arabica Coffee Farmers,Uganda,Natural / Dry,8.0,7.92,7.58,7.75,7.33,7.5,83.75
+304,German Negron,United States (Puerto Rico),Washed / Wet,7.83,7.83,7.83,7.67,8.0,8.17,83.75
+305,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.67,7.67,7.67,7.92,7.5,7.67,83.75
+306,Olam Agro Colombia,Colombia,Washed / Wet,7.67,7.42,7.42,7.42,8.0,8.33,83.75
+307,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.58,7.67,7.75,7.67,7.67,7.67,83.75
+308,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.75,7.67,7.75,7.58,7.42,8.0,83.75
+309,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.25,7.42,7.67,7.58,7.83,8.25,83.75
+310,SAUL M. HERNANDEZ RAMIREZ,Mexico,Natural / Dry,7.83,7.58,7.58,7.5,7.75,7.67,83.75
+311,The Coffee Source Inc.,Guatemala,Washed / Wet,7.67,7.58,7.58,7.67,7.75,7.75,83.75
+312,CARCAFE LTDA CI,Colombia,,7.83,7.83,7.58,7.33,7.42,7.67,83.75
+313,Exportadora de Cafe Condor S.A,Colombia,,7.75,7.67,7.25,7.25,7.58,8.5,83.75
+314,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.83,7.67,7.75,7.67,7.58,7.5,83.75
+315,Ipanema Coffees,Brazil,Natural / Dry,7.67,7.83,7.5,7.67,7.67,7.5,83.67
+316,Kennedy Macharia,Kenya,Washed / Wet,8.08,7.67,7.67,7.58,7.25,7.67,83.67
+317,Bismarck Castro,Honduras,Washed / Wet,7.5,7.5,7.67,7.67,8.0,8.0,83.67
+318,"COMERCIAL INTERNACIONAL EXPORTADORA, S.A.",Nicaragua,Washed / Wet,7.67,7.75,7.67,7.67,7.83,7.58,83.67
+319,Ipanema Coffees,Brazil,Natural / Dry,7.58,7.75,7.58,7.75,7.58,7.58,83.67
+320,"Lin, Che-Hao Krude",Taiwan,Natural / Dry,7.5,7.67,7.33,7.92,7.83,7.67,83.67
+321,"CECA, S.A.",Costa Rica,,7.33,7.67,7.67,7.5,7.67,7.5,83.67
+322,Doi Tung Development Project,Thailand,Washed / Wet,7.5,7.75,7.58,7.83,7.67,7.58,83.67
+323,Rob Stephen,Colombia,Washed / Wet,7.5,7.75,7.5,7.75,7.67,7.67,83.67
+324,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,8.0,7.5,7.33,8.0,8.0,8.0,83.67
+325,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.83,7.75,7.67,7.58,7.58,7.67,83.67
+326,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.67,7.67,7.67,7.67,7.33,7.75,83.67
+327,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.67,7.42,7.67,8.0,7.75,83.67
+328,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.83,7.67,7.33,7.67,7.67,7.83,83.67
+329,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.75,7.75,7.58,7.83,7.17,7.75,83.67
+330,The Coffee Source Inc.,Guatemala,Natural / Dry,8.17,8.17,7.83,7.67,8.08,7.75,83.67
+331,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,8.17,7.5,7.42,7.58,7.83,83.67
+332,JUAN LUIS ORTEGA CARBALLO,Mexico,Washed / Wet,7.67,7.5,7.5,7.33,7.83,8.25,83.67
+333,EKAI International Company Ltd.,Indonesia,Washed / Wet,8.17,7.67,7.58,7.58,7.42,7.67,83.67
+334,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.5,7.33,8.0,7.67,7.67,83.67
+335,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.75,8.0,7.92,8.08,7.75,8.0,83.67
+336,Ipanema Coffees,Brazil,Natural / Dry,7.58,7.67,7.58,7.58,7.67,7.58,83.58
+337,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.75,7.75,7.5,7.83,7.58,7.58,83.58
+338,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.75,7.75,7.58,7.58,7.67,7.58,83.58
+339,Yunnan Coffee Exchange,China,Washed / Wet,7.67,7.58,7.58,7.58,7.67,7.75,83.58
+340,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.67,7.75,7.58,7.67,7.75,7.58,83.58
+341,ANDREAS KUSSMAUL,Mexico,Washed / Wet,7.75,7.75,7.58,7.58,7.5,7.67,83.58
+342,EssenceCoffee,Ethiopia,Washed / Wet,7.75,7.67,7.58,7.67,7.5,7.67,83.58
+343,Bulamburi coffee farmers association,Uganda,Washed / Wet,7.67,7.67,7.42,7.75,7.75,7.67,83.58
+344,Compania Colombiana Agroindustrial S.A,Colombia,Natural / Dry,7.67,7.58,7.67,7.67,7.67,7.67,83.58
+345,Compania Colombiana Agroindustrial S.A,Colombia,Washed / Wet,7.67,7.58,7.67,7.58,7.67,7.75,83.58
+346,Compania Colombiana Agroindustrial S.A,Colombia,Washed / Wet,7.75,7.58,7.5,7.58,7.75,7.83,83.58
+347,CQI Taiwan ICP CQI,Taiwan,Other,7.75,7.75,7.75,7.75,7.5,7.58,83.58
+348,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.67,7.67,7.58,7.67,7.75,7.58,83.58
+349,ALFREDO BOJALIL,Mexico,Washed / Wet,7.83,7.67,7.58,7.58,7.67,7.58,83.58
+350,CARCAFE LTDA CI,Colombia,Natural / Dry,7.67,7.58,7.58,7.58,7.67,7.75,83.58
+351,NUCOFFEE,Brazil,Semi-washed / Semi-pulped,7.83,7.75,7.5,7.75,7.5,7.58,83.58
+352,CARCAFE LTDA CI,Colombia,Washed / Wet,7.75,7.58,7.58,7.75,7.75,7.5,83.5
+353,CQI Taiwan ICP CQI,Taiwan,,7.58,7.58,7.17,7.17,7.0,7.0,83.5
+354,"CECA, S.A.",Costa Rica,Washed / Wet,7.92,7.42,7.5,7.67,7.5,7.67,83.5
+355,CARCAFE LTDA CI,Colombia,Natural / Dry,7.75,7.58,7.58,7.5,7.75,7.75,83.5
+356,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.75,7.5,7.83,7.58,7.58,83.5
+357,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.58,7.58,7.58,7.58,7.75,7.67,83.5
+358,Damari Absalome,"Tanzania, United Republic Of",Washed / Wet,7.75,7.67,7.58,7.67,7.67,7.58,83.5
+359,Aulia Arif Syahri,Indonesia,Semi-washed / Semi-pulped,7.25,7.67,7.58,7.92,7.83,7.58,83.5
+360,Debesa Agro Industry Plc,Ethiopia,Natural / Dry,7.67,7.75,7.5,7.58,7.75,7.67,83.5
+361,Federacion Nacional de Cafeteros,Colombia,Washed / Wet,7.67,7.42,7.67,7.83,7.58,7.67,83.5
+362,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,8.0,7.58,7.25,7.58,7.92,7.58,83.5
+363,The Coffee Source Inc.,Guatemala,Washed / Wet,7.58,7.75,7.5,7.83,7.42,7.67,83.5
+364,Compania Colombiana Agroindustrial S.A,Colombia,Washed / Wet,7.75,7.58,7.33,7.5,7.83,7.83,83.5
+365,,Honduras,Natural / Dry,7.67,7.5,7.67,7.5,7.67,7.67,83.5
+366,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.58,7.75,7.42,7.67,7.75,7.67,83.5
+367,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.58,7.67,7.58,7.75,7.58,7.75,83.5
+368,MANUEL HERRERA JUAREZ,Mexico,Natural / Dry,7.83,7.58,7.25,7.5,7.5,7.42,83.5
+369,MIGUEL CORTES MORENO,Mexico,Semi-washed / Semi-pulped,7.67,7.75,7.67,7.75,7.58,7.5,83.5
+370,GABRIEL BERNARDO RIVAS ROSS,Mexico,Washed / Wet,7.75,7.67,7.67,7.75,7.33,7.5,83.5
+371,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.83,7.5,7.5,8.0,7.67,7.5,83.5
+372,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.67,7.58,7.58,7.67,7.67,7.67,83.5
+373,Felipe Isaza,Guatemala,Washed / Wet,7.5,7.5,7.75,7.5,8.0,7.67,83.5
+374,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.5,7.67,7.58,7.92,7.58,7.67,83.5
+375,Specialty Coffee Association of Indonesia,Indonesia,,7.83,7.58,7.58,7.58,7.75,7.58,83.5
+376,CARCAFE LTDA CI,Colombia,Washed / Wet,7.5,7.58,7.58,7.5,7.75,7.83,83.42
+377,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.75,7.5,7.58,7.58,7.67,83.42
+378,CARCAFE LTDA CI,Colombia,Washed / Wet,7.67,7.67,7.5,7.67,7.67,7.58,83.42
+379,"CECA, S.A.",Costa Rica,Washed / Wet,7.58,7.5,7.42,7.92,7.5,7.67,83.42
+380,CQI Taiwan ICP CQI,Taiwan,,7.67,7.67,7.0,7.08,7.0,7.0,83.42
+381,Bugisu Cooperative Union,Uganda,Washed / Wet,7.58,7.75,7.33,7.75,7.67,7.58,83.42
+382,Koju Matsuzawa,Thailand,Washed / Wet,7.5,7.58,7.75,7.5,7.75,7.67,83.42
+383,Consejo Salvadoreno del Cafe,El Salvador,Washed / Wet,7.58,7.5,7.75,7.58,7.75,7.67,83.42
+384,CARCAFE LTDA CI,Colombia,Natural / Dry,7.58,7.67,7.58,7.67,7.58,7.67,83.42
+385,BOURBON SPECIALTY COFFEES,Brazil,Semi-washed / Semi-pulped,7.33,7.83,7.75,7.5,7.42,7.83,83.42
+386,Ngila Estate Ltd,"Tanzania, United Republic Of",Washed / Wet,7.75,7.67,7.58,7.67,7.58,7.58,83.42
+387,Compania Colombiana Agroindustrial S.A,Colombia,Washed / Wet,7.58,7.58,7.25,7.75,7.75,8.58,83.42
+388,Juan Luis Alvarado Romero,Guatemala,Natural / Dry,7.75,7.83,7.33,7.83,7.5,7.67,83.42
+389,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.75,7.5,7.83,7.58,7.5,83.42
+390,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.5,7.75,7.42,7.75,7.75,83.42
+391,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.42,7.75,7.67,7.58,7.67,7.67,83.42
+392,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.5,7.75,7.58,7.5,7.67,7.75,83.42
+393,Federación Nacional de Cafeteros,Colombia,,7.58,7.58,7.58,7.67,7.75,7.67,83.42
+394,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.5,7.92,7.42,7.67,7.83,7.58,83.42
+395,Doi Tung Development Project,Thailand,,7.58,7.25,7.5,7.92,7.92,7.42,83.42
+396,Grounds for Health Admin,Mexico,,7.25,7.88,7.38,7.63,7.5,8.75,83.38
+397,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.75,7.5,7.75,7.58,7.58,7.58,83.33
+398,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.67,7.58,7.58,7.42,7.67,7.75,83.33
+399,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.83,7.58,7.58,7.58,7.5,7.58,83.33
+400,Ipanema Coffees,Brazil,Semi-washed / Semi-pulped,7.5,7.83,7.33,7.58,7.58,7.92,83.33
+401,ANDREAS KUSSMAUL,Mexico,Washed / Wet,7.75,7.75,7.5,7.67,7.5,7.58,83.33
+402,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.67,7.75,7.42,7.83,7.83,7.42,83.33
+403,AFCA,"Tanzania, United Republic Of",Semi-washed / Semi-pulped,7.75,7.58,7.67,7.58,7.58,7.58,83.33
+404,J.ANDRADE,Mexico,Washed / Wet,7.67,7.67,7.58,7.67,7.5,7.58,83.33
+405,The Coffee Source Inc.,Costa Rica,Washed / Wet,7.67,7.67,7.42,7.67,7.67,7.67,83.33
+406,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.83,7.58,7.83,7.67,7.92,8.0,83.33
+407,Eric Thormaehlen,Costa Rica,Washed / Wet,7.5,7.67,7.67,7.5,7.83,7.17,83.33
+408,Dane Loraas,Peru,Washed / Wet,7.83,7.75,7.58,7.83,7.92,7.58,83.33
+409,ITIAH COFFEE LLC,Haiti,Washed / Wet,7.58,7.5,7.67,7.5,7.83,7.42,83.33
+410,CARCAFE LTDA CI,Colombia,Natural / Dry,7.67,7.67,7.5,7.67,7.92,7.42,83.33
+411,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.83,7.67,7.17,7.67,7.67,7.67,83.33
+412,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.92,7.5,7.58,7.83,7.67,7.67,83.33
+413,Steven Kil,Burundi,Washed / Wet,7.75,7.67,7.33,7.5,7.5,7.75,83.33
+414,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.5,7.67,7.67,7.58,7.67,7.58,83.33
+415,Kona Pacific Farmers Cooperative,United States (Hawaii),,8.08,7.83,7.83,7.75,7.67,7.58,83.33
+416,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.58,7.67,7.58,7.5,7.83,7.67,83.33
+417,CAFE DE DON BALBINO S.C. DE R.L. DE C.V.,Mexico,Washed / Wet,7.67,7.83,7.42,7.83,7.33,7.5,83.25
+418,Troy Quimby,Costa Rica,Pulped natural / honey,7.5,7.5,7.83,7.5,7.67,7.67,83.25
+419,Rodrigo Soto,Costa Rica,Washed / Wet,7.83,7.5,7.42,7.67,7.5,7.67,83.25
+420,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.58,7.42,7.83,7.67,7.58,83.25
+421,Kawacom Uganda LTD,Uganda,Washed / Wet,7.5,7.67,7.67,7.42,7.67,7.67,83.25
+422,BOURBON SPECIALTY COFFEES,Brazil,,7.58,7.67,7.42,7.5,7.67,7.42,83.25
+423,CARCAFE LTDA CI,Colombia,Natural / Dry,7.58,7.67,7.67,7.17,7.75,7.83,83.25
+424,PRODUCTOS Y SERVICIOS CHILINDRON S.A. DE C.V.,Mexico,Natural / Dry,7.83,7.75,7.5,7.58,7.58,7.58,83.25
+425,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,7.67,7.5,7.5,7.5,7.67,7.83,83.25
+426,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,7.92,7.83,7.75,7.58,7.5,7.33,83.25
+427,Compania Colombiana Agroindustrial S.A,Colombia,Natural / Dry,7.58,7.58,7.5,7.58,7.58,7.75,83.25
+428,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.67,7.58,7.67,7.67,7.5,83.25
+429,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.83,7.5,7.67,7.33,7.67,7.67,83.25
+430,CALIXTO GUILLEN VAZQUEZ,Mexico,Washed / Wet,7.58,7.75,7.5,7.5,7.58,7.58,83.25
+431,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.58,7.75,7.83,8.0,8.08,7.67,83.25
+432,ERNESTO RODRIGUEZ LUNA,Mexico,Washed / Wet,7.75,7.58,7.58,7.58,7.5,7.58,83.25
+433,MODESTO LANDEROS FLORES,Mexico,Washed / Wet,7.75,7.75,7.42,7.92,7.33,7.5,83.25
+434,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.83,7.58,7.08,7.83,7.42,8.08,83.25
+435,NUCOFFEE,Brazil,Semi-washed / Semi-pulped,7.75,7.67,7.5,7.58,7.58,7.58,83.25
+436,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.67,7.58,7.58,7.42,7.83,7.58,83.25
+437,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.67,7.67,7.5,7.5,7.58,7.67,83.25
+438,Exportadora de Cafe Condor S.A,Colombia,,7.92,7.75,7.25,7.42,7.83,7.58,83.25
+439,Exportadora de Cafe Condor S.A,Colombia,,8.0,7.67,7.67,7.25,7.67,7.5,83.25
+440,Exportadora de Cafe Condor S.A,Colombia,,7.92,7.75,7.5,7.42,7.42,7.67,83.25
+441,Ipanema Coffees,Brazil,Natural / Dry,7.67,7.42,7.5,7.58,7.67,7.58,83.17
+442,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.58,7.58,7.33,7.67,7.75,7.58,83.17
+443,Taylor Winch (T) Ltd,"Tanzania, United Republic Of",Washed / Wet,7.67,7.58,7.42,7.67,7.67,7.58,83.17
+444,ANDREA BERNAL,Peru,,7.92,7.5,7.5,7.58,7.67,7.5,83.17
+445,"Sunvirtue Co., Ltd.",Vietnam,Natural / Dry,7.58,7.42,7.08,7.33,7.58,8.58,83.17
+446,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.75,7.42,7.75,7.58,7.5,83.17
+447,CADEXSA,Honduras,Washed / Wet,7.67,7.67,7.5,7.67,7.5,7.67,83.17
+448,Yunnan Coffee Exchange,China,Washed / Wet,7.5,7.67,7.33,7.67,7.67,7.67,83.17
+449,Yunnan Coffee Exchange,China,Washed / Wet,7.67,7.67,7.5,7.67,7.42,7.58,83.17
+450,Consejo Salvadoreno del Cafe,El Salvador,Washed / Wet,7.5,7.5,7.33,7.67,8.0,7.67,83.17
+451,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.75,7.5,7.83,7.58,7.5,83.17
+452,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.92,7.67,7.42,7.75,7.5,7.5,83.17
+453,Taylor Winch (Coffee) Ltd.,Kenya,Washed / Wet,7.83,7.75,7.67,7.75,7.83,8.5,83.17
+454,Doi Tung Development Project,Thailand,Washed / Wet,7.67,7.58,7.58,7.75,7.42,7.67,83.17
+455,Tutunze Kahawa Ltd,"Tanzania, United Republic Of",Washed / Wet,7.58,7.67,7.67,7.58,7.42,7.58,83.17
+456,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.58,7.5,7.5,7.67,7.5,7.67,83.17
+457,Kabum Trading company,Uganda,Washed / Wet,8.0,7.67,7.5,7.42,7.33,7.58,83.17
+458,Cafe Politico,Colombia,Washed / Wet,7.58,7.75,7.5,7.58,7.58,7.58,83.17
+459,Mayra Yessenia Torres,Honduras,Natural / Dry,7.5,7.5,7.5,7.67,7.67,7.67,83.17
+460,,Honduras,Natural / Dry,7.67,7.67,7.5,7.67,7.5,7.67,83.17
+461,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.33,7.83,7.17,8.17,7.33,7.67,83.17
+462,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.5,7.5,7.58,7.42,7.92,7.67,83.17
+463,Balam Hinyula,"Tanzania, United Republic Of",Washed / Wet,7.58,7.5,7.58,7.75,7.58,7.58,83.17
+464,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.83,7.33,7.67,7.5,7.67,83.17
+465,NESTOR MENDEZ GOMEZ,Mexico,Washed / Wet,7.75,7.58,7.58,7.58,7.5,7.42,83.17
+466,SAUL M. HERNANDEZ RAMIREZ,Mexico,Washed / Wet,7.75,7.67,7.58,7.5,7.42,7.58,83.17
+467,SAUL M. HERNANDEZ RAMIREZ,Mexico,Washed / Wet,7.58,7.75,7.42,7.67,7.5,7.58,83.17
+468,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.67,7.5,7.5,7.5,7.58,8.17,83.17
+469,FERNANDO MENDOZA APARICIO,Mexico,Washed / Wet,7.75,7.5,7.42,7.75,7.58,7.58,83.17
+470,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.58,7.67,7.5,7.58,7.67,7.67,83.17
+471,ALFREDO BOJALIL,Mexico,Washed / Wet,7.5,7.75,7.58,7.58,7.67,7.5,83.17
+472,NUCOFFEE,Brazil,Natural / Dry,7.75,7.67,7.58,7.5,7.58,7.58,83.17
+473,NUCOFFEE,Brazil,Natural / Dry,7.92,7.58,7.5,7.58,7.42,7.5,83.17
+474,Felipe Isaza,Guatemala,Washed / Wet,7.75,7.5,7.67,7.5,7.92,8.0,83.17
+475,NUCOFFEE,Brazil,Semi-washed / Semi-pulped,7.75,7.5,7.58,7.5,7.75,7.5,83.17
+476,NUCOFFEE,Brazil,,7.58,7.75,7.67,7.5,7.67,7.58,83.17
+477,The Coffee Source Inc.,El Salvador,,7.42,7.83,8.17,8.08,7.17,7.58,83.17
+478,Ethiopia Commodity Exchange,Ethiopia,,7.75,8.0,7.67,8.08,7.83,7.92,83.17
+479,CARCAFE LTDA CI,Colombia,Washed / Wet,7.58,7.67,7.33,7.67,7.75,7.58,83.08
+480,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.75,7.5,7.5,7.42,8.0,7.75,83.08
+481,Ipanema Coffees,Brazil,Pulped natural / honey,7.58,7.58,7.58,7.5,7.67,7.58,83.08
+482,Ipanema Coffees,Brazil,Natural / Dry,7.33,7.67,7.67,7.33,7.75,7.42,83.08
+483,"Lin, Che-Hao Krude",Taiwan,Natural / Dry,7.83,7.92,7.5,7.83,7.67,7.25,83.08
+484,BOURBON SPECIALTY COFFEES,Brazil,Natural / Dry,7.42,7.67,7.58,7.5,7.75,7.67,83.08
+485,Ipanema Coffees,Brazil,Washed / Wet,7.58,7.83,7.67,7.42,7.42,7.5,83.08
+486,Eric Thormaehlen,Costa Rica,Washed / Wet,7.83,7.33,7.5,7.67,7.58,7.67,83.08
+487,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.33,7.75,7.58,7.33,7.83,7.67,83.08
+488,CQI Taiwan ICP CQI,Taiwan,Other,7.75,7.75,7.5,7.5,7.5,7.5,83.08
+489,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.83,7.83,7.33,7.17,7.75,7.67,83.08
+490,MARIA LUISA DEL CARMEN ROJAS NARVAEZ,Mexico,Washed / Wet,7.75,7.67,7.42,7.75,7.5,7.5,83.08
+491,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.67,7.58,7.5,7.67,7.92,8.0,83.08
+492,Kona Pacific Farmers Cooperative,United States (Hawaii),Washed / Wet,7.33,7.58,7.58,7.92,7.67,7.58,83.08
+493,Racafe & Cia S.C.A,Colombia,,7.33,7.33,7.33,7.58,7.25,8.08,83.08
+494,Exportadora de Cafe Condor S.A,Colombia,,7.83,7.75,7.33,7.25,7.42,7.92,83.08
+495,Specialty Coffee Association of Indonesia,Indonesia,,7.67,7.58,7.5,7.58,7.67,7.58,83.08
+496,Chris Finch,Guatemala,,7.92,7.67,7.67,7.25,7.83,7.67,83.08
+497,Ipanema Coffees,Brazil,Natural / Dry,7.58,7.5,7.5,7.75,7.67,7.5,83.0
+498,Ipanema Coffees,Brazil,Natural / Dry,7.5,7.58,7.58,7.67,7.58,7.5,83.0
+499,Ipanema Coffees,Brazil,Natural / Dry,7.5,7.67,7.58,7.67,7.58,7.42,83.0
+500,UCFA,Uganda,Washed / Wet,7.67,7.58,7.42,7.42,7.83,7.5,83.0
+501,UCFA,Uganda,Natural / Dry,7.67,7.67,7.5,7.58,7.42,7.5,83.0
+502,CARCAFE LTDA CI,Colombia,,7.67,7.67,7.33,7.67,7.5,7.58,83.0
+503,"Sunvirtue Co., Ltd.",Vietnam,Other,7.75,7.67,7.58,7.58,7.42,7.67,83.0
+504,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.75,7.33,7.92,7.42,7.5,83.0
+505,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.75,7.67,7.33,7.75,7.5,7.42,83.0
+506,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.83,7.67,7.25,7.67,7.75,7.5,83.0
+507,Irene Alves Santos,Brazil,Natural / Dry,7.67,7.67,7.67,7.5,7.42,7.5,83.0
+508,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,7.92,7.92,7.83,7.58,7.33,7.25,83.0
+509,Star Cafe Ltd,Uganda,Washed / Wet,7.83,7.58,7.5,7.5,7.58,7.5,83.0
+510,German Negron,United States (Puerto Rico),Washed / Wet,7.67,7.5,7.67,7.83,7.75,7.83,83.0
+511,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.67,7.42,7.83,7.5,7.5,83.0
+512,Eric Thormaehlen,Costa Rica,Washed / Wet,7.67,7.58,7.5,7.58,7.5,7.5,83.0
+513,Jacques Pereira Carneiro,Brazil,Semi-washed / Semi-pulped,7.75,7.58,7.42,7.67,7.42,7.67,83.0
+514,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.75,7.42,7.33,7.5,7.58,7.17,83.0
+515,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.83,7.5,7.58,7.33,7.5,7.67,83.0
+516,CARCAFE LTDA CI,Colombia,Natural / Dry,7.33,7.67,7.75,7.42,7.75,7.58,83.0
+517,CARCAFE LTDA CI,Colombia,Natural / Dry,7.58,7.75,7.42,7.67,7.58,7.42,83.0
+518,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.5,7.5,7.42,7.58,7.75,7.58,83.0
+519,ROSA AURORA FALCON FERNANDEZ,Mexico,Washed / Wet,7.67,7.58,7.42,7.5,7.67,7.58,83.0
+520,SANTIAGO SOLIS AYERDI,Mexico,Semi-washed / Semi-pulped,7.67,7.83,7.5,7.58,7.58,7.67,83.0
+521,ALFREDO BOJALIL,Mexico,Washed / Wet,7.5,7.67,7.5,7.5,7.58,7.58,83.0
+522,Exportadora de Cafe Condor S.A,Colombia,Natural / Dry,7.67,7.58,7.5,7.5,7.75,7.5,83.0
+523,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.75,7.58,7.5,7.67,7.83,7.75,83.0
+524,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.67,7.58,7.58,7.58,7.67,7.42,83.0
+525,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.67,7.5,7.67,7.5,7.83,83.0
+526,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.67,7.67,7.58,7.5,7.67,7.42,83.0
+527,Doi Tung Development Project,Thailand,,7.33,7.67,7.58,7.5,7.75,7.67,83.0
+528,Racafe & Cia S.C.A,Colombia,,7.33,7.67,7.58,7.33,7.58,7.92,83.0
+529,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.83,7.83,7.67,7.83,7.92,7.83,83.0
+530,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.5,7.58,7.42,7.58,7.58,7.67,83.0
+531,Exportadora de Cafe Condor S.A,Colombia,,7.5,7.58,7.67,7.67,7.58,7.58,83.0
+532,Grounds for Health Admin,Nicaragua,,7.58,7.83,7.75,7.92,7.92,8.08,83.0
+533,Doi Tung Development Project,Thailand,,7.5,7.25,7.42,7.75,8.17,7.5,83.0
+534,Ipanema Coffees,Brazil,Natural / Dry,7.67,7.58,7.5,7.58,7.58,7.5,82.92
+535,Consejo Salvadoreno del Cafe,El Salvador,Washed / Wet,7.5,7.5,7.75,7.58,7.92,7.83,82.92
+536,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.58,7.67,7.5,7.33,7.67,7.58,82.92
+537,"Lin, Che-Hao Krude",Taiwan,Natural / Dry,7.17,7.83,7.25,7.67,7.67,7.58,82.92
+538,CQI Taiwan ICP CQI,Ethiopia,Washed / Wet,7.58,7.58,7.5,7.5,7.58,7.58,82.92
+539,CQI Taiwan ICP CQI,Taiwan,Natural / Dry,7.5,7.58,7.67,7.33,7.5,7.75,82.92
+540,Renee A. Perrine,Philippines,Washed / Wet,7.58,7.58,7.67,7.58,7.5,7.5,82.92
+541,Zarah Zamora Perez,Philippines,Washed / Wet,8.08,7.5,7.67,7.42,7.33,7.5,82.92
+542,PRODUCTOS Y SERVICIOS CHILINDRON S.A. DE C.V.,Mexico,Natural / Dry,7.83,7.67,7.25,7.58,7.5,7.5,82.92
+543,Andrew Bowman,Mexico,Washed / Wet,7.75,7.67,7.42,7.42,7.75,7.5,82.92
+544,Expocaccer Coop dos Cafeic do Cerrado Ltda,Brazil,Semi-washed / Semi-pulped,7.08,7.5,7.5,7.83,7.75,7.67,82.92
+545,Kawacom Uganda LTD,Uganda,Washed / Wet,8.0,7.5,7.5,7.58,7.33,7.42,82.92
+546,Nyapea coffee farmers association,Uganda,Washed / Wet,7.75,7.58,7.58,7.5,7.5,7.5,82.92
+547,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.75,7.5,7.42,7.58,7.67,7.5,82.92
+548,Juan Luis Alvarado Romero,Guatemala,Natural / Dry,7.67,7.83,7.42,7.5,7.33,7.5,82.92
+549,Rob Tuttle,Guatemala,Washed / Wet,7.58,7.58,7.25,7.58,7.58,7.58,82.92
+550,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.58,7.5,7.75,7.33,7.58,7.58,82.92
+551,Exportadora de Cafe Condor S.A,Colombia,Natural / Dry,7.75,7.5,7.25,7.5,7.75,7.5,82.92
+552,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.83,7.75,7.25,7.92,7.5,7.17,82.92
+553,Olam Agro Colombia,Colombia,Washed / Wet,7.83,7.67,7.42,7.42,7.5,7.58,82.92
+554,MARIA GUADALUPE GOMEZ ANZO,Mexico,Natural / Dry,7.58,7.58,7.33,7.25,7.58,7.75,82.92
+555,Royal Base Corporation,Vietnam,Natural / Dry,7.67,7.33,7.17,7.58,8.08,7.42,82.92
+556,VERONICA LOPEZ CASTILLEJOS,Mexico,Washed / Wet,8.0,7.92,7.67,7.17,7.67,7.42,82.92
+557,Kona Pacific Farmers Cooperative,United States (Hawaii),Washed / Wet,7.5,7.5,7.5,7.42,7.67,7.83,82.92
+558,Racafe & Cia S.C.A,Colombia,,7.5,7.75,7.33,7.75,7.08,7.83,82.92
+559,Doi Tung Development Project,Thailand,,7.42,7.58,7.5,7.17,7.5,8.0,82.92
+560,Jungle Estate,Kenya,Washed / Wet,7.75,7.58,7.42,7.58,7.5,7.5,82.83
+561,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.58,7.33,7.67,7.58,7.58,82.83
+562,Ipanema Coffees,Brazil,Pulped natural / honey,7.67,7.58,7.58,7.5,7.5,7.42,82.83
+563,Consejo Salvadoreno del Cafe,El Salvador,Washed / Wet,7.33,7.67,7.67,7.83,7.33,7.67,82.83
+564,Samuel Muhirwa,Rwanda,Washed / Wet,7.83,7.92,7.75,7.83,7.75,7.75,82.83
+565,"Sunvirtue Co., Ltd.",Vietnam,Other,7.25,7.58,7.5,7.42,7.75,7.42,82.83
+566,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.58,7.58,7.33,7.67,7.67,7.5,82.83
+567,Cafebras,Brazil,Natural / Dry,7.58,7.83,7.33,7.67,7.42,7.33,82.83
+568,EssenceCoffee,Colombia,Washed / Wet,7.83,7.67,7.5,7.58,7.5,7.67,82.83
+569,Joshua Marsceau,United States,Other,7.42,7.58,7.25,7.5,7.75,7.75,82.83
+570,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.67,7.75,7.67,7.42,7.17,82.83
+571,"Coffeebythebag.com , INC",Colombia,Natural / Dry,7.5,7.42,7.58,7.5,7.58,7.58,82.83
+572,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.83,7.5,7.5,7.42,7.5,7.5,82.83
+573,Edwin Agasso,"Tanzania, United Republic Of",Washed / Wet,7.67,7.5,7.33,7.25,7.58,7.75,82.83
+574,ARMANDO LUIS POHLENZ MARTINEZ,Mexico,Washed / Wet,7.58,7.67,7.5,7.58,7.5,7.5,82.83
+575,ALFREDO BOJALIL,Mexico,Washed / Wet,7.67,7.58,7.42,7.75,7.42,7.42,82.83
+576,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.67,7.33,7.5,7.33,7.92,82.83
+577,ALFREDO BOJALIL,Mexico,Washed / Wet,7.58,7.58,7.5,7.42,7.67,7.58,82.83
+578,The Coffee Source Inc.,El Salvador,,7.75,7.58,7.75,7.75,7.25,7.5,82.83
+579,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.58,7.42,7.67,7.58,7.5,82.75
+580,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.58,7.67,7.5,7.58,7.5,7.42,82.75
+581,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.67,7.17,7.67,7.67,7.58,82.75
+582,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.5,7.42,7.58,7.67,7.5,82.75
+583,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.42,7.58,7.42,7.67,7.5,7.5,82.75
+584,SanJava Coffee,Indonesia,Other,7.5,7.58,7.42,7.58,7.58,7.5,82.75
+585,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.58,7.58,7.33,7.58,7.33,7.67,82.75
+586,"Lin, Che-Hao Krude",Taiwan,Natural / Dry,7.83,7.67,7.33,7.67,7.58,7.67,82.75
+587,Consejo Salvadoreno del Cafe,El Salvador,Washed / Wet,7.67,7.67,7.17,7.33,7.58,7.67,82.75
+588,"CECA, S.A.",Costa Rica,Washed / Wet,7.58,7.5,7.42,7.67,7.42,7.5,82.75
+589,Bismarck Castro,Honduras,Natural / Dry,7.58,7.5,7.42,7.58,7.5,7.5,82.75
+590,Ipanema Coffees,Brazil,Pulped natural / honey,7.5,7.5,7.58,7.5,7.58,7.58,82.75
+591,Yunnan Coffee Exchange,China,Natural / Dry,7.67,7.5,7.33,7.33,7.67,7.67,82.75
+592,Yunnan Coffee Exchange,China,Washed / Wet,7.5,7.67,7.42,7.67,7.5,7.5,82.75
+593,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.5,7.58,7.58,7.75,7.33,7.5,82.75
+594,AFCA,Malawi,Washed / Wet,7.75,7.58,7.42,7.5,7.33,7.5,82.75
+595,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.75,7.42,7.25,7.75,7.5,7.67,82.75
+596,Coffee Export,Colombia,Washed / Wet,7.67,7.42,7.42,7.58,7.33,7.67,82.75
+597,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.67,7.58,7.42,7.83,7.33,7.5,82.75
+598,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.58,7.83,7.75,7.75,7.42,8.0,82.75
+599,The Coffee Source Inc.,Colombia,Washed / Wet,7.58,7.33,7.17,7.33,7.25,8.58,82.75
+600,NESTOR MENDEZ GOMEZ,Mexico,Washed / Wet,7.58,7.58,7.5,7.5,7.5,7.5,82.75
+601,SERGIO DE LA VEQUIA BERNARDI,Mexico,Washed / Wet,7.58,7.58,7.33,7.75,7.25,7.58,82.75
+602,ROMULO BELLO FLORES,Mexico,Natural / Dry,8.08,8.17,8.0,8.0,7.83,7.92,82.75
+603,,Colombia,Washed / Wet,7.5,7.58,7.42,7.67,7.5,7.58,82.75
+604,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.67,7.58,7.58,7.58,7.5,7.42,82.75
+605,Kona Pacific Farmers Cooperative,United States (Hawaii),Washed / Wet,7.25,7.75,7.5,7.83,7.67,7.67,82.75
+606,Rachel Peterson,Panama,Washed / Wet,7.42,7.42,7.5,7.58,7.5,7.75,82.75
+607,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.75,7.67,7.5,7.83,7.17,7.42,82.75
+608,Ipanema Coffees,Brazil,Natural / Dry,7.5,7.58,7.25,7.75,7.58,7.5,82.67
+609,Ipanema Coffees,Brazil,Natural / Dry,7.5,7.58,7.5,7.67,7.5,7.42,82.67
+610,CQI Taiwan ICP CQI,Laos,Washed / Wet,7.67,7.67,7.42,7.42,7.42,7.5,82.67
+611,Consejo Salvadoreno del Cafe,El Salvador,Washed / Wet,7.67,7.67,7.67,7.67,7.5,7.67,82.67
+612,José Luis Rojas Yeo,Mexico,,7.5,7.67,7.42,7.75,7.42,7.17,82.67
+613,Federacion Nacional de Cafeteros,Colombia,Washed / Wet,7.75,7.5,7.33,7.58,7.33,7.75,82.67
+614,Ipanema Coffees,Brazil,Natural / Dry,7.58,7.5,7.42,7.67,7.5,7.5,82.67
+615,BOURBON SPECIALTY COFFEES,Brazil,Natural / Dry,7.33,7.5,7.58,7.58,7.67,7.5,82.67
+616,Nitin Coffee Estate,"Tanzania, United Republic Of",Washed / Wet,7.5,7.5,7.5,7.5,7.5,7.58,82.67
+617,Taylor Winch (T) Ltd,"Tanzania, United Republic Of",Washed / Wet,7.58,7.5,7.5,7.58,7.33,7.58,82.67
+618,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,8.0,7.83,7.83,7.42,7.25,7.25,82.67
+619,PRODUCTOS Y SERVICIOS CHILINDRON S.A. DE C.V.,Mexico,Natural / Dry,7.67,7.58,7.42,7.5,7.42,7.5,82.67
+620,Kawacom Uganda LTD,Uganda,Washed / Wet,7.67,7.5,7.33,7.67,7.5,7.5,82.67
+621,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,7.67,7.5,7.5,7.5,7.5,7.5,82.67
+622,Koju Matsuzawa,Thailand,Washed / Wet,7.42,7.5,7.5,7.67,7.58,7.5,82.67
+623,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.75,7.58,7.67,7.25,7.58,7.42,82.67
+624,Adam Kline,El Salvador,Washed / Wet,7.92,8.0,7.5,6.75,7.92,7.58,82.67
+625,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.67,7.17,7.67,7.5,7.5,82.67
+626,Doi Tung Development Project,Thailand,Washed / Wet,7.83,7.33,7.83,7.33,7.58,7.83,82.67
+627,MONTEGRANDE,Mexico,Washed / Wet,7.58,7.58,7.42,7.58,7.42,7.5,82.67
+628,GRUPO CAFETALERO LOS BRUJOS SPR DE RL,Mexico,Washed / Wet,7.5,7.58,7.58,7.58,7.42,7.42,82.67
+629,George A. Fernandez,Colombia,,7.33,7.58,7.42,7.42,7.67,7.67,82.67
+630,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.83,7.67,7.5,7.67,7.5,7.58,82.67
+631,Young Kim,Mexico,,7.75,7.58,7.25,7.75,7.67,7.58,82.67
+632,Exportadora de Cafe Condor S.A,Colombia,,8.08,7.67,7.67,7.33,7.33,7.17,82.67
+633,Racafe & Cia S.C.A,Colombia,,7.5,7.42,7.33,7.33,7.67,7.83,82.67
+634,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.42,7.42,7.75,7.5,7.5,82.58
+635,"Lin, Che-Hao Krude",Taiwan,Pulped natural / honey,7.67,7.42,7.5,7.42,7.58,7.5,82.58
+636,Gabriel Barbara,Brazil,Pulped natural / honey,7.5,7.58,7.42,7.5,7.75,7.33,82.58
+637,CQI Taiwan ICP CQI,Taiwan,,7.25,7.25,7.0,7.08,7.0,7.0,82.58
+638,BOURBON SPECIALTY COFFEES,Brazil,,7.42,7.42,7.5,7.33,7.25,7.67,82.58
+639,Andry Simarmata,Indonesia,Semi-washed / Semi-pulped,7.83,7.58,7.42,7.33,7.42,7.5,82.58
+640,Doi Tung Development Project,Thailand,Washed / Wet,7.75,7.33,7.42,7.67,7.42,7.5,82.58
+641,Koju Matsuzawa,Thailand,Washed / Wet,7.42,7.58,7.58,7.42,7.58,7.5,82.58
+642,Tembo Coffee Company Ltd,"Tanzania, United Republic Of",Washed / Wet,7.75,7.42,7.33,7.5,7.58,7.5,82.58
+643,Kawacom Uganda LTD,Uganda,Natural / Dry,7.83,7.5,7.42,7.58,7.42,7.42,82.58
+644,Eric Thormaehlen,Costa Rica,Washed / Wet,7.67,7.42,7.5,7.67,7.0,7.75,82.58
+645,Dane Loraas,Mexico,Washed / Wet,7.58,7.58,7.42,7.75,7.67,7.67,82.58
+646,Brent Hall,Guatemala,Natural / Dry,7.5,7.58,7.42,7.58,7.42,7.58,82.58
+647,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.75,7.25,7.33,7.42,7.5,7.83,82.58
+648,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.75,7.5,7.75,7.25,7.33,7.58,82.58
+649,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.58,7.5,7.42,7.58,7.67,7.42,82.58
+650,GUILLERMO ROJAS SALDANA,Mexico,Washed / Wet,7.5,7.58,7.5,7.5,7.42,7.5,82.58
+651,ORGANIZACIONES DE PRODUCTORES DE CAFE COLIMENSE,Mexico,Washed / Wet,7.67,7.58,7.58,7.75,7.67,6.83,82.58
+652,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.33,7.42,7.58,7.42,7.67,7.5,82.58
+653,NUCOFFEE,Brazil,,7.58,7.5,7.33,7.75,7.5,7.5,82.58
+654,Ipanema Coffees,Brazil,Natural / Dry,7.5,7.5,7.5,7.5,7.58,7.5,82.5
+655,SanJava Coffee,Indonesia,Washed / Wet,7.83,7.75,7.25,7.5,7.42,7.33,82.5
+656,Elsy Reyes,Honduras,Washed / Wet,7.58,7.58,7.33,7.5,7.5,7.5,82.5
+657,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.5,7.33,7.5,7.67,7.5,82.5
+658,Doi Tung Development Project,Thailand,Washed / Wet,7.5,7.83,7.5,7.75,7.33,7.42,82.5
+659,Koju Matsuzawa,Thailand,Washed / Wet,7.33,7.5,7.5,7.5,7.67,7.5,82.5
+660,Shah Plantations,"Tanzania, United Republic Of",Washed / Wet,7.67,7.42,7.33,7.58,7.5,7.5,82.5
+661,Amkeni Gourmet Coffee Group,"Tanzania, United Republic Of",Washed / Wet,7.75,7.0,7.42,7.58,7.58,7.58,82.5
+662,LUSSO LAB,Mexico,Washed / Wet,7.42,7.58,7.5,7.67,7.25,7.5,82.5
+663,Ipanema Coffees,Brazil,Semi-washed / Semi-pulped,7.42,7.5,7.67,7.33,7.42,7.67,82.5
+664,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.83,7.42,7.33,7.67,7.42,7.5,82.5
+665,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.5,7.5,7.42,7.42,7.58,7.58,82.5
+666,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.83,7.67,7.17,7.33,7.5,7.67,82.5
+667,SAUL M. HERNANDEZ RAMIREZ,Mexico,Washed / Wet,7.5,7.58,7.5,7.5,7.42,7.42,82.5
+668,ENRIQUE MITRE LOPEZ,Mexico,Washed / Wet,7.67,7.5,7.33,7.67,7.5,7.33,82.5
+669,Enrique Eduardo Lopez Aguilar,Mexico,Semi-washed / Semi-pulped,7.92,7.5,7.33,7.58,7.25,7.42,82.5
+670,Juan Luis Alvarado Romero,Guatemala,Natural / Dry,7.67,7.33,7.33,7.33,7.5,7.83,82.5
+671,Jacques Pereira Carneiro,Brazil,Semi-washed / Semi-pulped,7.67,7.42,7.33,7.67,7.5,7.5,82.5
+672,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.67,7.5,7.33,7.5,7.25,7.67,82.5
+673,Kona Pacific Farmers Cooperative,United States (Hawaii),Washed / Wet,7.33,7.42,7.33,7.75,7.42,7.67,82.5
+674,Adam Kline,Guatemala,,7.75,7.58,7.67,7.67,7.58,7.58,82.5
+675,Brian Beck,Honduras,Washed / Wet,7.42,7.67,7.17,7.58,7.58,7.5,82.42
+676,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.58,7.5,7.33,7.75,7.33,7.5,82.42
+677,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.58,7.25,7.67,7.42,7.33,82.42
+678,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.58,7.5,7.25,7.67,7.5,7.5,82.42
+679,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.42,7.08,7.75,7.67,7.5,82.42
+680,Racafe & Cia S.C.A,Colombia,Washed / Wet,5.08,7.75,7.83,7.75,7.83,8.08,82.42
+681,Yunnan Coffee Exchange,China,Washed / Wet,7.67,7.42,7.42,7.5,7.42,7.42,82.42
+682,BOURBON SPECIALTY COFFEES,Brazil,,7.42,7.5,7.33,7.5,7.25,7.42,82.42
+683,Gladness Obed Pallangyo,"Tanzania, United Republic Of",Washed / Wet,7.67,7.25,7.42,7.42,7.67,7.42,82.42
+684,Ipanema Coffees,Brazil,Natural / Dry,7.17,7.83,7.33,7.5,7.75,7.42,82.42
+685,The Coffee Source Inc.,Guatemala,Washed / Wet,7.5,7.5,7.5,7.67,7.42,7.5,82.42
+686,PRODUCTOS Y SERVICIOS CHILINDRON S.A. DE C.V.,Mexico,Washed / Wet,7.42,7.5,7.42,7.58,7.42,7.5,82.42
+687,NUCOFFEE,Brazil,Semi-washed / Semi-pulped,7.58,7.67,7.33,7.5,7.5,7.42,82.42
+688,Dane Loraas,Peru,Washed / Wet,7.58,7.58,7.58,7.75,7.5,7.58,82.42
+689,Ipanema Coffees,Brazil,Natural / Dry,7.25,7.33,7.25,7.5,7.42,7.5,82.42
+690,MANUEL HERRERA JUAREZ,Mexico,Washed / Wet,7.5,7.58,7.5,7.92,7.42,7.67,82.42
+691,Brent Hall,Honduras,Washed / Wet,7.25,7.67,7.42,7.17,7.75,7.5,82.42
+692,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.67,7.42,7.33,7.5,7.58,7.5,82.42
+693,NESTOR MENDEZ GOMEZ,Mexico,Washed / Wet,7.5,7.42,7.42,7.67,7.42,7.58,82.42
+694,JESUS SALAZAR VELASCO,Mexico,Semi-washed / Semi-pulped,7.42,7.58,7.5,7.42,7.58,7.5,82.42
+695,"El Equimite, Cafetal Biodinámico",Mexico,Washed / Wet,7.42,7.58,7.33,7.58,7.5,7.5,82.42
+696,MANUEL HERRERA JUAREZ,Mexico,Washed / Wet,7.75,7.33,7.25,7.58,7.58,7.33,82.42
+697,DARIO CESAR GALEANA SANCHEZ,Mexico,Washed / Wet,7.5,7.58,7.33,7.5,7.5,7.5,82.42
+698,JOSE DANIEL COBILT CASTRO,Mexico,Washed / Wet,7.58,7.58,7.17,7.5,7.5,7.5,82.42
+699,ALVARO QUIROS PEREZ,Mexico,Washed / Wet,7.58,7.33,7.33,7.58,7.5,7.5,82.42
+700,OLIVIA HERNANDEZ VIRVES,Mexico,Washed / Wet,7.67,7.58,7.33,7.42,7.58,7.33,82.42
+701,FINCA LAS NIEVES,Mexico,Washed / Wet,7.83,7.5,7.42,7.67,7.17,7.33,82.42
+702,CARCAFE LTDA CI,Colombia,Natural / Dry,7.67,7.33,7.25,7.42,7.5,7.67,82.42
+703,NUCOFFEE,Brazil,Natural / Dry,7.75,7.5,7.42,7.42,7.5,7.42,82.42
+704,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.33,7.58,7.17,7.58,7.42,7.58,82.42
+705,Exportadora de Cafe Condor S.A,Colombia,,7.58,7.25,7.42,7.25,7.58,7.83,82.42
+706,Bismarck Castro,Honduras,Washed / Wet,7.5,7.58,7.33,7.5,7.42,7.42,82.33
+707,Pedro Santos e Silva,Brazil,Natural / Dry,7.33,7.5,7.5,7.33,7.5,7.5,82.33
+708,Gabriel Barbara,Brazil,Natural / Dry,7.42,7.42,7.42,7.5,7.5,7.58,82.33
+709,Ipanema Coffees,Brazil,Natural / Dry,7.5,7.5,7.42,7.5,7.42,7.5,82.33
+710,"CECA, S.A.",Costa Rica,Washed / Wet,7.75,7.5,7.25,7.25,7.42,7.67,82.33
+711,Rodrigo Soto,Costa Rica,Washed / Wet,7.75,7.33,7.5,7.5,7.33,7.58,82.33
+712,Yunnan Coffee Exchange,China,Pulped natural / honey,7.5,7.58,7.42,7.5,7.42,7.42,82.33
+713,Ipanema Coffees,Brazil,Natural / Dry,8.25,7.83,7.25,8.33,8.17,8.08,82.33
+714,BOURBON SPECIALTY COFFEES,Brazil,Natural / Dry,7.42,7.5,7.5,7.42,7.5,7.58,82.33
+715,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.42,7.17,7.83,7.5,7.5,82.33
+716,AFCA,Malawi,Washed / Wet,7.33,7.58,7.42,7.58,7.33,7.5,82.33
+717,Ipanema Coffees,Brazil,Natural / Dry,7.75,8.08,7.67,8.08,8.08,8.0,82.33
+718,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.58,7.67,7.5,7.58,7.75,7.5,82.33
+719,Dane Loraas,Mexico,Washed / Wet,7.33,7.58,7.42,7.5,7.5,7.5,82.33
+720,The Coffee Source Inc.,Colombia,Washed / Wet,7.42,7.33,7.5,7.17,7.08,8.33,82.33
+721,CQI Taiwan ICP CQI,Taiwan,Semi-washed / Semi-pulped,7.5,7.5,7.5,7.5,7.5,7.5,82.33
+722,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,7.5,7.5,7.5,7.5,7.5,7.5,82.33
+723,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.42,7.58,7.5,7.5,7.58,82.33
+724,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.5,7.42,7.5,7.5,7.5,7.58,82.33
+725,ALFREDO BOJALIL,Mexico,Washed / Wet,7.67,7.5,7.42,7.5,7.42,7.42,82.33
+726,Michael Gavina,Costa Rica,Washed / Wet,7.92,7.58,7.25,7.75,7.92,7.58,82.33
+727,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.5,7.33,7.67,7.5,7.33,82.33
+728,SAUL M. HERNANDEZ RAMIREZ,Mexico,Natural / Dry,7.58,7.67,7.58,7.33,7.0,7.58,82.33
+729,MANUEL HERRERA JUAREZ,Mexico,Washed / Wet,7.67,7.58,7.5,7.58,7.5,7.5,82.33
+730,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.67,7.33,7.5,7.33,7.5,82.33
+731,NUCOFFEE,Brazil,Natural / Dry,7.58,7.5,7.42,7.5,7.5,7.42,82.33
+732,MARIA LUISA DEL CARMEN ROJAS NARVAEZ,Mexico,Washed / Wet,8.0,7.75,7.33,7.33,7.08,7.67,82.33
+733,NUCOFFEE,Brazil,Washed / Wet,7.58,7.58,7.25,7.58,7.42,7.5,82.33
+734,CARCAFE LTDA CI,Colombia,Natural / Dry,7.83,7.58,7.33,7.25,7.58,7.42,82.33
+735,KlemOrganics,Brazil,Washed / Wet,7.58,7.5,7.25,7.42,7.67,7.33,82.25
+736,CQI Taiwan ICP CQI,Taiwan,,7.0,7.08,7.0,7.17,7.0,7.0,82.25
+737,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.5,7.25,7.67,7.42,7.42,82.25
+738,Ipanema Coffees,Brazil,Natural / Dry,7.42,7.67,7.5,7.08,7.5,7.42,82.25
+739,Consejo Salvadoreno del Cafe,El Salvador,Washed / Wet,7.58,7.67,7.5,7.67,7.83,8.42,82.25
+740,CADEXSA,Honduras,Washed / Wet,7.58,7.5,7.42,7.58,7.42,7.42,82.25
+741,AFCA,Malawi,Washed / Wet,7.58,7.42,7.33,7.42,7.58,7.5,82.25
+742,Ipanema Coffees,Brazil,Natural / Dry,7.75,7.58,7.42,7.42,7.33,7.33,82.25
+743,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,7.5,7.5,7.5,7.5,7.5,7.5,82.25
+744,JESUS CARLOS CARDENAS VALDIVIA,Mexico,Washed / Wet,7.58,7.58,7.42,7.42,7.42,7.42,82.25
+745,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.33,7.42,7.5,7.67,7.5,7.42,82.25
+746,SAUL M. HERNANDEZ RAMIREZ,Mexico,Washed / Wet,7.58,7.58,7.5,7.17,7.42,7.42,82.25
+747,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.5,7.33,7.58,7.67,7.33,82.25
+748,MANUEL HERRERA JUAREZ,Mexico,Washed / Wet,7.5,7.58,7.42,7.67,7.33,7.42,82.25
+749,GUILLERMO ROJAS SALDANA,Mexico,Washed / Wet,7.67,7.58,7.33,7.5,7.42,7.42,82.25
+750,Adam Kline,El Salvador,Washed / Wet,7.75,7.33,7.33,7.5,7.5,7.5,82.25
+751,SERGIO DE LA VEQUIA BERNARDI,Mexico,Washed / Wet,7.33,7.58,7.42,7.67,7.33,7.5,82.25
+752,ORGANIZACIONES DE PRODUCTORES DE CAFE COLIMENSE,Mexico,Washed / Wet,7.42,7.5,7.42,7.58,7.42,7.5,82.25
+753,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.5,7.42,7.67,7.33,7.58,7.33,82.25
+754,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.67,7.33,7.33,7.33,7.5,7.5,82.25
+755,NUCOFFEE,Brazil,Natural / Dry,7.67,7.58,7.42,7.0,7.5,7.58,82.25
+756,Racafe & Cia S.C.A,Colombia,,7.17,7.25,7.58,7.25,7.58,7.67,82.25
+757,Ipanema Coffees,Brazil,Natural / Dry,7.42,7.42,7.5,7.42,7.42,7.5,82.17
+758,Bismarck Castro,Honduras,Washed / Wet,7.5,7.5,7.17,7.42,7.5,7.5,82.17
+759,"BENCAFE, S. A.",Nicaragua,,7.5,7.5,7.33,7.42,7.5,7.42,82.17
+760,Langiro Farm group,"Tanzania, United Republic Of",Washed / Wet,7.58,7.42,7.42,7.33,7.5,7.42,82.17
+761,IBERO COFFEE TRADING CO (T) LTD,"Tanzania, United Republic Of",Washed / Wet,7.42,7.42,7.42,7.5,7.5,7.33,82.17
+762,Ipanema Coffees,Brazil,Natural / Dry,6.92,7.58,7.42,7.33,7.83,7.5,82.17
+763,Doi Tung Development Project,Thailand,Washed / Wet,7.42,7.42,7.17,7.75,7.25,7.67,82.17
+764,CADEXSA,Honduras,Washed / Wet,7.67,7.5,7.25,7.42,7.58,7.42,82.17
+765,EssenceCoffee,Guatemala,Washed / Wet,7.42,7.42,7.5,7.5,7.42,7.5,82.17
+766,BOURBON SPECIALTY COFFEES,Brazil,Natural / Dry,7.58,7.5,7.42,7.25,7.5,7.42,82.17
+767,Tembo Coffee Company Ltd,"Tanzania, United Republic Of",Washed / Wet,7.75,7.42,7.42,7.58,7.33,7.42,82.17
+768,J.ANDRADE,Mexico,Washed / Wet,7.42,7.33,7.17,7.42,7.33,8.17,82.17
+769,LUSSO LAB,Mexico,Washed / Wet,7.5,7.5,7.33,7.42,7.5,7.42,82.17
+770,CQI Taiwan ICP CQI,Taiwan,Other,7.5,7.5,7.5,7.5,7.5,7.5,82.17
+771,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,7.67,7.5,7.5,7.17,7.17,7.58,82.17
+772,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.33,7.25,7.25,7.58,7.75,7.5,82.17
+773,SAUL M. HERNANDEZ RAMIREZ,Mexico,Washed / Wet,7.5,7.67,7.0,7.5,7.33,7.5,82.17
+774,The Coffee Source Inc.,Guatemala,Washed / Wet,7.25,7.75,7.0,7.75,8.17,7.75,82.17
+775,SALVADOR CARO CARRION,Mexico,Washed / Wet,7.5,7.58,7.25,7.5,7.5,7.33,82.17
+776,ORGANIZACIONES DE PRODUCTORES DE CAFE COLIMENSE,Mexico,Washed / Wet,7.0,7.67,7.5,7.5,7.42,7.5,82.17
+777,Exportadora de Cafe Condor S.A,Colombia,,7.58,7.67,7.42,7.17,7.17,7.75,82.17
+778,SanJava Coffee,Indonesia,Washed / Wet,7.5,7.5,7.42,7.42,7.5,7.42,82.08
+779,Raaol Vargas,Colombia,Washed / Wet,7.75,7.58,7.42,7.67,7.83,7.58,82.08
+780,Ipanema Coffees,Brazil,Natural / Dry,7.42,7.58,7.42,7.5,7.42,7.25,82.08
+781,Ipanema Coffees,Brazil,Natural / Dry,7.25,7.25,7.58,7.58,7.25,7.92,82.08
+782,"CAFETALERA INTERNACIONAL CAFINTER, S.A.",Costa Rica,Washed / Wet,7.75,7.42,7.42,7.25,7.17,7.42,82.08
+783,Balam Hinyula,"Tanzania, United Republic Of",Washed / Wet,7.42,7.33,7.42,7.42,7.5,7.58,82.08
+784,Ngorogoro Convenant Estate,"Tanzania, United Republic Of",Washed / Wet,7.42,7.5,7.5,7.33,7.33,7.5,82.08
+785,Cafe Politico,Colombia,Washed / Wet,7.5,7.42,7.42,7.42,7.67,7.42,82.08
+786,"CECA, S.A.",Costa Rica,Washed / Wet,7.58,7.33,7.33,7.33,7.5,7.67,82.08
+787,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.25,7.58,7.58,7.25,7.5,7.42,82.08
+788,"El Equimite, Cafetal Biodinámico",Mexico,Washed / Wet,7.42,7.58,7.5,7.33,7.42,7.42,82.08
+789,JULIO PEREZ HERNANDEZ,Mexico,Washed / Wet,7.5,7.42,7.42,7.5,7.25,7.5,82.08
+790,ROSA AURORA FALCON FERNANDEZ,Mexico,Washed / Wet,7.67,7.5,7.25,7.58,7.42,7.33,82.08
+791,Royal Base Corporation,Vietnam,Natural / Dry,7.67,8.0,7.17,7.08,7.67,7.08,82.08
+792,SERGIO DE LA VEQUIA BERNARDI,Mexico,Washed / Wet,7.58,7.42,7.25,7.75,7.33,7.42,82.08
+793,Kona Pacific Farmers Cooperative,United States (Hawaii),Washed / Wet,7.33,7.5,7.33,7.58,7.08,7.83,82.08
+794,CARCAFE LTDA CI,Colombia,,7.67,7.42,7.67,7.33,7.25,7.58,82.08
+795,Bismarck Castro,Honduras,Washed / Wet,7.5,7.5,7.17,7.5,7.5,7.42,82.0
+796,Bismarck Castro,Honduras,Natural / Dry,7.5,7.5,7.25,7.33,7.42,7.5,82.0
+797,Ipanema Coffees,Brazil,Natural / Dry,7.5,7.33,7.42,7.5,7.33,7.42,82.0
+798,Didas,"Tanzania, United Republic Of",Washed / Wet,7.67,7.33,7.33,7.42,7.42,7.42,82.0
+799,Minwook Ku,Laos,Washed / Wet,7.42,7.5,7.25,7.33,7.5,7.5,82.0
+800,Finca Estate,"Tanzania, United Republic Of",Washed / Wet,7.42,7.42,7.33,7.58,7.33,7.42,82.0
+801,AFCA,Malawi,Washed / Wet,7.5,7.42,7.33,7.58,7.33,7.5,82.0
+802,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,7.33,7.5,7.17,7.42,7.5,7.33,82.0
+803,Doi Tung Development Project,Thailand,Washed / Wet,7.58,7.5,7.42,7.42,7.33,7.42,82.0
+804,Eric Thormaehlen,Costa Rica,Washed / Wet,7.5,7.25,7.33,7.33,7.75,7.5,82.0
+805,Beneficio Santa Rosa,Honduras,Washed / Wet,7.33,7.33,7.33,7.5,7.5,7.83,82.0
+806,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.33,7.33,7.58,7.5,7.5,7.58,82.0
+807,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,7.42,7.58,7.33,7.42,8.0,7.5,82.0
+808,Owen Carver,Brazil,Natural / Dry,7.33,7.67,7.42,7.17,7.33,7.42,82.0
+809,JORGE OCTAVIO ESCAMILLA PRADO,Mexico,Washed / Wet,7.67,7.33,7.25,7.5,7.42,7.42,82.0
+810,NUCOFFEE,Brazil,Natural / Dry,7.42,7.5,7.33,7.5,7.33,7.5,82.0
+811,NUCOFFEE,Brazil,Semi-washed / Semi-pulped,7.42,7.5,7.25,7.5,7.5,7.42,82.0
+812,Juan Luis Alvarado Romero,Guatemala,Natural / Dry,7.33,7.33,7.33,7.5,7.67,7.67,82.0
+813,NUCOFFEE,Brazil,Semi-washed / Semi-pulped,7.58,7.5,7.17,7.5,7.5,7.42,82.0
+814,Felipe Isaza,Guatemala,Washed / Wet,7.75,7.33,7.33,7.42,7.75,7.67,82.0
+815,Racafe & Cia S.C.A,Colombia,,7.33,7.0,7.08,7.42,7.5,7.67,82.0
+816,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.58,7.5,7.25,7.58,7.58,7.5,81.92
+817,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.5,7.25,7.42,7.42,7.42,81.92
+818,Bismarck Castro,Honduras,Washed / Wet,7.58,7.5,7.25,7.33,7.42,7.5,81.92
+819,Gabriel Barbara,Brazil,Natural / Dry,7.42,7.33,7.33,7.5,7.5,7.33,81.92
+820,Consejo Salvadoreno del Cafe,El Salvador,Washed / Wet,7.67,7.58,7.33,7.5,7.5,7.67,81.92
+821,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.58,7.58,7.17,7.83,7.17,7.33,81.92
+822,Mcomafa Co Ltd,"Tanzania, United Republic Of",Washed / Wet,7.33,7.33,7.33,7.42,7.5,7.58,81.92
+823,Chris Finch,Nicaragua,Washed / Wet,7.58,7.42,7.25,7.17,7.5,7.67,81.92
+824,LUSSO LAB,Zambia,Washed / Wet,7.67,7.08,7.42,7.33,7.75,7.42,81.92
+825,Rob Tuttle,Honduras,Washed / Wet,7.42,7.33,7.33,7.58,7.33,7.5,81.92
+826,CQI Taiwan ICP CQI,Taiwan,Other,7.5,7.5,7.42,7.25,7.5,7.5,81.92
+827,CALIXTO GUILLEN VAZQUEZ,Mexico,Washed / Wet,7.58,7.5,7.25,7.58,7.5,7.25,81.92
+828,SAUL M. HERNANDEZ RAMIREZ,Mexico,Semi-washed / Semi-pulped,7.5,7.5,7.25,7.25,7.5,7.5,81.92
+829,SAUL M. HERNANDEZ RAMIREZ,Mexico,Washed / Wet,7.5,7.42,7.25,7.5,7.33,7.33,81.92
+830,JUAN HERMILIO SAMPIERI CARCAMO,Mexico,Washed / Wet,7.33,7.58,7.17,7.58,7.42,7.33,81.92
+831,MODESTO LANDEROS FLORES,Mexico,Washed / Wet,7.67,7.42,7.33,7.83,7.5,7.5,81.92
+832,NUCOFFEE,Brazil,Natural / Dry,7.42,7.58,7.25,7.5,7.33,7.5,81.92
+833,Exportadora de Cafe Condor S.A,Colombia,,7.67,7.33,7.33,7.58,7.33,7.33,81.92
+834,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.42,7.5,7.25,7.5,7.33,7.42,81.83
+835,Troy Quimby,Costa Rica,Pulped natural / honey,7.25,7.33,7.5,7.33,7.67,7.42,81.83
+836,Gabriel Barbara,Brazil,Natural / Dry,7.42,7.5,7.42,7.5,7.42,7.25,81.83
+837,Aulia Arif Syahri,Indonesia,Other,7.75,7.83,7.58,7.75,7.92,7.83,81.83
+838,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.58,7.5,7.33,7.42,7.58,7.25,81.83
+839,Ipanema Coffees,Brazil,Natural / Dry,7.17,7.58,6.83,7.5,7.75,7.25,81.83
+840,Ipanema Coffees,Brazil,Natural / Dry,7.58,7.0,6.92,6.92,7.67,7.5,81.83
+841,U Mg Mg,Myanmar,Washed / Wet,7.33,7.58,7.5,7.42,7.33,7.33,81.83
+842,VIRIDIANA,Mexico,Washed / Wet,7.58,7.5,7.33,7.5,7.17,7.33,81.83
+843,CADEXSA,Honduras,Washed / Wet,7.5,7.5,7.33,7.5,7.42,7.25,81.83
+844,"CAFETALERA INTERNACIONAL CAFINTER, S.A.",Costa Rica,Washed / Wet,7.67,7.5,7.5,7.25,7.08,7.42,81.83
+845,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,7.67,7.33,7.17,7.25,7.75,7.33,81.83
+846,EssenceCoffee,Indonesia,Other,7.42,7.42,7.42,7.33,7.42,7.42,81.83
+847,AFCA,Malawi,Washed / Wet,7.58,7.42,7.33,7.33,7.33,7.42,81.83
+848,Ipanema Coffees,Brazil,Natural / Dry,7.33,7.58,7.25,7.17,7.83,7.33,81.83
+849,,Honduras,Natural / Dry,7.5,7.5,7.33,7.33,7.33,7.33,81.83
+850,Kurt Kappeli,Mexico,Washed / Wet,7.42,7.42,7.25,7.5,7.33,7.42,81.83
+851,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.5,7.5,7.0,7.42,7.5,7.58,81.83
+852,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.83,7.83,7.83,8.0,7.83,7.83,81.83
+853,Jacques Pereira Carneiro,Brazil,Semi-washed / Semi-pulped,7.75,7.75,7.5,7.42,7.83,7.75,81.83
+854,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.83,7.67,7.33,7.33,7.67,7.83,81.83
+855,CHRISTINA DUSING,Mexico,Washed / Wet,7.83,7.33,7.25,7.58,7.25,7.33,81.83
+856,JORGE FRANCISCO MARTINEZ HACHITY,Mexico,Semi-washed / Semi-pulped,7.33,7.33,7.25,7.5,7.5,7.5,81.83
+857,NUCOFFEE,Brazil,,7.33,7.67,7.25,7.5,7.5,7.25,81.83
+858,Exportadora de Cafe Condor S.A,Colombia,,7.58,7.5,7.17,7.58,7.33,7.33,81.83
+859,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.25,7.58,7.83,7.67,7.75,7.75,81.83
+860,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.5,7.25,7.42,7.42,7.33,81.75
+861,"Sunvirtue Co., Ltd.",Vietnam,Washed / Wet,7.0,7.08,7.33,7.5,7.5,7.33,81.75
+862,Ngorogoro Convenant Estate,"Tanzania, United Republic Of",Washed / Wet,7.42,7.42,7.42,7.42,7.33,7.33,81.75
+863,Cafe Politico,Brazil,Natural / Dry,7.17,7.25,7.17,7.25,7.42,8.25,81.75
+864,SAUL M. HERNANDEZ RAMIREZ,Mexico,Washed / Wet,7.5,7.5,7.33,7.42,7.25,7.25,81.75
+865,SERGIO LANDA ALARCON,Mexico,Washed / Wet,7.42,7.5,7.17,7.67,7.33,7.42,81.75
+866,DIEGO MANUEL WOOLRICH RAMIREZ,Mexico,Washed / Wet,7.42,7.5,7.33,7.58,7.33,7.33,81.75
+867,ARMANDO LUIS POHLENZ MARTINEZ,Mexico,Washed / Wet,7.33,7.42,7.33,7.67,7.42,7.25,81.75
+868,Enrique Eduardo Lopez Aguilar,Mexico,Washed / Wet,7.5,7.42,7.25,7.33,7.67,7.25,81.75
+869,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.33,7.42,7.33,7.33,7.5,7.67,81.75
+870,Racafe & Cia S.C.A,Colombia,,7.42,7.58,6.92,7.08,7.25,8.0,81.75
+871,Ipanema Coffees,Brazil,Natural / Dry,7.42,7.5,7.25,7.5,7.5,7.25,81.67
+872,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.42,7.42,7.08,7.42,7.33,7.42,81.67
+873,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.42,7.33,7.17,7.67,7.33,7.42,81.67
+874,CADEXSA,Honduras,Washed / Wet,7.58,7.5,7.33,7.33,7.42,7.25,81.67
+875,Taylor Winch (Coffee) Ltd.,"Tanzania, United Republic Of",,7.17,7.33,7.33,7.42,7.5,7.33,81.67
+876,"COMERCIAL INTERNACIONAL EXPORTADORA, S.A.",Nicaragua,,7.58,7.5,7.25,7.25,7.5,7.25,81.67
+877,Racafe & Cia S.C.A,Colombia,,7.75,7.75,7.75,7.67,5.25,7.83,81.67
+878,Ipanema Coffees,Brazil,Natural / Dry,7.25,7.75,6.92,7.42,7.5,7.58,81.67
+879,DAE Ltd Company,"Tanzania, United Republic Of",Washed / Wet,7.42,7.33,7.25,7.42,7.5,7.42,81.67
+880,Tembo Coffee Company Ltd,"Tanzania, United Republic Of",Washed / Wet,7.33,7.33,7.5,7.25,7.42,7.33,81.67
+881,Ipanema Coffees,Brazil,Washed / Wet,7.25,7.42,7.25,7.5,7.5,7.42,81.67
+882,Chris Finch,Indonesia,Semi-washed / Semi-pulped,7.17,7.42,7.33,7.42,7.33,7.42,81.67
+883,,Honduras,Natural / Dry,7.5,7.33,7.5,7.5,7.17,7.17,81.67
+884,"CECA, S.A.",Costa Rica,Washed / Wet,7.5,7.17,7.17,7.17,7.5,7.08,81.67
+885,Dane Loraas,Mexico,Washed / Wet,7.42,7.42,7.67,8.0,7.58,7.5,81.67
+886,CQI Taiwan ICP CQI,Taiwan,Semi-washed / Semi-pulped,7.5,7.5,7.5,7.25,7.42,7.25,81.67
+887,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,7.58,7.42,7.33,7.42,7.33,7.33,81.67
+888,FREDY GORDILLO REYES,Mexico,Washed / Wet,7.5,7.42,7.08,7.58,7.33,7.33,81.67
+889,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.67,7.33,7.33,7.33,7.33,81.67
+890,VIRGINIA GORDILLO GORDILLO,Mexico,Washed / Wet,7.25,7.67,7.58,7.67,7.67,7.58,81.67
+891,JOSE LUIS MUNOZ GUERRERO,Mexico,Washed / Wet,7.67,7.25,7.17,7.75,7.5,7.25,81.67
+892,CHRISTINA DUSING,Mexico,Washed / Wet,7.5,7.42,7.33,7.42,7.42,7.42,81.67
+893,ALFREDO BOJALIL,Mexico,Washed / Wet,7.58,7.42,7.25,7.58,7.25,7.17,81.67
+894,MIGUEL CORTES MORENO,Mexico,Semi-washed / Semi-pulped,7.75,7.58,7.25,7.17,7.58,7.33,81.67
+895,Kona Pacific Farmers Cooperative,United States (Hawaii),Washed / Wet,7.42,7.33,7.33,7.33,7.17,7.83,81.67
+896,MDH,Honduras,Washed / Wet,7.5,7.42,7.08,7.42,7.5,7.33,81.58
+897,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.42,7.42,7.08,7.5,7.42,7.33,81.58
+898,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,7.42,7.42,7.25,7.67,7.33,7.25,81.58
+899,"CECA, S.A.",Costa Rica,Washed / Wet,7.58,7.42,7.5,7.17,7.08,7.58,81.58
+900,Acacia Hills Ltd,"Tanzania, United Republic Of",Washed / Wet,7.42,7.42,7.33,7.42,7.42,7.33,81.58
+901,AFCA,Malawi,Washed / Wet,7.42,7.42,7.17,7.58,7.33,7.33,81.58
+902,"Lin, Che-Hao Krude",Taiwan,Semi-washed / Semi-pulped,7.33,7.17,7.08,7.08,8.33,8.25,81.58
+903,Ipanema Coffees,Brazil,Washed / Wet,7.42,7.42,7.33,7.33,7.5,7.25,81.58
+904,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.42,7.33,7.17,7.58,7.42,7.5,81.58
+905,FREDY GORDILLO REYES,Mexico,Washed / Wet,7.67,7.5,7.42,7.5,6.75,7.42,81.58
+906,Enrique Eduardo Lopez Aguilar,Mexico,Natural / Dry,7.33,7.5,7.25,7.5,7.5,7.17,81.58
+907,Enrique Eduardo Lopez Aguilar,Mexico,Natural / Dry,7.67,7.58,7.42,7.58,7.58,7.42,81.58
+908,Doi Chaang Coffee Company,Thailand,,7.08,7.33,7.58,7.58,7.17,7.5,81.58
+909,Doi Tung Development Project,Thailand,,7.33,7.33,7.17,7.5,7.58,7.33,81.58
+910,Benjamin Schmerler,Costa Rica,,7.25,7.17,7.33,7.33,7.5,7.75,81.58
+911,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.58,7.17,7.42,7.33,7.42,81.5
+912,"Exportadora Atlantic, S.A.",Nicaragua,Other,7.5,7.42,7.33,7.33,7.25,7.33,81.5
+913,Elsy Reyes,Honduras,Washed / Wet,7.5,7.5,7.33,7.42,7.17,7.25,81.5
+914,Juan Luis Alvarado Romero,Guatemala,,7.5,7.42,7.25,7.25,7.5,7.25,81.5
+915,CQI Taiwan ICP CQI,Taiwan,Natural / Dry,7.5,7.42,7.33,7.08,7.58,7.25,81.5
+916,Genius Coffee,Myanmar,Washed / Wet,7.25,7.42,7.25,7.5,7.33,7.33,81.5
+917,Santa Laura Exportadora de Cafe S.L.E.C. S.A.,Costa Rica,Washed / Wet,7.83,7.33,7.08,7.08,7.33,7.5,81.5
+918,AFCA,Malawi,Washed / Wet,7.67,7.42,6.92,7.5,7.5,7.17,81.5
+919,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.42,7.17,7.58,7.25,7.42,81.5
+920,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,7.42,7.33,7.67,7.33,7.42,7.5,81.5
+921,Jacques Pereira Carneiro,Brazil,Semi-washed / Semi-pulped,7.58,7.5,7.5,7.67,7.67,7.83,81.5
+922,Myriam Kaplan-Pasternak,Haiti,Washed / Wet,7.42,7.33,7.25,7.42,7.42,7.33,81.5
+923,CQI Taiwan ICP CQI,Taiwan,Other,7.5,7.42,7.25,7.25,7.33,7.33,81.5
+924,ALFREDO BOJALIL,Mexico,Washed / Wet,7.33,7.33,7.17,7.42,7.5,7.5,81.5
+925,ALFREDO BOJALIL,Mexico,Washed / Wet,7.58,7.42,7.25,7.42,7.33,7.33,81.5
+926,JOSE LUIS MUNOZ GUERRERO,Mexico,Washed / Wet,7.42,7.25,7.17,7.42,7.17,8.0,81.5
+927,JOSE LUIS MUNOZ GUERRERO,Mexico,Semi-washed / Semi-pulped,7.33,7.5,7.33,7.33,7.33,7.42,81.5
+928,TOMAS EDELMANN BLASS,Mexico,Washed / Wet,7.42,7.42,7.33,7.17,7.25,7.42,81.5
+929,MARIA DE LA PAZ AGUILAR GUILLEN,Mexico,Natural / Dry,7.5,7.5,7.25,7.5,7.42,7.58,81.5
+930,Specialty Coffee Association of Indonesia,Indonesia,Washed / Wet,7.75,7.17,7.17,7.33,7.58,7.33,81.5
+931,Jacques Pereira Carneiro,Brazil,Semi-washed / Semi-pulped,7.5,7.42,7.17,7.42,7.5,7.33,81.5
+932,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.33,7.5,7.33,7.42,7.17,7.33,81.5
+933,Racafe & Cia S.C.A,Colombia,,7.42,7.42,7.17,7.42,7.42,7.33,81.5
+934,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.33,7.33,7.33,7.5,7.5,7.83,81.5
+935,CAFES TOMARI SA DE CV,Mexico,Washed / Wet,7.58,7.33,7.08,7.33,7.5,7.33,81.42
+936,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.42,7.33,7.08,7.58,7.33,7.25,81.42
+937,Cafebras,Brazil,Natural / Dry,7.33,7.5,7.5,7.33,6.83,7.42,81.42
+938,CADEXSA,Honduras,Washed / Wet,7.5,7.33,7.17,7.25,7.5,7.42,81.42
+939,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,7.83,7.75,7.42,7.17,7.08,7.08,81.42
+940,AFCA,Malawi,Washed / Wet,7.58,7.17,7.33,7.42,7.08,7.42,81.42
+941,Ipanema Coffees,Brazil,Natural / Dry,7.25,7.5,7.42,7.17,7.33,7.33,81.42
+942,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.42,7.5,7.17,7.42,7.42,7.42,81.42
+943,Kurt Kappeli,Mexico,Washed / Wet,7.67,7.33,7.25,7.17,7.25,7.42,81.42
+944,Dane Loraas,Peru,Washed / Wet,7.42,7.42,7.17,7.33,7.42,7.42,81.42
+945,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.42,7.33,7.25,7.42,7.42,7.5,81.42
+946,SAUL M. HERNANDEZ RAMIREZ,Mexico,Washed / Wet,7.42,7.33,7.25,7.17,7.25,7.42,81.42
+947,GRUPO CAFETALERO LOS BRUJOS SPR DE RL,Mexico,Washed / Wet,7.42,7.42,7.25,7.25,7.5,7.33,81.42
+948,Exportadora de Cafe Condor S.A,Colombia,Natural / Dry,7.5,7.42,7.25,7.17,7.17,7.75,81.42
+949,Exportadora de Cafe Condor S.A,Colombia,,7.75,7.33,7.42,7.0,7.33,7.25,81.42
+950,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.83,7.0,7.0,7.58,7.58,7.5,81.42
+951,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.5,7.33,7.33,7.17,7.33,7.42,81.33
+952,Bismarck Castro,Honduras,Washed / Wet,7.5,7.5,7.0,7.17,7.5,7.33,81.33
+953,Angel Oscar Medina Rodriguez,Mexico,,7.67,7.42,7.0,7.42,7.58,7.08,81.33
+954,Cafebras,Brazil,Natural / Dry,7.25,7.33,7.33,7.33,7.33,7.42,81.33
+955,CADEXSA,Honduras,Washed / Wet,7.58,7.42,7.17,7.42,7.17,7.17,81.33
+956,Jacques Pereira Carneiro,Brazil,Other,7.17,7.33,7.42,7.25,7.42,7.33,81.33
+957,Victoria,Philippines,Washed / Wet,7.08,7.33,7.42,7.33,7.33,7.5,81.33
+958,AFCA,Malawi,Washed / Wet,7.75,7.33,7.08,7.33,7.33,7.25,81.33
+959,Mayra Yessenia Torres,Honduras,Washed / Wet,7.33,7.33,7.17,7.33,7.5,7.33,81.33
+960,JULIO PEREZ HERNANDEZ,Mexico,Washed / Wet,7.58,7.42,7.25,7.33,7.25,7.25,81.33
+961,HECTOR GABRIEL BARREDA NADER,Mexico,Washed / Wet,7.33,7.25,7.17,7.42,7.58,7.33,81.33
+962,KlemOrganics,Brazil,Natural / Dry,7.5,7.58,7.5,7.5,7.75,7.83,81.33
+963,"Lin, Che-Hao Krude",Taiwan,Natural / Dry,7.83,7.75,7.67,7.83,7.83,7.75,81.25
+964,Ipanema Coffees,Brazil,Natural / Dry,7.17,7.42,7.17,7.08,6.92,8.17,81.25
+965,"COMERCIAL INTERNACIONAL EXPORTADORA, S.A.",Nicaragua,Washed / Wet,7.08,7.5,7.33,7.17,7.42,7.25,81.25
+966,CADEXSA,Honduras,Washed / Wet,7.42,7.17,7.17,7.5,7.33,7.25,81.25
+967,EssenceCoffee,Guatemala,Washed / Wet,7.33,7.42,7.17,7.25,7.42,7.33,81.25
+968,Shangrilla Estate Ltd,"Tanzania, United Republic Of",Washed / Wet,7.33,7.17,7.17,7.5,7.25,7.42,81.25
+969,CQI Taiwan ICP CQI,Taiwan,Semi-washed / Semi-pulped,7.5,7.5,7.25,7.25,7.25,7.25,81.25
+970,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.33,7.5,7.58,7.0,7.25,81.25
+971,ALFREDO BOJALIL,Mexico,Washed / Wet,7.42,7.42,7.33,7.33,7.5,7.42,81.25
+972,"Exportadora Atlantic, S.A.",Nicaragua,Washed / Wet,7.33,7.5,7.17,7.17,7.58,7.17,81.17
+973,Immaculata John,"Tanzania, United Republic Of",Washed / Wet,7.67,7.17,7.17,7.33,7.5,7.17,81.17
+974,ANDREAS KUSSMAUL,Mexico,Washed / Wet,7.75,7.58,7.08,7.25,7.08,7.25,81.17
+975,"CAFETALERA INTERNACIONAL CAFINTER, S.A.",Costa Rica,Washed / Wet,7.5,7.5,7.33,7.17,7.08,7.17,81.17
+976,,Honduras,Natural / Dry,7.42,7.33,7.0,7.42,7.33,7.33,81.17
+977,Koju Matsuzawa,Thailand,Washed / Wet,6.83,7.42,7.42,7.17,7.5,7.42,81.17
+978,Victoria,Philippines,Natural / Dry,7.25,7.25,7.25,7.08,7.58,7.5,81.17
+979,Taylor Winch (T) Ltd,"Tanzania, United Republic Of",Washed / Wet,7.58,7.17,7.17,7.33,7.33,7.25,81.17
+980,AFCA,Malawi,Washed / Wet,7.58,7.25,7.33,7.08,7.33,7.33,81.17
+981,Eric Thormaehlen,Costa Rica,Washed / Wet,7.33,7.08,7.33,7.25,7.33,7.58,81.17
+982,BOURBON SPECIALTY COFFEES,Brazil,Natural / Dry,7.42,7.42,7.17,7.42,7.33,7.25,81.17
+983,JULIO PEREZ HERNANDEZ,Mexico,Natural / Dry,7.42,7.25,7.08,7.75,7.42,7.17,81.17
+984,The Coffee Source Inc.,Guatemala,Washed / Wet,7.42,7.25,7.33,7.25,7.25,7.42,81.17
+985,NUCOFFEE,Brazil,Natural / Dry,7.42,7.33,7.25,7.42,7.5,7.17,81.17
+986,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.25,7.75,7.67,7.67,7.42,7.67,81.17
+987,KERCHANSHE,Ethiopia,Natural / Dry,7.42,7.33,7.17,7.33,7.42,7.17,81.08
+988,Gregorio Sebba,Brazil,Natural / Dry,7.58,7.42,7.5,7.25,7.75,7.58,81.08
+989,Rolando Lacayo,Nicaragua,Washed / Wet,7.33,7.33,7.33,7.42,7.33,7.33,81.08
+990,Wali Ali,United States,Natural / Dry,7.42,7.17,7.33,7.42,7.25,7.33,81.08
+991,Taylor Winch (T) Ltd,"Tanzania, United Republic Of",Washed / Wet,7.42,7.33,7.33,7.25,7.25,7.33,81.08
+992,The Coffee Source Inc.,Costa Rica,Washed / Wet,7.42,7.25,7.17,7.25,7.25,7.58,81.08
+993,German Negron,United States (Puerto Rico),Washed / Wet,7.67,7.75,7.67,7.58,7.58,7.67,81.08
+994,OBED RENDON PONCE,Mexico,Washed / Wet,7.25,7.42,7.33,7.33,7.17,7.33,81.08
+995,DIEGO MANUEL WOOLRICH RAMIREZ,Mexico,Washed / Wet,7.33,7.25,7.33,7.42,7.25,7.42,81.08
+996,GERARDO HERNANDEZ VALDERRABANO,Mexico,Washed / Wet,7.33,7.33,7.25,7.42,7.25,7.25,81.08
+997,BALBINO RAMIREZ FLORES,Mexico,Washed / Wet,7.42,7.33,7.25,7.42,7.17,7.25,81.08
+998,Kona Pacific Farmers Cooperative,United States (Hawaii),Washed / Wet,7.42,7.42,7.25,7.58,6.92,7.17,81.08
+999,BOURBON SPECIALTY COFFEES,Brazil,Pulped natural / honey,7.25,7.25,7.17,7.5,7.33,7.17,81.0
+1000,Consejo Salvadoreno del Cafe,El Salvador,Washed / Wet,7.42,7.08,7.08,7.33,7.25,7.58,81.0
+1001,BOURBON SPECIALTY COFFEES,Brazil,Pulped natural / honey,7.33,7.17,7.17,7.67,7.33,7.17,81.0
+1002,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.42,7.25,7.17,7.5,7.25,7.17,81.0
+1003,Racafe & Cia S.C.A,Colombia,Washed / Wet,7.67,7.5,7.42,5.25,7.67,7.75,81.0
+1004,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.25,7.0,7.25,7.5,7.25,81.0
+1005,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,7.25,7.17,7.17,7.25,7.5,7.33,81.0
+1006,Mayra Yessenia Torres,Honduras,Natural / Dry,7.42,7.25,7.25,7.33,7.25,7.17,81.0
+1007,BOURBON SPECIALTY COFFEES,Brazil,Natural / Dry,7.67,7.75,7.83,7.75,7.83,7.75,81.0
+1008,Mlimani Ngarashi,"Tanzania, United Republic Of",Washed / Wet,7.33,7.33,7.08,7.42,7.17,7.33,81.0
+1009,Kyagalanyi Ltd,Uganda,Natural / Dry,7.33,6.92,7.17,7.33,7.42,7.42,81.0
+1010,CQI Taiwan ICP CQI,Taiwan,Semi-washed / Semi-pulped,7.5,6.92,7.33,7.33,7.33,7.33,81.0
+1011,Doi Tung Development Project,Thailand,Washed / Wet,7.33,7.42,7.25,7.42,7.25,7.17,81.0
+1012,ALEJANDRO GARCIA PALACIOS,Mexico,Washed / Wet,7.08,7.33,7.33,7.33,7.42,7.25,81.0
+1013,ORGANIZACIONES DE PRODUCTORES DE CAFE COLIMENSE,Mexico,Washed / Wet,7.58,7.67,7.5,7.67,7.58,7.5,81.0
+1014,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,7.33,7.17,7.25,7.33,7.33,7.25,80.92
+1015,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.67,7.33,7.58,7.67,7.5,80.92
+1016,Lydiah Mwangi,Kenya,Washed / Wet,7.17,7.58,7.5,7.5,8.0,7.75,80.92
+1017,Grupo Santab S.A de C.V.,Mexico,Washed / Wet,7.5,7.33,7.17,7.42,7.5,7.33,80.92
+1018,Min Hlaing,Myanmar,Other,7.17,7.42,7.0,7.58,7.33,7.0,80.92
+1019,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.42,7.08,7.17,7.17,7.58,7.25,80.92
+1020,Karatu Estate,"Tanzania, United Republic Of",Washed / Wet,7.33,7.17,7.17,7.25,7.42,7.33,80.92
+1021,Jacques Pereira Carneiro,Brazil,Natural / Dry,7.25,7.33,7.25,7.25,7.25,7.33,80.92
+1022,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,7.92,7.67,7.33,7.08,7.08,7.08,80.92
+1023,Ipanema Coffees,Brazil,Natural / Dry,7.17,7.42,7.17,7.25,7.25,7.33,80.92
+1024,Chris Finch,Nicaragua,Washed / Wet,7.33,7.08,7.25,7.0,7.5,7.42,80.92
+1025,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.58,7.42,6.92,7.5,7.25,7.17,80.92
+1026,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,7.42,7.25,7.25,7.25,7.25,7.25,80.92
+1027,CQI Taiwan ICP CQI,Taiwan,Other,7.25,7.17,7.08,7.08,7.08,8.08,80.92
+1028,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,7.42,7.25,7.25,7.25,7.25,7.25,80.92
+1029,EDUARDO LUIS AUGUSTO VELAZQUEZ SOLIS,Mexico,Washed / Wet,7.58,7.33,7.08,7.5,7.17,7.25,80.92
+1030,Doi Tung Development Project,Thailand,,7.67,7.58,7.33,7.33,7.17,7.0,80.92
+1031,CQI Taiwan ICP CQI,Laos,Washed / Wet,7.42,7.33,7.17,7.17,7.17,7.25,80.83
+1032,The Coffee Source Inc.,Guatemala,Washed / Wet,7.67,7.25,7.08,7.33,7.17,7.25,80.83
+1033,LUIS ROBERTO FERMOSO BELTRAN,Mexico,Semi-washed / Semi-pulped,7.17,7.08,7.25,7.42,7.25,7.33,80.83
+1034,JOSE MANUEL VERGARA CORTES,Mexico,Washed / Wet,7.33,7.25,7.33,7.33,7.25,7.17,80.83
+1035,CHRISTINA DUSING,Mexico,Washed / Wet,7.5,7.17,7.33,7.25,7.17,7.17,80.83
+1036,Kona Pacific Farmers Cooperative,United States (Hawaii),Washed / Wet,7.42,7.33,7.0,7.25,7.33,7.5,80.83
+1037,Exportadora de Cafe Condor S.A,Colombia,,7.33,7.33,7.0,6.83,7.33,7.67,80.83
+1038,BOURBON SPECIALTY COFFEES,Brazil,Natural / Dry,7.17,7.25,7.08,7.17,7.25,7.58,80.75
+1039,U Soe,Myanmar,Washed / Wet,6.92,7.5,7.0,7.58,7.5,7.08,80.75
+1040,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.33,7.0,7.42,7.17,7.17,80.75
+1041,"COMERCIAL INTERNACIONAL EXPORTADORA, S.A.",Nicaragua,Washed / Wet,7.25,7.25,7.17,7.25,7.33,7.25,80.75
+1042,Bismarck Castro,Honduras,Natural / Dry,7.5,7.33,7.0,7.42,7.25,7.17,80.75
+1043,EssenceCoffee,Panama,Other,7.25,7.33,7.17,7.33,7.33,7.17,80.75
+1044,CADEXSA,Honduras,Washed / Wet,7.42,7.17,7.08,7.42,7.25,7.25,80.75
+1045,,Honduras,Natural / Dry,7.25,7.33,7.08,7.5,7.25,7.33,80.75
+1046,The Coffee Source Inc.,Costa Rica,Washed / Wet,7.33,7.33,7.25,7.25,7.17,7.17,80.75
+1047,DIEGO MANUEL WOOLRICH RAMIREZ,Mexico,Washed / Wet,7.58,7.33,7.42,7.25,7.5,7.5,80.75
+1048,Myriam Kaplan-Pasternak,Haiti,Washed / Wet,7.42,7.0,7.42,7.25,7.08,7.33,80.75
+1049,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.08,7.33,7.17,7.25,7.33,7.67,80.75
+1050,CQI Taiwan ICP CQI,Taiwan,Other,7.33,7.08,7.08,7.08,7.42,7.33,80.67
+1051,Aulia Arif Syahri,Indonesia,Semi-washed / Semi-pulped,7.58,7.42,7.0,7.67,7.5,7.5,80.67
+1052,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.42,6.83,7.17,7.42,7.17,80.67
+1053,"CECA, S.A.",Costa Rica,Washed / Wet,7.83,7.5,7.67,7.67,7.83,7.5,80.67
+1054,AFCA,Malawi,Washed / Wet,7.5,7.25,7.17,7.17,7.25,7.17,80.67
+1055,CAFE DE DON BALBINO S.C. DE R.L. DE C.V.,Mexico,Washed / Wet,7.25,7.17,7.17,7.25,7.17,7.42,80.67
+1056,Compania Colombiana Agroindustrial S.A,Colombia,Natural / Dry,7.67,7.5,7.42,7.67,7.5,7.75,80.67
+1057,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.67,7.17,7.0,7.5,7.0,7.0,80.67
+1058,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.0,7.33,7.5,7.33,7.0,7.33,80.67
+1059,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.0,7.5,7.33,7.17,7.17,7.17,80.67
+1060,Racafe & Cia S.C.A,Colombia,,7.17,7.25,7.08,7.42,7.08,7.42,80.67
+1061,BOURBON SPECIALTY COFFEES,Brazil,,7.33,7.25,7.33,7.08,7.58,7.25,80.58
+1062,"Exportadora Atlantic, S.A.",Nicaragua,,7.08,7.5,7.0,7.25,7.42,7.0,80.58
+1063,Burka Coffee Estate,"Tanzania, United Republic Of",Washed / Wet,7.25,7.08,7.08,7.33,7.33,7.25,80.58
+1064,Ipanema Coffees,Brazil,Semi-washed / Semi-pulped,7.42,7.25,7.33,7.0,7.08,7.25,80.58
+1065,Beneficio Santa Rosa,Honduras,Washed / Wet,7.5,7.17,7.0,7.42,7.33,7.0,80.58
+1066,Juan Luis Alvarado Romero,Guatemala,Natural / Dry,7.17,7.42,6.83,7.5,7.17,7.25,80.58
+1067,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.42,7.58,7.5,7.92,7.83,7.83,80.58
+1068,Racafe & Cia S.C.A,Colombia,,7.08,7.25,7.0,7.5,7.08,7.33,80.58
+1069,CQI Taiwan ICP CQI,Taiwan,Natural / Dry,7.17,7.17,7.17,7.42,7.17,7.25,80.5
+1070,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.33,7.25,7.08,7.17,7.25,7.17,80.5
+1071,Janny Marlith Torres,Honduras,Washed / Wet,7.58,7.33,7.0,7.17,7.33,7.08,80.5
+1072,Case Noyale Ltd,Mauritius,,7.25,7.25,7.17,7.17,7.25,7.17,80.5
+1073,BOURBON SPECIALTY COFFEES,Brazil,Semi-washed / Semi-pulped,7.25,7.33,7.17,7.5,7.33,7.25,80.5
+1074,Shwe Yin Mar Coffee,Myanmar,Washed / Wet,7.17,7.33,7.17,7.42,7.25,7.08,80.5
+1075,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.17,6.83,7.5,7.17,7.17,80.5
+1076,Jacques Pereira Carneiro,Brazil,Semi-washed / Semi-pulped,7.42,7.42,7.08,7.33,7.67,7.5,80.5
+1077,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.42,7.33,7.33,7.58,7.58,7.42,80.5
+1078,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.5,7.0,7.67,7.17,7.0,80.5
+1079,ISRAEL EDUARDO PAZ GARCIA,Mexico,Washed / Wet,7.25,7.25,7.08,7.33,7.25,7.17,80.5
+1080,CADEXSA,Honduras,,7.25,7.42,7.0,7.42,7.33,7.0,80.42
+1081,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,7.58,7.17,7.17,7.17,7.17,7.17,80.42
+1082,LUSSO LAB,El Salvador,Washed / Wet,7.33,7.17,7.08,7.08,7.33,7.17,80.42
+1083,Adam Ciruli Ye,China,Washed / Wet,7.25,7.08,7.25,7.17,7.33,7.17,80.42
+1084,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,7.25,7.25,7.17,7.25,7.25,7.25,80.42
+1085,ALFREDO BOJALIL,Mexico,Washed / Wet,6.92,7.17,7.08,7.5,7.33,7.17,80.42
+1086,ARMANDO LUIS POHLENZ MARTINEZ,Mexico,Washed / Wet,7.42,7.08,7.08,7.33,7.25,7.17,80.42
+1087,SIMON MAHINDA,Burundi,,7.08,7.25,7.17,7.33,7.08,7.08,80.33
+1088,Delfina Leon Shine,"Tanzania, United Republic Of",Washed / Wet,7.25,7.17,7.0,7.25,7.42,7.08,80.33
+1089,Kongoni Estate,"Tanzania, United Republic Of",Washed / Wet,7.25,7.17,7.25,7.25,7.25,7.08,80.33
+1090,CQI Taiwan ICP CQI,Taiwan,Other,7.25,7.25,7.08,7.25,7.25,7.25,80.33
+1091,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.33,7.33,6.83,7.5,7.0,7.17,80.33
+1092,MIGUEL CORTES MORENO,Mexico,Semi-washed / Semi-pulped,7.25,7.08,7.08,7.33,7.33,7.17,80.33
+1093,Kona Pacific Farmers Cooperative,United States (Hawaii),Washed / Wet,7.17,7.5,6.92,7.33,7.67,7.33,80.33
+1094,Ethiopia Commodity Exchange,Ethiopia,,7.25,7.25,7.25,7.33,7.5,8.0,80.33
+1095,Volcafe Ltda. - Brasil,Brazil,Natural / Dry,7.17,7.33,7.42,7.08,7.0,7.0,80.25
+1096,Bismarck Castro,Honduras,Natural / Dry,7.25,7.25,7.0,7.0,7.42,7.0,80.25
+1097,CAFE DE DON BALBINO S.C. DE R.L. DE C.V.,Mexico,Washed / Wet,7.25,7.17,7.0,7.33,7.33,7.0,80.25
+1098,Bob McCauley,Myanmar,Natural / Dry,8.0,7.08,7.0,7.33,7.08,6.92,80.25
+1099,U Htun Htun,Myanmar,Natural / Dry,7.42,7.0,7.08,7.0,7.17,7.33,80.25
+1100,Gloria Antonieta Escobar Urrutia,Nicaragua,Washed / Wet,7.08,6.92,7.0,7.25,7.5,7.25,80.25
+1101,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.5,7.08,7.67,7.67,7.42,7.58,80.25
+1102,Honor dela Fuente,Colombia,Washed / Wet,7.42,8.0,7.83,7.75,8.08,7.58,80.25
+1103,CQI Taiwan ICP CQI,Taiwan,Semi-washed / Semi-pulped,7.25,7.08,7.25,7.25,7.17,7.25,80.25
+1104,The Coffee Source Inc.,Guatemala,Washed / Wet,7.0,7.17,7.33,7.33,7.0,7.17,80.25
+1105,SAUL M. HERNANDEZ RAMIREZ,Mexico,Washed / Wet,7.58,7.33,7.17,7.25,6.75,7.0,80.25
+1106,"Sunvirtue Co., Ltd.",Vietnam,Other,7.42,7.25,7.25,7.58,7.42,7.33,80.17
+1107,"Exportadora Atlantic, S.A.",Nicaragua,Washed / Wet,7.17,7.08,7.08,7.33,7.25,7.08,80.17
+1108,CADEXSA,Honduras,Washed / Wet,7.25,7.25,7.0,7.17,7.08,7.08,80.17
+1109,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.33,7.33,7.0,7.17,7.17,7.17,80.17
+1110,PABLO ENRIQUE MARTINEZ GAMA,Mexico,Washed / Wet,7.33,7.08,6.92,7.42,7.25,7.08,80.17
+1111,ISRAEL EDUARDO PAZ GARCIA,Mexico,Washed / Wet,7.58,7.42,7.33,7.5,7.08,7.17,80.17
+1112,MARCO VIRGILIO RAMIREZ TELIZ,Mexico,Washed / Wet,7.33,7.33,7.17,7.08,7.25,7.0,80.17
+1113,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.33,7.33,7.0,7.33,7.0,7.0,80.17
+1114,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.58,7.5,7.33,7.33,7.67,7.33,80.17
+1115,Brayan Cunha Souza,Brazil,Pulped natural / honey,7.17,7.17,7.0,7.17,7.25,7.25,80.08
+1116,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,7.42,7.25,7.25,7.17,7.0,7.0,80.08
+1117,Honor dela Fuente,Nicaragua,Natural / Dry,7.25,7.17,6.92,7.25,7.17,7.25,80.08
+1118,CQI Taiwan ICP CQI,Taiwan,Other,7.25,7.25,7.25,7.25,7.08,7.0,80.08
+1119,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,7.25,7.25,7.25,7.0,7.25,7.08,80.08
+1120,CQI Taiwan ICP CQI,Taiwan,Semi-washed / Semi-pulped,7.25,7.25,7.25,7.08,7.17,7.08,80.08
+1121,ISRAEL EDUARDO PAZ GARCIA,Mexico,Washed / Wet,7.33,7.17,7.25,7.08,7.08,7.08,80.08
+1122,FEDERICO PACHECO PEREZ,Mexico,Washed / Wet,7.25,7.08,7.0,7.17,7.33,7.17,80.08
+1123,"COMERCIAL INTERNACIONAL EXPORTADORA, S.A.",Nicaragua,Washed / Wet,7.33,7.08,6.92,7.08,7.42,7.17,80.0
+1124,Ngu Shwe Li,Myanmar,Washed / Wet,7.17,7.33,7.0,7.42,7.17,7.0,80.0
+1125,Kurt Kappeli,Mexico,Washed / Wet,7.58,7.75,7.42,7.5,7.5,7.5,80.0
+1126,CQI Taiwan ICP CQI,Taiwan,Washed / Wet,7.25,7.25,7.25,7.0,7.25,7.0,80.0
+1127,Doi Tung Development Project,Thailand,Washed / Wet,7.33,6.67,7.08,7.42,7.42,7.08,80.0
+1128,PABLO ENRIQUE MARTINEZ GAMA,Mexico,Washed / Wet,7.25,7.25,7.08,7.17,7.33,7.33,80.0
+1129,SEMIRAMIS CASAS VELAZQUEZ,Mexico,Washed / Wet,7.08,7.33,7.0,7.33,7.08,7.0,80.0
+1130,Ethiopia Commodity Exchange,Ethiopia,,7.42,7.42,7.5,7.92,7.75,7.58,80.0
+1131,Federacion Nacional de Cafeteros,Colombia,Washed / Wet,7.83,7.67,7.58,7.75,7.83,7.17,79.92
+1132,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.5,7.0,7.0,6.92,7.33,7.17,79.92
+1133,CALIXTO GUILLEN VAZQUEZ,Mexico,Washed / Wet,7.33,7.08,7.08,7.33,7.42,7.17,79.92
+1134,ALEJANDRO GARCIA PALACIOS,Mexico,Washed / Wet,7.17,7.17,6.92,7.25,7.33,7.08,79.92
+1135,CHRISTINA DUSING,Mexico,Washed / Wet,7.5,7.17,7.0,7.17,7.25,7.08,79.92
+1136,MONTEGRANDE,Mexico,Washed / Wet,7.17,7.08,7.08,7.08,7.5,7.33,79.92
+1137,PABLO ENRIQUE MARTINEZ GAMA,Mexico,Natural / Dry,7.33,7.25,7.0,7.42,7.17,7.17,79.92
+1138,JESUS CARLOS CADENA VALDIVIA,Mexico,Washed / Wet,7.17,7.33,7.08,7.58,7.33,7.08,79.92
+1139,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.5,7.42,7.58,7.42,7.5,7.58,79.92
+1140,Kennedy Macharia,Kenya,Washed / Wet,7.0,7.08,7.0,7.17,7.25,7.25,79.83
+1141,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.33,7.25,6.92,7.33,7.25,7.33,79.83
+1142,Asociacion Aldea Global Jinotega,Nicaragua,Washed / Wet,6.83,7.17,7.17,6.92,7.5,7.08,79.83
+1143,SERGIO DE LA VEQUIA BERNARDI,Mexico,Washed / Wet,7.17,7.08,7.0,7.25,7.5,7.0,79.83
+1144,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.58,7.08,6.83,7.17,7.5,7.17,79.83
+1145,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.42,7.25,7.58,7.33,7.42,79.75
+1146,"Lin, Che-Hao Krude",Taiwan,Natural / Dry,7.75,7.33,7.17,7.33,7.67,7.83,79.75
+1147,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,7.08,7.08,7.25,7.0,7.17,7.17,79.75
+1148,Doi Tung Development Project,Thailand,Washed / Wet,7.25,7.08,6.92,7.5,7.08,6.92,79.75
+1149,Dane Loraas,Peru,Washed / Wet,7.0,7.08,7.0,7.25,7.5,7.42,79.75
+1150,The Coffee Source Inc.,Costa Rica,Washed / Wet,7.58,7.5,7.67,7.75,7.67,7.58,79.75
+1151,FREDY GORDILLO REYES,Mexico,Washed / Wet,7.58,7.08,7.0,7.0,7.5,6.92,79.75
+1152,LEONIDES DE LA CRUZ LOPEZ,Mexico,Washed / Wet,7.58,7.08,6.92,7.58,7.5,6.92,79.75
+1153,CALIXTO GUILLEN VAZQUEZ,Mexico,Washed / Wet,7.25,7.08,7.0,7.17,7.17,7.08,79.75
+1154,ISRAEL EDUARDO PAZ GARCIA,Mexico,Washed / Wet,7.25,7.17,7.17,7.08,7.17,7.0,79.75
+1155,ALFREDO BOJALIL,Mexico,Washed / Wet,7.33,7.25,7.0,7.08,7.08,7.0,79.75
+1156,LUSSO LAB,Guatemala,Washed / Wet,7.58,7.33,7.5,7.33,7.0,7.33,79.75
+1157,MONTEGRANDE,Mexico,Washed / Wet,7.25,6.83,6.92,7.08,7.25,7.08,79.75
+1158,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.42,7.42,7.25,7.58,7.42,7.33,79.67
+1159,Consejo Salvadoreno del Cafe,El Salvador,Washed / Wet,7.25,7.08,7.0,6.83,7.33,7.17,79.67
+1160,Doi Tung Development Project,Thailand,Washed / Wet,6.92,7.17,6.83,7.42,7.17,7.08,79.67
+1161,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.0,6.83,7.08,7.08,7.17,79.67
+1162,FREDY GORDILLO REYES,Mexico,Washed / Wet,7.42,7.25,6.83,7.58,7.17,6.58,79.67
+1163,SAUL M. HERNANDEZ RAMIREZ,Mexico,Washed / Wet,7.33,7.17,7.0,6.75,7.08,7.0,79.67
+1164,ALFREDO BOJALIL,Mexico,Washed / Wet,6.92,7.17,7.17,7.17,7.08,7.08,79.67
+1165,Doi Tung Development Project,Thailand,,7.17,7.17,7.0,7.0,7.25,6.92,79.67
+1166,OBED RENDON PONCE,Mexico,Washed / Wet,7.08,7.0,6.92,7.33,7.25,7.08,79.58
+1167,ARMANDO LUIS POHLENZ MARTINEZ,Mexico,Washed / Wet,7.25,6.92,6.92,7.33,7.25,7.0,79.58
+1168,Exportadora de Cafe Condor S.A,Colombia,,7.25,7.17,7.0,6.75,7.17,7.33,79.58
+1169,Carl Walker,Guatemala,,7.08,7.0,6.83,7.33,7.25,7.0,79.58
+1170,COOPERATIVA EL GORRION R.L,Nicaragua,Natural / Dry,6.92,6.92,7.0,7.42,7.25,7.0,79.5
+1171,CQI Taiwan ICP CQI,Taiwan,Natural / Dry,6.92,7.0,7.17,7.0,7.42,7.0,79.5
+1172,Exportadora de Cafe Condor S.A,Colombia,Washed / Wet,7.83,7.5,7.42,7.42,7.67,7.5,79.5
+1173,ARMANDO LUIS POHLENZ MARTINEZ,Mexico,Washed / Wet,7.25,7.08,6.92,7.25,7.58,7.08,79.5
+1174,MARIO JOSE FERNANDEZ,Mexico,Washed / Wet,7.25,7.33,7.0,7.25,7.17,7.17,79.5
+1175,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.08,7.33,7.25,7.58,7.33,7.42,79.42
+1176,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.25,7.33,6.83,7.0,7.0,7.17,79.42
+1177,ADRIANA TORRES RICO QUEVEDO,Mexico,Washed / Wet,7.0,6.83,6.83,7.42,7.33,7.17,79.42
+1178,Rre Kunene,Cote d'Ivoire,Washed / Wet,7.42,7.25,6.83,7.0,7.33,7.08,79.33
+1179,The Coffee Source Inc.,Colombia,Washed / Wet,7.42,7.25,6.75,7.25,7.42,7.25,79.33
+1180,ERIC JESUS CORDOBA ARROYO,Mexico,Washed / Wet,7.0,7.0,6.83,7.33,7.42,6.92,79.33
+1181,ERIC JESUS CORDOBA ARROYO,Mexico,Washed / Wet,7.42,7.17,7.08,7.17,7.08,7.08,79.33
+1182,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.17,6.5,6.33,7.25,7.58,7.33,79.33
+1183,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,7.08,6.83,6.83,7.25,7.42,7.08,79.25
+1184,MARCO VIRGILIO RAMIREZ TELIZ,Mexico,Washed / Wet,7.0,7.0,6.92,7.17,7.17,7.08,79.25
+1185,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.33,7.42,7.33,7.42,7.5,7.42,79.17
+1186,Janny Marlith Torres,Honduras,Washed / Wet,7.58,7.0,6.75,6.92,7.0,6.92,79.17
+1187,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.08,7.0,6.92,7.42,7.0,6.92,79.17
+1188,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.25,7.17,6.75,7.25,7.0,6.92,79.17
+1189,Brent Hall,Costa Rica,Washed / Wet,7.17,7.42,7.5,8.0,7.25,7.83,79.17
+1190,ISRAEL EDUARDO PAZ GARCIA,Mexico,Washed / Wet,7.25,7.08,6.92,7.08,7.17,7.17,79.17
+1191,JULIO CESAR ROBLES FLORES,Mexico,Washed / Wet,7.17,6.92,6.92,7.08,7.17,7.0,79.17
+1192,Masamichi Hiroike,Mexico,,6.75,6.75,6.83,7.25,7.58,7.08,79.17
+1193,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.58,7.67,7.42,7.42,7.67,7.67,79.08
+1194,German Negron,United States (Puerto Rico),Washed / Wet,7.42,7.08,6.75,7.33,7.33,6.92,79.08
+1195,ISRAEL EDUARDO PAZ GARCIA,Mexico,Washed / Wet,7.33,7.0,6.92,7.25,7.33,7.08,79.08
+1196,JUANA RODRIGUEZ GUTIERREZ,Mexico,Washed / Wet,7.25,7.08,6.75,7.33,7.42,7.0,79.08
+1197,BALBINO RAMIREZ FLORES,Mexico,Washed / Wet,7.17,7.25,7.25,7.17,7.25,7.08,79.08
+1198,Racafe & Cia S.C.A,,,6.75,6.75,6.42,6.83,7.58,7.5,79.08
+1199,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.33,7.17,6.58,7.42,7.08,6.83,79.0
+1200,CAFES FINOS DE EXPORTACION S DE R.L.,Honduras,Washed / Wet,7.0,7.0,7.0,7.0,7.0,7.0,79.0
+1201,Sustainable Harvest Coffee,Peru,Washed / Wet,7.67,7.17,7.08,7.25,8.0,7.5,79.0
+1202,GONZALO DE AQUINO FLORES,Mexico,Natural / Dry,6.75,7.08,6.67,7.25,7.17,7.08,79.0
+1203,ISRAEL EDUARDO PAZ GARCIA,Mexico,Semi-washed / Semi-pulped,7.5,7.17,6.92,7.5,7.25,7.0,79.0
+1204,JUAN AVENAMAR RODRIGUEZ FUNEZ,Mexico,Washed / Wet,7.17,6.83,6.83,7.25,7.17,6.92,79.0
+1205,ALFREDO BOJALIL,Mexico,Washed / Wet,7.33,7.0,6.75,7.08,7.17,7.25,78.92
+1206,ISRAEL EDUARDO PAZ GARCIA,Mexico,Washed / Wet,7.5,7.0,6.92,7.08,6.92,6.75,78.92
+1207,"Exportadora Atlantic, S.A.",Nicaragua,Other,7.17,7.0,6.92,7.0,7.0,7.0,78.83
+1208,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.5,6.92,6.92,7.25,7.58,7.42,78.75
+1209,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.33,7.08,6.33,7.25,7.0,7.0,78.75
+1210,OCTAVIO AUGUSTO DIAZ TREJO,Mexico,Washed / Wet,7.25,6.83,6.83,7.0,7.17,7.0,78.75
+1211,DAMASO MARTINEZ PEREZ,Mexico,Semi-washed / Semi-pulped,7.25,7.33,7.17,7.25,7.08,7.0,78.75
+1212,"PRODUCTORES DE ESPECIALIDAD EMILIANO ZAPEATA, SPR.",Mexico,Washed / Wet,7.67,7.17,6.83,7.33,7.58,7.17,78.75
+1213,Adam Ciruli Ye,China,Washed / Wet,7.0,6.92,6.83,7.17,7.17,7.17,78.67
+1214,JUAN GARCIA HERNANDEZ,Mexico,Washed / Wet,6.92,6.92,6.67,7.25,7.17,6.92,78.67
+1215,"Exportadora Atlantic, S.A.",Nicaragua,,7.08,7.0,6.75,6.83,7.08,6.92,78.58
+1216,"Exportadora Atlantic, S.A.",Nicaragua,Natural / Dry,6.83,7.08,6.92,6.75,7.25,7.08,78.58
+1217,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.33,7.17,6.92,7.58,7.25,7.17,78.58
+1218,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,6.83,6.75,7.17,7.25,7.0,6.92,78.58
+1219,ALFREDO BOJALIL,Mexico,Washed / Wet,7.0,7.0,6.75,7.33,6.92,6.92,78.58
+1220,ORGANIZACIONES DE PRODUCTORES DE CAFE COLIMENSE,Mexico,Washed / Wet,7.92,7.58,7.58,7.92,7.92,7.5,78.58
+1221,Kona Pacific Farmers Cooperative,United States (Hawaii),,7.92,6.83,7.08,7.42,6.75,7.33,78.58
+1222,Kurt Kappeli,Mexico,Washed / Wet,7.25,6.75,6.92,6.92,7.25,7.58,78.5
+1223,ROSARIO MIGUEL HERNANDEZ,Mexico,Washed / Wet,7.08,6.83,6.83,7.0,7.0,6.92,78.5
+1224,FRANCISCO RUIZ NUNEZ,Mexico,Washed / Wet,7.25,7.17,7.0,6.83,7.58,7.08,78.5
+1225,BOURBON SPECIALTY COFFEES,Brazil,Natural / Dry,6.83,7.0,6.92,7.08,6.92,6.83,78.42
+1226,ISRAEL EDUARDO PAZ GARCIA,Mexico,Washed / Wet,7.58,7.17,7.0,7.17,7.33,7.0,78.42
+1227,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.5,7.75,7.58,7.83,7.92,7.92,78.33
+1228,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.17,6.5,6.67,7.0,7.17,7.17,78.33
+1229,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.17,7.17,6.5,7.17,7.0,6.83,78.33
+1230,PABLO CERVANTES MORELOS        ,Mexico,Natural / Dry,7.25,7.25,7.0,7.5,7.33,7.42,78.33
+1231,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.17,6.08,6.17,7.25,7.33,7.33,78.33
+1232,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.5,7.5,7.33,7.58,7.5,7.42,78.25
+1233,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.42,7.33,7.33,7.5,7.67,7.75,78.25
+1234,SanJava Coffee,Indonesia,Washed / Wet,6.92,6.83,6.92,6.92,6.92,6.83,78.17
+1235,GUSTAVO AMIEVA GONZALEZ,Mexico,Washed / Wet,7.08,6.83,6.67,7.25,7.25,6.92,78.08
+1236,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,7.5,7.08,7.33,7.17,7.5,7.5,78.0
+1237,CAFES FINOS DE EXPORTACION S DE R.L.,Honduras,Natural / Dry,6.83,7.0,6.67,7.0,7.0,6.83,78.0
+1238,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.58,7.33,7.5,7.42,7.5,7.33,78.0
+1239,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.42,7.25,6.83,7.33,7.0,6.92,78.0
+1240,Samuel Eli Gurel,China,Washed / Wet,7.33,7.17,6.92,7.08,7.33,7.0,78.0
+1241,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.0,6.83,6.83,7.17,6.67,6.83,78.0
+1242,ALEJANDRO GARCIA PALACIOS,Mexico,Washed / Wet,7.25,7.33,7.0,7.0,7.25,7.08,78.0
+1243,Mao-Heng Chu,Colombia,,7.42,7.17,7.0,7.17,7.67,7.17,78.0
+1244,Santa Laura Exportadora de Cafe S.L.E.C. S.A.,Costa Rica,Washed / Wet,7.5,7.25,7.42,7.0,7.08,6.83,77.92
+1245,GUSTAVO ABARCA SOLIS,Mexico,Washed / Wet,7.42,7.25,7.0,7.0,7.25,7.08,77.92
+1246,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.17,6.17,6.17,7.08,7.33,6.83,77.92
+1247,"BENCAFE, S. A.",Nicaragua,,7.42,7.0,7.0,7.17,7.08,7.0,77.83
+1248,Cafe Politico,Brazil,Washed / Wet,7.0,6.75,6.67,6.83,7.08,6.83,77.83
+1249,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.0,6.83,6.67,7.17,6.83,6.83,77.83
+1250,"Lin, Che-Hao Krude",Taiwan,Washed / Wet,7.17,6.75,6.58,7.33,7.33,7.17,77.67
+1251,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.58,7.67,7.58,7.67,7.42,7.42,77.58
+1252,STEPHANY ESCAMILLA FEMAT,Mexico,Washed / Wet,7.17,6.75,6.58,6.75,6.83,6.75,77.5
+1253,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.08,6.92,6.33,7.0,6.92,7.0,77.42
+1254,Ipanema Coffees,Brazil,Natural / Dry,7.5,7.33,7.42,7.58,7.58,6.92,77.33
+1255,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.33,7.0,6.83,7.17,7.17,7.17,77.33
+1256,ISRAEL EDUARDO PAZ GARCIA,Mexico,Washed / Wet,7.33,7.0,6.67,7.0,6.92,6.92,77.33
+1257,Myriam Kaplan-Pasternak,Haiti,Washed / Wet,6.83,6.83,6.83,6.75,6.92,6.92,77.25
+1258,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.08,6.92,6.83,6.67,7.58,7.42,77.25
+1259,ALEJANDRO GARCIA PALACIOS,Mexico,Washed / Wet,7.08,7.0,7.0,7.25,7.33,7.25,77.17
+1260,Andrew Bowman,Peru,Washed / Wet,7.42,7.75,7.42,7.67,7.92,7.83,77.0
+1261,Joshua Marsceau,India,Natural / Dry,7.67,7.33,7.17,6.67,7.17,7.42,76.83
+1262,Masamichi Hiroike,Mexico,,6.67,6.33,6.42,6.83,7.0,6.92,76.75
+1263,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,6.42,6.5,6.5,7.33,6.33,6.92,76.5
+1264,HOMERO ANTONIO DE ANDA ANDRADE,Mexico,Washed / Wet,7.17,6.58,6.58,7.0,7.25,6.58,76.42
+1265,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,7.0,6.83,7.5,7.17,7.33,76.33
+1266,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,6.17,6.5,6.5,7.17,7.0,6.83,76.33
+1267,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.25,7.08,6.83,7.17,7.33,6.83,76.25
+1268,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.5,7.33,7.33,7.58,7.67,7.25,76.17
+1269,ISRAEL EDUARDO PAZ GARCIA,Mexico,Washed / Wet,7.42,7.0,6.83,7.08,6.92,6.83,76.17
+1270,William Ho,Indonesia,Natural / Dry,7.33,7.0,6.5,6.08,7.58,6.33,76.17
+1271,GUILLERMO EDUARDO BOBADILLA MUGUIRA,Mexico,Washed / Wet,7.08,6.83,6.83,7.17,7.17,7.08,76.08
+1272,CAFES FINOS DE EXPORTACION S DE R.L.,Honduras,Natural / Dry,6.83,6.83,6.67,6.83,7.0,6.83,76.0
+1273,Ana Gonzales,Philippines,Washed / Wet,6.83,6.5,6.5,6.92,6.75,7.0,75.83
+1274,Volcafe Ltda. - Brasil,Brazil,Natural / Dry,7.17,7.0,6.83,7.5,7.17,7.0,75.67
+1275,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.92,7.58,7.17,7.58,7.33,7.17,75.58
+1276,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,6.67,6.5,6.33,7.0,7.17,6.75,75.58
+1277,JUANA RODRIGUEZ GUTIERREZ,Mexico,Washed / Wet,7.5,7.25,6.92,7.0,7.17,6.83,75.5
+1278,FRANCISCO HERNANDEZ LORENZO,Mexico,Washed / Wet,7.17,6.92,6.67,6.83,7.25,7.75,75.17
+1279,MONTEGRANDE,Mexico,Washed / Wet,7.25,6.83,6.67,7.08,7.17,6.83,75.17
+1280,MARTIN JIMENEZ CASIANO,Mexico,Washed / Wet,7.17,7.17,6.83,7.17,7.42,6.67,75.17
+1281,"GRUPO JUVENIL MAGTAYANI, AC",Mexico,Washed / Wet,7.0,6.92,6.75,6.92,7.17,6.83,75.0
+1282,ISRAEL EDUARDO PAZ GARCIA,Mexico,Washed / Wet,7.08,6.75,6.58,7.0,7.0,6.75,74.92
+1283,PABLO ENRIQUE MARTINEZ GAMA,Mexico,Washed / Wet,7.33,6.75,6.67,7.25,7.5,7.0,74.83
+1284,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,6.75,6.5,6.17,7.0,7.25,6.75,74.75
+1285,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,6.75,6.67,6.17,7.17,7.0,6.58,74.75
+1286,NESTOR MENDEZ GOMEZ,Mexico,Washed / Wet,7.08,7.0,6.83,7.5,7.33,6.83,74.67
+1287,Eileen Koyanagi,United States (Hawaii),Natural / Dry,7.5,7.25,7.0,7.25,7.42,7.33,74.42
+1288,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,6.5,6.33,6.5,7.5,7.33,6.83,74.33
+1289,JORGE OCTAVIO ESCAMILLA PRADO,Mexico,Washed / Wet,7.0,6.58,6.67,6.83,7.08,6.83,74.33
+1290,MYRNA ROXANA GALVEZ GONZALEZ,Mexico,Washed / Wet,6.92,6.42,6.17,7.33,7.25,6.75,74.0
+1291,EUGENE HOLMAN PEW,Mexico,Washed / Wet,7.67,7.0,7.17,7.58,7.33,7.33,73.83
+1292,Kona Pacific Farmers Cooperative,United States (Hawaii),Natural / Dry,7.17,7.17,7.17,7.58,7.67,6.92,73.67
+1293,BOURBON SPECIALTY COFFEES,Brazil,,7.25,6.58,6.58,7.0,7.0,6.42,73.5
+1294,CAFES FINOS DE EXPORTACION S DE R.L.,Honduras,Washed / Wet,7.0,7.17,6.83,7.17,7.0,7.17,73.42
+1295,Kurt Kappeli,Mexico,Washed / Wet,7.08,7.08,6.92,7.08,6.92,6.92,72.92
+1296,Honor dela Fuente,Colombia,Natural / Dry,8.0,7.33,7.75,7.33,7.42,7.67,72.83
+1297,Eileen Koyanagi,United States (Hawaii),Natural / Dry,6.92,6.92,6.92,7.5,7.58,7.17,72.58
+1298,Myriam Kaplan-Pasternak,Haiti,,6.92,6.75,7.08,7.17,7.33,6.67,72.33
+1299,Santa Laura Exportadora de Cafe S.L.E.C. S.A.,Costa Rica,Washed / Wet,6.33,6.5,6.33,6.83,6.33,6.5,71.75
+1300,JOSE ARMANDO NORBERTO BORZANI LEMINI,Mexico,Washed / Wet,6.92,6.92,6.92,6.92,7.17,7.0,71.08
+1301,RICARDO AARON SAMPIERI MARINI,Mexico,Washed / Wet,6.5,6.67,6.42,7.17,7.33,6.5,71.0
+1302,Kurt Kappeli,Mexico,Washed / Wet,6.92,7.0,6.83,6.92,7.42,6.92,70.75
+1303,Volcafe Ltda. - Brasil,Brazil,Natural / Dry,7.0,7.0,6.83,7.0,7.33,6.83,70.67
+1304,CADEXSA,Honduras,Washed / Wet,6.67,6.5,6.17,6.67,6.83,6.17,69.33
+1305,CADEXSA,Honduras,Washed / Wet,7.0,6.17,6.17,6.67,6.5,6.17,69.17
+1306,CADEXSA,Honduras,Washed / Wet,7.0,6.33,6.17,6.5,6.67,6.17,69.17
+1307,JUAN CARLOS GARCIA LOPEZ,Mexico,Washed / Wet,7.08,6.83,6.25,7.42,7.25,6.75,68.33
+1308,Myriam Kaplan-Pasternak,Haiti,Natural / Dry,6.75,6.58,6.42,6.67,7.08,6.67,67.92
+1309,"Exportadora Atlantic, S.A.",Nicaragua,Other,7.25,6.58,6.33,6.25,6.42,6.08,63.08
+1310,Juan Luis Alvarado Romero,Guatemala,Washed / Wet,7.5,6.67,6.67,7.67,7.33,6.67,59.83
+1312,Bismarck Castro,Honduras,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
