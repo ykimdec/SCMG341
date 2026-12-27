@@ -1,0 +1,1001 @@
+id,years_as_customer,orders_per_year,avg_order_value,distinct_products,rush_order_pct,days_to_pay,order_channel,industry
+1,5,22,1312.51,33,75,34,Sales rep,Hospitality
+2,6,44,793.23,86,11,28,Online,Retail
+3,11,9,8364.41,58,3,45,Online,Construction
+4,18,51,1153.82,108,14,22,Online,Manufacturing
+5,5,10,1759.02,28,55,46,Online,Retail
+6,7,13,9690.38,26,4,45,Phone,Construction
+7,13,34,726.9,130,22,21,Sales rep,Manufacturing
+8,5,6,277.97,12,18,15,Online,Construction
+9,4,4,886.44,9,21,28,Phone,Construction
+10,5,31,1791.98,25,53,43,Phone,Hospitality
+11,6,12,2056.97,31,60,54,Online,Hospitality
+12,1,26,1281.53,51,58,52,Online,Hospitality
+13,15,29,436.43,111,16,37,Phone,Manufacturing
+14,11,50,1104.34,94,29,29,Online,Manufacturing
+15,15,43,588.71,72,5,50,Sales rep,Manufacturing
+16,9,53,1299.67,93,33,40,Online,Manufacturing
+17,11,33,910.51,77,2,27,Sales rep,Hospitality
+18,1,4,237.54,22,33,37,Phone,Retail
+19,6,29,1488.73,31,71,45,Sales rep,Hospitality
+20,2,5,280.86,8,22,39,Sales rep,Manufacturing
+21,8,8,7895.69,46,8,52,Phone,Manufacturing
+22,15,53,830.62,108,1,21,Sales rep,Manufacturing
+23,16,24,783.57,115,1,30,Online,Manufacturing
+24,3,6,1387.58,28,77,39,Online,Construction
+25,3,5,652.42,12,32,17,Online,Construction
+26,5,5,491.57,11,19,22,Phone,Retail
+27,9,4,5357.54,36,18,50,Online,Construction
+28,14,60,574.25,137,0,39,Online,Manufacturing
+29,12,111,657.43,94,6,36,Online,Manufacturing
+30,3,5,249.17,6,2,26,Online,Retail
+31,9,20,1798.57,13,73,39,Sales rep,Retail
+32,12,5,8849.8,41,8,48,Online,Construction
+33,16,17,882.1,83,31,41,Online,Manufacturing
+34,7,5,11564.05,37,15,51,Sales rep,Construction
+35,5,5,153.28,14,4,29,Phone,Retail
+36,11,36,765.87,73,34,18,Online,Manufacturing
+37,5,26,2670.56,43,84,43,Phone,Hospitality
+38,9,54,620.8,68,13,39,Phone,Manufacturing
+39,1,8,543.58,9,31,33,Sales rep,Manufacturing
+40,9,5,11072.24,36,4,49,Sales rep,Retail
+41,9,8,7934.83,45,28,66,Sales rep,Construction
+42,3,11,7235.39,43,19,49,Phone,Construction
+43,8,7,11196.18,49,35,41,Online,Construction
+44,16,97,606.36,122,10,29,Sales rep,Manufacturing
+45,14,5,5677.95,56,16,51,Sales rep,Construction
+46,7,5,32115.97,35,7,50,Online,Manufacturing
+47,10,10,9324.69,35,11,43,Sales rep,Hospitality
+48,13,28,414.72,90,13,36,Online,Construction
+49,2,10,348.88,17,17,43,Phone,Hospitality
+50,5,4,742.09,13,12,38,Phone,Retail
+51,10,78,358.38,64,19,32,Sales rep,Construction
+52,7,23,1653.85,12,68,53,Sales rep,Hospitality
+53,3,3,515.41,12,14,21,Online,Construction
+54,13,39,784.77,118,15,36,Online,Manufacturing
+55,6,49,836.88,72,22,32,Sales rep,Retail
+56,2,3,426.14,7,19,20,Online,Retail
+57,1,8,338.32,14,32,21,Online,Retail
+58,11,16,8623.18,31,4,46,Phone,Construction
+59,8,32,963.56,79,11,29,Phone,Manufacturing
+60,15,52,461.61,84,22,38,Online,Hospitality
+61,1,6,461.61,12,44,33,Sales rep,Construction
+62,18,61,492.67,113,8,40,Phone,Manufacturing
+63,8,30,855.82,81,8,31,Online,Manufacturing
+64,8,46,367.66,55,6,23,Phone,Manufacturing
+65,21,35,874.28,89,22,22,Online,Manufacturing
+66,1,41,2241.07,21,70,21,Online,Manufacturing
+67,8,74,1114.52,98,0,38,Online,Manufacturing
+68,15,23,1251.63,80,15,32,Phone,Manufacturing
+69,5,27,1709.3,27,57,27,Online,Hospitality
+70,6,8,15101.54,64,14,53,Sales rep,Construction
+71,8,10,13614.29,44,6,44,Phone,Construction
+72,5,30,564.75,99,13,24,Sales rep,Manufacturing
+73,4,17,1958.4,52,77,37,Online,Hospitality
+74,4,8,477.09,13,16,30,Online,Hospitality
+75,1,5,499.89,6,28,31,Sales rep,Retail
+76,7,5,16727.57,29,10,58,Online,Hospitality
+77,12,34,536.38,119,15,25,Phone,Manufacturing
+78,2,12,2980.12,22,80,46,Online,Manufacturing
+79,3,3,542.48,18,10,15,Online,Retail
+80,3,25,3031.8,26,74,26,Online,Manufacturing
+81,10,105,375.13,105,45,28,Phone,Manufacturing
+82,1,10,7283.35,45,25,47,Phone,Manufacturing
+83,4,3,796.44,9,17,20,Sales rep,Retail
+84,14,25,685.97,95,14,25,Online,Hospitality
+85,11,5,8132.62,26,17,48,Sales rep,Manufacturing
+86,10,41,535.64,129,10,30,Phone,Construction
+87,16,68,547.23,117,12,25,Online,Manufacturing
+88,3,15,2803.95,22,44,46,Sales rep,Hospitality
+89,12,7,7764.42,42,8,31,Phone,Construction
+90,1,10,597.45,8,5,21,Online,Hospitality
+91,5,3,311.04,11,10,17,Sales rep,Retail
+92,13,51,926.23,54,12,36,Online,Manufacturing
+93,14,9,11718.65,35,10,51,Online,Construction
+94,5,3,527.22,20,17,25,Phone,Hospitality
+95,8,7,13580.53,29,16,52,Phone,Construction
+96,13,6,9317.79,55,30,45,Online,Construction
+97,10,6,21265.2,35,12,32,Sales rep,Manufacturing
+98,8,6,8558.79,17,10,44,Sales rep,Construction
+99,3,27,2318.15,33,61,49,Online,Retail
+100,7,6,6432.76,44,25,41,Sales rep,Retail
+101,3,12,1736.71,26,52,40,Online,Hospitality
+102,18,51,886.58,108,5,30,Sales rep,Manufacturing
+103,13,5,14576.05,16,22,56,Sales rep,Construction
+104,9,9,8998.02,57,17,40,Phone,Construction
+105,4,23,2878.66,25,74,51,Sales rep,Hospitality
+106,13,59,549.56,91,14,33,Online,Manufacturing
+107,7,23,852.9,63,1,38,Online,Manufacturing
+108,7,9,6862.01,42,17,33,Phone,Construction
+109,4,3,300.25,1,4,25,Online,Manufacturing
+110,2,8,272.83,12,6,24,Sales rep,Manufacturing
+111,16,5,6344.55,60,44,24,Sales rep,Construction
+112,4,36,1886.69,16,56,27,Sales rep,Manufacturing
+113,8,6,6124.4,28,10,53,Online,Manufacturing
+114,4,18,3207.7,19,64,30,Online,Hospitality
+115,1,27,1334.25,46,70,46,Sales rep,Retail
+116,3,4,147.88,6,19,27,Sales rep,Retail
+117,10,40,442.58,124,8,29,Sales rep,Manufacturing
+118,12,6,9877.37,23,26,62,Online,Manufacturing
+119,8,6,8055.8,42,11,47,Online,Construction
+120,6,4,15398.38,60,10,52,Sales rep,Construction
+121,5,3,166.64,10,9,35,Sales rep,Hospitality
+122,8,5,8886.83,45,35,44,Online,Construction
+123,11,42,730.73,103,13,35,Phone,Retail
+124,5,5,4843.04,27,32,46,Online,Hospitality
+125,8,45,894.88,105,21,30,Sales rep,Manufacturing
+126,2,40,1599.52,17,43,35,Phone,Retail
+127,7,13,528.22,11,19,46,Online,Retail
+128,10,71,812.62,145,20,25,Online,Manufacturing
+129,6,6,9511.72,46,11,42,Phone,Construction
+130,12,45,975.66,86,10,31,Online,Construction
+131,5,26,4617.27,37,72,37,Phone,Hospitality
+132,10,8,15345.67,43,28,42,Phone,Construction
+133,1,6,358.79,15,9,21,Online,Retail
+134,10,75,575.29,69,12,31,Online,Manufacturing
+135,2,25,3442.77,23,57,36,Online,Hospitality
+136,3,31,1419.43,18,84,54,Sales rep,Hospitality
+137,2,25,1703.06,37,60,40,Online,Retail
+138,5,13,1567.49,19,68,35,Online,Construction
+139,5,18,848.29,31,43,41,Phone,Construction
+140,8,3,7407.2,33,39,36,Online,Construction
+141,6,21,2131.67,27,82,29,Online,Hospitality
+142,6,7,9721.09,43,22,55,Phone,Construction
+143,1,27,2345.69,36,64,47,Phone,Hospitality
+144,1,28,1192.92,40,60,31,Sales rep,Hospitality
+145,3,11,737.99,15,10,40,Sales rep,Retail
+146,7,39,1060.65,85,14,38,Sales rep,Retail
+147,5,3,293.35,17,18,10,Sales rep,Retail
+148,11,5,13002.92,11,17,45,Phone,Hospitality
+149,7,5,244.1,8,41,34,Phone,Retail
+150,6,9,14861.85,17,10,52,Online,Construction
+151,4,7,674.5,18,6,26,Online,Construction
+152,2,6,250.18,3,22,20,Sales rep,Retail
+153,10,8,3228.13,67,19,45,Sales rep,Hospitality
+154,3,11,403.78,17,23,26,Online,Retail
+155,2,2,584.98,5,4,33,Phone,Hospitality
+156,1,5,187.94,13,18,29,Online,Construction
+157,5,10,12798.16,38,16,44,Online,Construction
+158,2,15,302.88,8,14,35,Online,Retail
+159,3,4,660.85,3,1,38,Online,Retail
+160,7,6,516.17,4,19,35,Online,Hospitality
+161,16,39,724.46,57,6,25,Phone,Manufacturing
+162,12,15,9692.06,26,22,44,Phone,Construction
+163,13,39,426.27,60,8,28,Phone,Manufacturing
+164,3,4,292.33,5,6,34,Sales rep,Retail
+165,12,53,636.11,122,9,26,Online,Manufacturing
+166,14,12,7930.31,44,21,34,Sales rep,Construction
+167,15,27,613.49,103,8,42,Online,Manufacturing
+168,11,8,7845.61,32,14,41,Online,Hospitality
+169,1,7,511.6,21,1,31,Online,Retail
+170,2,7,481.27,9,35,28,Sales rep,Retail
+171,14,30,924.75,106,5,36,Phone,Manufacturing
+172,13,8,11493.91,58,23,39,Phone,Construction
+173,12,22,1241.78,95,4,33,Phone,Manufacturing
+174,6,40,1127.0,117,8,36,Sales rep,Manufacturing
+175,8,23,2173.29,26,43,33,Sales rep,Hospitality
+176,9,20,7963.48,40,5,37,Online,Manufacturing
+177,3,15,3008.89,14,64,41,Online,Hospitality
+178,6,5,632.25,7,17,33,Online,Retail
+179,2,7,456.49,16,9,20,Online,Retail
+180,11,29,891.83,74,5,21,Sales rep,Manufacturing
+181,5,8,439.96,1,22,28,Online,Retail
+182,7,5,175.47,9,8,16,Phone,Retail
+183,14,51,1073.09,105,19,36,Phone,Manufacturing
+184,6,6,702.94,6,23,30,Online,Retail
+185,2,30,1786.39,30,38,29,Sales rep,Hospitality
+186,8,48,754.03,100,8,29,Phone,Manufacturing
+187,16,53,650.74,105,50,34,Sales rep,Retail
+188,1,6,201.82,15,8,25,Phone,Retail
+189,5,23,928.04,41,43,32,Sales rep,Manufacturing
+190,12,6,7500.41,39,6,36,Sales rep,Retail
+191,8,59,2941.23,53,60,35,Phone,Hospitality
+192,14,54,671.09,101,20,38,Sales rep,Manufacturing
+193,6,10,9075.95,42,19,52,Sales rep,Construction
+194,3,30,1669.25,28,39,43,Online,Hospitality
+195,7,13,2081.79,27,55,32,Online,Hospitality
+196,5,14,2640.27,21,92,36,Online,Construction
+197,11,9,16475.57,68,16,53,Phone,Manufacturing
+198,7,10,9103.94,30,4,40,Sales rep,Construction
+199,9,11,7381.25,44,23,54,Online,Construction
+200,7,9,11612.79,32,3,41,Sales rep,Construction
+201,1,8,175.07,15,1,22,Sales rep,Retail
+202,12,66,719.58,60,1,44,Phone,Manufacturing
+203,6,52,652.99,42,11,33,Sales rep,Hospitality
+204,18,52,496.34,102,17,40,Phone,Manufacturing
+205,2,3,446.73,14,26,45,Online,Retail
+206,4,6,739.24,11,18,28,Sales rep,Retail
+207,1,7,436.9,10,17,29,Phone,Retail
+208,6,32,504.72,91,15,29,Online,Manufacturing
+209,10,51,651.39,77,20,29,Phone,Manufacturing
+210,17,38,977.51,53,17,39,Phone,Manufacturing
+211,12,52,561.6,101,10,21,Phone,Manufacturing
+212,1,14,2001.24,21,78,29,Online,Hospitality
+213,2,5,255.65,22,4,40,Online,Manufacturing
+214,4,9,11674.7,45,12,38,Online,Construction
+215,12,8,6316.63,58,2,46,Phone,Construction
+216,5,21,2126.27,11,57,35,Sales rep,Hospitality
+217,6,8,13218.45,45,44,50,Phone,Construction
+218,5,13,1449.1,28,54,45,Online,Hospitality
+219,10,54,724.4,102,21,21,Online,Manufacturing
+220,8,40,640.46,92,15,37,Sales rep,Manufacturing
+221,15,32,442.88,68,23,34,Sales rep,Retail
+222,14,52,1090.86,88,18,32,Phone,Manufacturing
+223,2,15,4130.74,38,81,24,Phone,Retail
+224,12,52,740.48,80,13,45,Phone,Manufacturing
+225,11,54,545.04,113,17,32,Sales rep,Manufacturing
+226,7,52,612.24,82,3,34,Phone,Manufacturing
+227,4,27,1828.08,43,69,44,Online,Hospitality
+228,8,7,5597.82,53,21,44,Sales rep,Construction
+229,14,39,482.96,96,10,25,Sales rep,Hospitality
+230,7,8,8028.92,26,22,40,Online,Construction
+231,20,56,562.59,116,4,30,Online,Manufacturing
+232,2,4,501.62,17,30,41,Sales rep,Retail
+233,9,86,1404.57,113,2,32,Online,Manufacturing
+234,3,3,245.16,12,31,28,Phone,Retail
+235,3,4,598.62,7,14,36,Sales rep,Retail
+236,3,23,2258.16,30,64,27,Sales rep,Retail
+237,1,40,532.74,131,22,21,Online,Manufacturing
+238,4,5,326.78,14,4,33,Sales rep,Retail
+239,5,13,2684.17,39,41,55,Phone,Hospitality
+240,4,5,320.98,1,17,34,Phone,Manufacturing
+241,4,4,210.39,16,25,28,Online,Hospitality
+242,3,6,824.48,11,41,42,Phone,Retail
+243,14,6,23293.15,31,4,42,Sales rep,Construction
+244,9,37,696.99,135,6,37,Sales rep,Manufacturing
+245,12,6,6945.19,47,19,45,Online,Construction
+246,12,3,10230.05,26,9,49,Sales rep,Manufacturing
+247,4,31,1155.78,42,75,40,Sales rep,Manufacturing
+248,5,7,498.72,8,6,34,Phone,Construction
+249,3,5,294.67,13,5,12,Phone,Retail
+250,17,58,1269.95,131,15,35,Online,Manufacturing
+251,19,50,926.0,103,10,27,Sales rep,Manufacturing
+252,15,33,624.3,120,7,30,Sales rep,Manufacturing
+253,3,12,10499.61,28,25,41,Online,Construction
+254,4,2,470.97,9,22,16,Phone,Hospitality
+255,6,7,11509.05,36,11,47,Online,Construction
+256,6,7,10474.75,52,6,60,Sales rep,Hospitality
+257,13,37,825.42,96,12,34,Sales rep,Construction
+258,16,40,787.84,71,24,27,Online,Hospitality
+259,3,8,433.81,16,12,38,Phone,Construction
+260,2,6,216.03,16,20,28,Sales rep,Retail
+261,11,47,852.85,154,14,15,Sales rep,Hospitality
+262,6,47,774.4,127,2,33,Phone,Construction
+263,4,23,2651.64,39,56,46,Online,Hospitality
+264,3,6,8422.64,14,6,51,Online,Construction
+265,4,3,926.12,14,10,17,Sales rep,Retail
+266,8,6,12225.95,33,25,35,Sales rep,Construction
+267,9,24,627.98,108,7,35,Online,Manufacturing
+268,10,21,482.76,93,4,38,Online,Manufacturing
+269,12,11,16436.66,29,19,40,Online,Manufacturing
+270,18,52,2354.6,57,2,35,Online,Manufacturing
+271,10,7,4886.76,24,8,53,Sales rep,Retail
+272,7,5,12407.42,57,7,46,Online,Construction
+273,9,9,8228.54,24,2,41,Phone,Manufacturing
+274,6,5,7706.82,44,13,61,Sales rep,Construction
+275,9,6,10255.21,29,15,55,Sales rep,Manufacturing
+276,14,54,619.92,91,7,31,Phone,Manufacturing
+277,6,7,2015.89,25,73,36,Online,Hospitality
+278,10,6,11113.99,41,3,41,Sales rep,Construction
+279,1,3,553.71,13,25,33,Sales rep,Retail
+280,3,17,1315.05,35,81,36,Phone,Hospitality
+281,4,43,734.5,104,2,39,Sales rep,Manufacturing
+282,3,5,8151.58,40,15,43,Sales rep,Construction
+283,13,57,999.83,68,23,31,Phone,Manufacturing
+284,1,28,1338.71,25,66,29,Online,Hospitality
+285,5,8,15237.89,36,16,42,Phone,Construction
+286,1,12,1584.12,38,64,44,Online,Hospitality
+287,3,4,316.69,12,4,29,Phone,Retail
+288,8,11,23356.87,26,12,44,Sales rep,Construction
+289,5,12,2227.78,34,76,42,Online,Hospitality
+290,5,31,1840.87,17,68,45,Sales rep,Construction
+291,2,4,255.48,11,26,32,Sales rep,Retail
+292,4,11,2412.41,8,70,43,Sales rep,Hospitality
+293,14,35,860.97,135,3,26,Online,Manufacturing
+294,3,13,771.13,41,53,34,Sales rep,Hospitality
+295,9,43,1126.25,89,7,36,Sales rep,Manufacturing
+296,6,17,1043.75,31,68,37,Phone,Hospitality
+297,8,32,441.26,78,1,32,Sales rep,Retail
+298,10,5,8725.82,22,3,49,Online,Construction
+299,9,7,9592.91,40,4,46,Online,Retail
+300,7,63,801.09,84,5,32,Online,Manufacturing
+301,10,4,6865.45,62,11,44,Sales rep,Construction
+302,6,32,3980.17,22,58,46,Sales rep,Retail
+303,5,11,2856.13,29,51,48,Sales rep,Retail
+304,9,50,1188.72,71,7,27,Sales rep,Construction
+305,6,26,1723.36,38,86,33,Sales rep,Hospitality
+306,4,19,2738.02,27,68,32,Sales rep,Hospitality
+307,12,35,654.89,76,23,34,Sales rep,Manufacturing
+308,16,35,1532.92,94,9,23,Phone,Manufacturing
+309,4,7,336.76,17,25,33,Sales rep,Retail
+310,1,20,1246.88,24,56,52,Online,Manufacturing
+311,6,16,1725.69,36,67,38,Sales rep,Manufacturing
+312,19,77,462.43,74,8,33,Sales rep,Construction
+313,4,14,5676.7,47,23,50,Phone,Retail
+314,12,31,796.69,66,4,22,Online,Manufacturing
+315,4,10,7290.01,5,21,51,Online,Construction
+316,9,42,1668.2,77,17,33,Online,Retail
+317,6,11,6528.08,38,32,42,Online,Construction
+318,3,6,204.44,9,34,14,Online,Retail
+319,2,5,409.88,19,13,16,Online,Retail
+320,2,13,1252.42,43,77,41,Online,Hospitality
+321,6,8,12591.19,34,3,51,Online,Construction
+322,2,7,457.06,3,28,45,Sales rep,Construction
+323,1,45,3420.68,30,56,37,Phone,Hospitality
+324,19,51,996.55,80,0,44,Sales rep,Construction
+325,5,9,9753.25,23,8,58,Online,Hospitality
+326,20,43,880.24,113,9,29,Phone,Manufacturing
+327,1,28,901.07,27,74,42,Sales rep,Hospitality
+328,2,25,652.02,32,62,42,Online,Hospitality
+329,2,7,423.01,8,11,18,Phone,Construction
+330,4,4,6813.81,27,26,44,Online,Construction
+331,15,83,833.33,123,14,17,Sales rep,Manufacturing
+332,9,63,831.47,41,14,40,Online,Manufacturing
+333,10,33,811.65,104,11,24,Phone,Manufacturing
+334,1,11,2203.9,42,84,36,Sales rep,Hospitality
+335,2,22,2366.45,27,51,41,Online,Retail
+336,10,31,500.29,121,4,30,Phone,Manufacturing
+337,9,14,9056.89,41,19,41,Online,Construction
+338,5,9,619.82,8,13,30,Phone,Manufacturing
+339,5,6,257.79,11,20,30,Online,Retail
+340,14,52,960.34,88,14,28,Phone,Manufacturing
+341,7,81,673.67,80,7,26,Sales rep,Hospitality
+342,4,8,459.04,11,36,26,Phone,Retail
+343,2,30,3091.34,37,71,53,Online,Hospitality
+344,1,4,199.5,6,17,34,Online,Retail
+345,9,11,10112.48,46,27,48,Phone,Construction
+346,14,90,1043.5,62,8,31,Sales rep,Manufacturing
+347,7,14,1105.47,32,71,45,Online,Retail
+348,3,15,3341.06,22,63,43,Phone,Hospitality
+349,6,7,8385.17,43,10,38,Sales rep,Construction
+350,2,5,361.69,7,10,25,Sales rep,Retail
+351,6,9,580.71,13,6,27,Sales rep,Retail
+352,8,5,10734.16,46,13,45,Sales rep,Construction
+353,15,46,908.08,96,40,29,Online,Manufacturing
+354,4,2,163.21,6,13,36,Sales rep,Retail
+355,5,10,8895.33,34,18,50,Online,Manufacturing
+356,2,5,334.52,12,18,36,Online,Hospitality
+357,15,7,5432.18,56,4,38,Online,Construction
+358,15,45,543.26,98,23,26,Online,Manufacturing
+359,5,4,14262.1,21,21,46,Sales rep,Construction
+360,7,35,3309.01,35,61,36,Online,Construction
+361,2,25,2398.78,28,74,24,Phone,Hospitality
+362,17,37,655.16,98,3,34,Phone,Manufacturing
+363,12,12,12842.02,49,13,38,Online,Retail
+364,10,57,655.51,67,5,31,Online,Manufacturing
+365,6,4,422.07,16,10,27,Online,Construction
+366,1,6,575.85,16,20,31,Online,Construction
+367,6,4,380.13,7,21,21,Online,Retail
+368,1,4,497.1,13,22,29,Online,Retail
+369,14,42,882.63,69,11,23,Phone,Manufacturing
+370,12,7,5348.36,24,6,45,Sales rep,Construction
+371,10,47,1016.89,104,9,41,Sales rep,Manufacturing
+372,2,5,253.91,11,14,35,Sales rep,Hospitality
+373,11,9,11781.56,32,35,57,Online,Construction
+374,3,21,2400.79,39,72,54,Phone,Hospitality
+375,13,47,918.28,73,10,30,Sales rep,Manufacturing
+376,4,5,325.21,7,24,34,Online,Manufacturing
+377,11,7,6527.83,34,3,49,Online,Retail
+378,11,5,7291.96,38,41,43,Online,Manufacturing
+379,2,12,445.96,18,21,23,Phone,Retail
+380,3,16,4341.37,57,73,46,Sales rep,Retail
+381,1,5,358.6,10,4,23,Online,Construction
+382,11,25,1132.57,133,17,34,Online,Construction
+383,17,7,8138.74,54,27,46,Online,Construction
+384,9,6,15003.92,50,5,51,Sales rep,Construction
+385,11,45,882.21,103,11,38,Sales rep,Manufacturing
+386,16,32,635.23,80,9,28,Sales rep,Manufacturing
+387,10,5,7562.8,43,42,38,Online,Construction
+388,9,15,1767.86,26,60,45,Phone,Retail
+389,17,38,559.61,94,18,25,Online,Retail
+390,15,42,1422.8,106,21,34,Online,Manufacturing
+391,9,29,642.48,101,3,30,Sales rep,Manufacturing
+392,1,25,2212.74,10,58,46,Sales rep,Manufacturing
+393,4,6,22791.11,7,19,37,Phone,Hospitality
+394,1,16,1913.71,22,56,40,Online,Hospitality
+395,12,55,1108.68,111,6,29,Phone,Hospitality
+396,5,5,7318.42,61,26,49,Online,Construction
+397,1,7,12506.89,56,7,47,Sales rep,Construction
+398,11,11,5565.05,64,7,54,Phone,Construction
+399,8,5,14319.72,36,21,44,Phone,Manufacturing
+400,8,7,8517.01,24,12,43,Online,Construction
+401,12,21,1096.34,113,4,34,Online,Hospitality
+402,8,7,4751.58,27,7,48,Online,Construction
+403,3,15,1380.34,43,61,35,Sales rep,Hospitality
+404,9,19,2192.63,32,60,54,Online,Construction
+405,7,12,783.88,16,28,29,Phone,Retail
+406,18,39,1413.16,131,4,32,Sales rep,Manufacturing
+407,10,41,804.35,128,4,38,Online,Manufacturing
+408,11,10,7683.1,28,26,38,Online,Construction
+409,10,6,14290.29,44,18,44,Online,Construction
+410,2,2,485.36,13,35,32,Sales rep,Retail
+411,7,5,8455.08,34,3,46,Sales rep,Construction
+412,13,64,1378.08,119,12,40,Online,Manufacturing
+413,1,3,381.64,16,29,40,Online,Retail
+414,17,48,629.88,98,7,37,Sales rep,Construction
+415,10,4,9739.68,41,11,41,Online,Construction
+416,4,4,516.13,17,14,36,Online,Hospitality
+417,8,67,449.82,77,0,29,Phone,Manufacturing
+418,9,37,599.44,106,3,33,Sales rep,Manufacturing
+419,3,11,261.2,6,27,32,Phone,Manufacturing
+420,2,5,395.83,6,11,35,Phone,Retail
+421,6,4,391.09,15,5,39,Phone,Construction
+422,8,2,307.84,14,2,36,Online,Retail
+423,1,16,8393.07,26,9,56,Online,Construction
+424,6,62,703.5,118,31,28,Sales rep,Manufacturing
+425,3,31,1966.95,46,61,34,Sales rep,Manufacturing
+426,11,6,6963.28,67,16,54,Online,Retail
+427,10,49,1189.03,70,22,30,Online,Manufacturing
+428,3,8,7976.49,43,11,40,Phone,Construction
+429,2,5,795.28,9,1,38,Online,Retail
+430,13,11,9889.58,29,19,37,Phone,Construction
+431,11,45,1103.27,89,35,26,Online,Manufacturing
+432,3,28,1009.55,17,74,44,Online,Hospitality
+433,11,38,1049.19,93,5,46,Online,Construction
+434,13,87,977.73,117,13,36,Online,Manufacturing
+435,3,13,519.48,11,20,24,Phone,Hospitality
+436,6,22,1465.22,24,80,32,Sales rep,Manufacturing
+437,9,5,22045.29,38,42,36,Phone,Construction
+438,14,53,731.88,122,7,31,Phone,Retail
+439,4,10,1378.61,27,77,40,Phone,Hospitality
+440,7,5,6734.06,37,13,42,Online,Construction
+441,3,4,676.1,5,2,30,Phone,Retail
+442,5,4,12341.02,30,11,59,Phone,Construction
+443,14,73,575.13,96,8,34,Phone,Retail
+444,3,5,722.29,14,18,33,Sales rep,Hospitality
+445,7,15,1471.43,21,66,37,Sales rep,Manufacturing
+446,3,8,12926.12,56,17,51,Phone,Manufacturing
+447,8,8,6386.57,54,24,55,Sales rep,Construction
+448,6,8,5324.1,39,23,50,Online,Construction
+449,5,9,11152.02,45,16,48,Sales rep,Retail
+450,12,7,18336.96,49,2,59,Phone,Hospitality
+451,8,12,7498.58,49,17,43,Online,Manufacturing
+452,11,10,10187.24,30,4,52,Online,Construction
+453,5,5,466.54,2,7,41,Phone,Retail
+454,16,102,532.79,85,19,34,Online,Manufacturing
+455,3,23,1596.18,21,68,48,Phone,Retail
+456,5,13,670.32,6,5,21,Online,Retail
+457,16,45,857.6,90,20,27,Online,Hospitality
+458,10,7,5543.69,40,10,46,Phone,Hospitality
+459,11,10,14237.33,48,9,43,Sales rep,Construction
+460,12,47,735.74,112,5,26,Phone,Hospitality
+461,6,15,2161.34,26,59,23,Online,Hospitality
+462,10,59,886.25,75,1,27,Online,Manufacturing
+463,13,50,570.36,120,6,36,Phone,Hospitality
+464,2,24,890.9,28,50,25,Online,Hospitality
+465,3,26,3032.17,22,51,45,Online,Hospitality
+466,7,38,555.73,70,20,32,Phone,Manufacturing
+467,16,61,961.1,62,7,32,Online,Construction
+468,1,4,421.45,12,25,16,Online,Retail
+469,18,42,477.18,128,10,33,Phone,Manufacturing
+470,14,47,1155.32,87,20,32,Sales rep,Construction
+471,23,32,802.05,85,25,25,Sales rep,Manufacturing
+472,2,4,356.95,16,2,18,Sales rep,Construction
+473,1,20,1504.75,30,68,33,Online,Construction
+474,13,39,734.51,142,22,31,Sales rep,Manufacturing
+475,2,2,212.53,4,43,29,Online,Hospitality
+476,14,9,8786.78,63,4,42,Sales rep,Construction
+477,5,22,2026.36,36,59,46,Phone,Hospitality
+478,3,3,651.4,4,25,30,Phone,Retail
+479,5,16,1202.86,19,53,45,Sales rep,Hospitality
+480,5,10,10491.25,49,1,62,Phone,Hospitality
+481,15,27,869.35,62,13,38,Sales rep,Manufacturing
+482,11,45,708.54,87,26,34,Sales rep,Manufacturing
+483,6,31,373.81,105,5,27,Sales rep,Manufacturing
+484,4,3,224.36,18,9,22,Sales rep,Retail
+485,3,5,344.42,14,13,33,Online,Manufacturing
+486,13,49,358.47,111,5,37,Online,Hospitality
+487,4,6,373.07,13,14,33,Sales rep,Retail
+488,16,52,946.65,136,2,38,Sales rep,Manufacturing
+489,3,5,355.49,15,47,20,Online,Hospitality
+490,2,4,691.21,17,11,29,Sales rep,Retail
+491,10,10,6227.43,49,11,38,Sales rep,Retail
+492,4,7,901.18,8,24,13,Sales rep,Retail
+493,13,27,1529.76,114,27,32,Online,Manufacturing
+494,10,34,1150.64,106,10,34,Phone,Manufacturing
+495,1,3,320.36,17,9,29,Sales rep,Retail
+496,6,6,413.03,11,12,43,Online,Retail
+497,2,28,1461.39,34,53,38,Online,Hospitality
+498,11,5,15697.47,37,15,57,Online,Construction
+499,11,41,329.44,119,12,37,Online,Manufacturing
+500,7,5,7885.59,35,11,50,Online,Construction
+501,11,54,632.83,75,14,33,Online,Hospitality
+502,16,70,622.26,101,8,38,Sales rep,Retail
+503,2,3,308.63,8,33,36,Sales rep,Construction
+504,10,35,1346.51,116,6,27,Phone,Manufacturing
+505,1,5,377.88,11,7,29,Online,Manufacturing
+506,3,6,665.28,15,21,25,Phone,Retail
+507,2,4,207.64,24,3,23,Phone,Retail
+508,10,4,5658.59,44,16,54,Online,Construction
+509,6,5,7292.6,31,19,47,Sales rep,Construction
+510,7,8,4351.0,46,24,48,Online,Construction
+511,5,5,15945.49,33,5,53,Phone,Construction
+512,1,3,177.78,19,14,39,Online,Retail
+513,1,7,402.65,5,27,19,Sales rep,Retail
+514,8,77,682.16,89,14,34,Online,Manufacturing
+515,11,64,1001.49,72,15,41,Online,Manufacturing
+516,8,28,741.27,108,17,29,Sales rep,Manufacturing
+517,4,3,871.93,5,2,26,Phone,Construction
+518,5,22,1867.66,32,54,35,Sales rep,Retail
+519,6,33,1976.33,46,63,31,Sales rep,Hospitality
+520,4,7,6635.66,34,15,37,Sales rep,Construction
+521,15,44,1100.44,119,5,35,Online,Manufacturing
+522,3,23,2802.13,21,54,34,Sales rep,Hospitality
+523,7,7,8235.27,18,19,43,Online,Construction
+524,7,4,12401.21,61,21,54,Online,Manufacturing
+525,1,5,521.23,6,15,32,Sales rep,Hospitality
+526,12,28,722.1,120,3,38,Phone,Manufacturing
+527,20,38,649.39,99,7,31,Sales rep,Manufacturing
+528,6,13,14067.23,63,5,42,Sales rep,Retail
+529,17,41,753.98,117,1,29,Sales rep,Manufacturing
+530,8,7,6012.98,38,11,42,Online,Construction
+531,1,3,345.19,9,2,38,Sales rep,Manufacturing
+532,9,33,782.02,101,16,22,Sales rep,Construction
+533,8,22,691.27,93,19,32,Online,Manufacturing
+534,5,18,1988.23,21,71,29,Online,Hospitality
+535,4,3,432.11,3,15,18,Online,Retail
+536,10,8,10228.29,52,17,46,Phone,Construction
+537,6,33,1820.57,32,58,35,Online,Hospitality
+538,4,4,663.98,11,20,21,Sales rep,Retail
+539,13,8,14758.41,37,33,57,Sales rep,Construction
+540,2,34,2419.43,25,61,36,Phone,Hospitality
+541,2,12,288.62,12,27,35,Online,Retail
+542,7,5,11679.66,46,7,50,Online,Construction
+543,4,7,153.33,13,38,24,Sales rep,Retail
+544,4,25,1904.73,22,34,38,Online,Retail
+545,2,6,252.34,8,10,11,Sales rep,Retail
+546,5,12,1533.69,30,60,38,Phone,Hospitality
+547,19,39,690.27,122,16,35,Sales rep,Manufacturing
+548,10,12,12870.85,52,5,52,Online,Construction
+549,19,45,779.71,79,16,26,Sales rep,Manufacturing
+550,12,4,9779.12,30,18,31,Sales rep,Construction
+551,5,6,310.77,10,38,28,Phone,Construction
+552,10,9,9160.03,58,24,51,Online,Construction
+553,15,8,13134.76,28,12,53,Phone,Construction
+554,17,80,635.91,119,15,43,Phone,Manufacturing
+555,12,63,790.2,98,16,37,Phone,Manufacturing
+556,4,6,5861.5,39,10,52,Sales rep,Construction
+557,3,6,439.31,9,22,35,Phone,Manufacturing
+558,16,6,12614.08,56,3,48,Sales rep,Construction
+559,6,5,12406.42,58,21,50,Sales rep,Construction
+560,11,5,7707.98,28,15,50,Sales rep,Construction
+561,16,69,604.16,99,6,37,Online,Retail
+562,7,9,20189.66,23,23,50,Online,Construction
+563,5,20,3111.46,47,80,31,Sales rep,Construction
+564,4,4,316.13,3,4,33,Sales rep,Retail
+565,2,8,323.63,7,7,24,Online,Retail
+566,6,8,13056.58,25,24,54,Phone,Construction
+567,4,3,475.27,1,10,25,Sales rep,Retail
+568,15,35,364.83,125,1,31,Sales rep,Manufacturing
+569,4,7,431.92,7,8,30,Online,Retail
+570,4,5,8234.12,29,8,45,Online,Retail
+571,11,28,989.53,114,2,26,Sales rep,Manufacturing
+572,2,3,201.66,10,1,30,Sales rep,Retail
+573,2,5,467.19,9,16,25,Sales rep,Retail
+574,1,30,1755.93,22,61,31,Sales rep,Hospitality
+575,3,3,294.98,19,26,16,Sales rep,Retail
+576,4,5,662.94,12,19,23,Sales rep,Hospitality
+577,15,46,829.01,104,3,32,Online,Manufacturing
+578,4,17,1668.74,56,70,35,Phone,Hospitality
+579,5,20,1700.03,32,80,39,Sales rep,Construction
+580,10,35,805.79,70,10,33,Sales rep,Retail
+581,6,6,351.84,9,3,28,Sales rep,Retail
+582,6,37,2777.0,32,71,27,Online,Hospitality
+583,7,8,6023.84,32,40,53,Sales rep,Construction
+584,12,8,8885.81,25,16,33,Sales rep,Construction
+585,13,5,8153.61,31,9,60,Sales rep,Construction
+586,5,18,2130.62,14,63,31,Sales rep,Hospitality
+587,9,7,16073.68,30,43,56,Online,Manufacturing
+588,18,63,625.52,68,5,25,Sales rep,Hospitality
+589,3,9,531.28,6,27,19,Sales rep,Construction
+590,6,21,1074.23,21,54,36,Phone,Hospitality
+591,12,39,760.18,79,12,38,Sales rep,Manufacturing
+592,14,46,632.47,71,8,31,Sales rep,Manufacturing
+593,2,11,351.6,14,13,29,Phone,Retail
+594,11,40,853.8,83,19,32,Online,Manufacturing
+595,7,6,6770.72,41,15,61,Sales rep,Manufacturing
+596,3,6,319.3,9,14,29,Phone,Retail
+597,2,6,543.08,9,17,32,Online,Retail
+598,13,15,11650.91,47,20,47,Sales rep,Construction
+599,16,59,734.37,81,3,33,Online,Construction
+600,9,10,5725.4,45,18,46,Phone,Retail
+601,4,5,658.54,7,17,29,Sales rep,Retail
+602,9,9,7872.53,25,21,64,Phone,Construction
+603,4,48,1126.59,94,23,24,Online,Construction
+604,10,42,398.16,111,7,28,Phone,Manufacturing
+605,12,35,907.15,108,15,31,Online,Manufacturing
+606,13,39,999.23,97,2,27,Phone,Manufacturing
+607,5,9,5197.03,35,64,56,Online,Hospitality
+608,9,9,3390.19,37,2,54,Online,Construction
+609,2,8,280.25,12,20,24,Sales rep,Retail
+610,3,10,4303.81,30,65,42,Online,Hospitality
+611,4,16,1255.58,36,68,42,Online,Hospitality
+612,4,28,1165.06,16,52,45,Sales rep,Hospitality
+613,16,12,10737.35,32,18,49,Phone,Construction
+614,9,4,9679.51,47,20,53,Sales rep,Construction
+615,4,3,528.49,15,8,28,Phone,Hospitality
+616,4,30,1927.27,45,80,40,Sales rep,Construction
+617,12,58,635.96,48,5,33,Phone,Hospitality
+618,11,8,8896.89,25,18,46,Phone,Construction
+619,6,30,2395.18,31,46,37,Phone,Retail
+620,3,21,1548.34,41,71,47,Phone,Hospitality
+621,1,2,511.45,13,2,15,Phone,Retail
+622,1,4,565.33,11,1,31,Online,Retail
+623,2,21,1805.7,45,71,32,Online,Hospitality
+624,7,43,971.27,99,2,31,Phone,Manufacturing
+625,11,48,720.13,80,5,32,Sales rep,Manufacturing
+626,12,36,1016.04,137,19,23,Online,Manufacturing
+627,9,63,569.54,58,4,34,Sales rep,Manufacturing
+628,2,3,398.79,7,43,29,Online,Retail
+629,15,41,781.28,74,16,37,Online,Hospitality
+630,11,46,1339.16,73,4,25,Phone,Manufacturing
+631,8,5,6616.69,46,34,32,Sales rep,Construction
+632,4,6,250.52,8,22,39,Phone,Manufacturing
+633,3,2,710.32,15,25,37,Sales rep,Retail
+634,4,5,387.64,11,32,25,Sales rep,Retail
+635,4,58,732.29,132,11,34,Sales rep,Manufacturing
+636,3,5,605.69,7,7,32,Online,Manufacturing
+637,2,11,774.12,30,47,49,Sales rep,Hospitality
+638,6,3,237.61,7,17,22,Online,Manufacturing
+639,3,5,374.85,17,24,19,Online,Construction
+640,3,7,480.12,7,26,30,Online,Construction
+641,3,4,433.45,2,23,29,Sales rep,Retail
+642,4,9,1941.6,15,81,56,Online,Hospitality
+643,16,38,849.06,85,5,30,Phone,Manufacturing
+644,16,7,15167.48,23,1,46,Online,Construction
+645,3,3,342.06,19,16,34,Sales rep,Construction
+646,11,28,594.59,99,25,27,Sales rep,Manufacturing
+647,3,5,402.76,11,11,39,Online,Retail
+648,1,5,299.22,14,19,29,Online,Retail
+649,6,22,1469.05,38,72,33,Sales rep,Retail
+650,4,16,1667.31,34,59,43,Phone,Hospitality
+651,4,36,955.64,69,21,42,Online,Manufacturing
+652,1,16,3126.61,42,65,26,Sales rep,Hospitality
+653,8,42,1639.01,77,34,28,Sales rep,Manufacturing
+654,4,36,1864.02,32,42,30,Online,Hospitality
+655,2,6,511.4,11,4,37,Phone,Manufacturing
+656,7,5,10701.35,30,1,39,Phone,Construction
+657,2,34,961.76,38,63,44,Phone,Hospitality
+658,7,26,3043.86,31,78,25,Sales rep,Hospitality
+659,10,55,1008.35,76,27,35,Sales rep,Manufacturing
+660,5,5,597.24,11,2,33,Online,Retail
+661,8,7,14154.36,43,14,57,Phone,Construction
+662,5,8,348.65,14,13,34,Online,Retail
+663,1,3,305.67,10,23,34,Phone,Retail
+664,11,52,838.47,113,7,35,Sales rep,Retail
+665,6,19,4597.63,25,61,33,Sales rep,Hospitality
+666,11,48,994.72,117,9,22,Sales rep,Construction
+667,1,2,251.61,7,6,15,Phone,Manufacturing
+668,2,5,373.12,11,10,31,Online,Retail
+669,4,11,1532.53,25,63,37,Phone,Retail
+670,13,85,733.39,87,17,30,Phone,Construction
+671,6,5,8353.91,28,9,45,Online,Manufacturing
+672,9,13,13673.01,14,6,50,Sales rep,Construction
+673,6,3,317.82,12,23,20,Phone,Retail
+674,12,3,11631.06,40,19,41,Sales rep,Manufacturing
+675,5,6,7519.71,58,25,41,Phone,Construction
+676,15,57,665.35,92,3,35,Online,Manufacturing
+677,11,33,708.32,108,0,23,Sales rep,Construction
+678,2,16,1258.49,39,57,42,Phone,Hospitality
+679,14,41,915.88,130,17,34,Online,Manufacturing
+680,12,10,9448.73,41,7,61,Phone,Construction
+681,6,11,15121.57,44,13,45,Online,Construction
+682,1,19,1226.93,26,68,41,Phone,Hospitality
+683,10,8,10036.08,30,21,47,Sales rep,Construction
+684,1,25,1535.88,31,70,48,Online,Hospitality
+685,4,3,744.43,16,11,33,Sales rep,Retail
+686,11,45,989.11,100,3,30,Sales rep,Manufacturing
+687,7,37,654.67,103,2,36,Online,Hospitality
+688,3,7,669.64,14,30,32,Sales rep,Retail
+689,15,47,1116.34,99,9,40,Phone,Retail
+690,12,5,13090.12,54,13,36,Online,Construction
+691,9,8,7389.51,72,3,48,Sales rep,Construction
+692,2,3,317.36,13,12,21,Phone,Retail
+693,13,44,825.78,58,16,29,Sales rep,Manufacturing
+694,13,32,514.78,76,1,34,Phone,Hospitality
+695,8,19,9680.5,43,3,53,Sales rep,Construction
+696,3,2,250.22,12,12,37,Online,Hospitality
+697,3,10,1886.92,6,67,39,Online,Hospitality
+698,2,18,1325.78,20,65,34,Sales rep,Hospitality
+699,3,15,947.14,15,18,27,Online,Hospitality
+700,4,4,1200.97,15,22,23,Phone,Retail
+701,10,8,6039.34,31,39,47,Online,Construction
+702,1,5,610.48,2,13,11,Sales rep,Retail
+703,10,57,527.41,100,12,32,Sales rep,Manufacturing
+704,3,3,7681.91,32,2,35,Online,Construction
+705,2,3,184.74,13,20,37,Online,Retail
+706,11,6,11353.91,47,17,30,Online,Retail
+707,5,52,502.34,104,27,41,Online,Manufacturing
+708,11,45,894.86,106,16,31,Sales rep,Construction
+709,18,70,903.11,134,7,32,Sales rep,Manufacturing
+710,3,3,444.66,12,1,32,Phone,Retail
+711,12,6,13564.44,19,14,53,Phone,Construction
+712,10,5,6304.63,38,18,37,Online,Construction
+713,4,27,1432.57,16,56,26,Online,Hospitality
+714,14,45,763.91,100,26,28,Online,Manufacturing
+715,12,15,10925.15,40,3,46,Phone,Manufacturing
+716,2,6,841.38,10,7,25,Phone,Construction
+717,3,16,1442.23,24,84,45,Online,Hospitality
+718,9,7,8536.99,53,1,39,Phone,Manufacturing
+719,4,17,2110.55,21,57,41,Sales rep,Hospitality
+720,7,54,749.23,104,0,21,Phone,Manufacturing
+721,5,7,563.23,16,25,38,Sales rep,Construction
+722,2,5,478.52,21,18,39,Online,Retail
+723,6,11,1513.59,44,88,47,Online,Manufacturing
+724,12,9,12275.06,58,1,51,Sales rep,Construction
+725,6,50,508.53,95,14,25,Sales rep,Manufacturing
+726,10,10,4525.88,29,7,37,Online,Construction
+727,9,11,5633.45,40,6,45,Phone,Manufacturing
+728,8,51,1398.82,99,4,25,Online,Construction
+729,11,6,6914.34,58,16,53,Sales rep,Construction
+730,18,61,1022.19,86,9,33,Sales rep,Retail
+731,1,3,387.25,17,19,31,Phone,Construction
+732,11,10,11233.77,37,10,49,Sales rep,Manufacturing
+733,4,45,1239.26,20,77,49,Sales rep,Retail
+734,13,50,1076.58,82,33,38,Online,Construction
+735,9,61,474.83,61,17,24,Online,Retail
+736,5,18,1706.53,23,37,42,Online,Hospitality
+737,15,7,4251.33,28,18,40,Online,Construction
+738,8,47,1371.7,16,68,24,Sales rep,Hospitality
+739,5,28,1686.64,3,49,46,Online,Hospitality
+740,4,31,1097.97,29,49,43,Online,Hospitality
+741,11,60,810.95,108,11,22,Sales rep,Hospitality
+742,3,8,494.05,7,25,26,Phone,Retail
+743,9,9,15373.1,45,6,45,Online,Construction
+744,8,7,12693.55,36,22,42,Online,Construction
+745,11,7,5717.2,47,7,62,Phone,Manufacturing
+746,16,38,681.95,118,17,28,Phone,Manufacturing
+747,14,4,5347.42,36,27,55,Online,Construction
+748,14,33,876.65,102,3,30,Online,Construction
+749,3,5,473.85,17,41,22,Phone,Retail
+750,7,13,10260.0,36,19,53,Online,Construction
+751,1,4,806.17,9,7,27,Phone,Retail
+752,4,5,380.07,11,10,34,Sales rep,Construction
+753,12,11,9706.8,26,14,49,Sales rep,Construction
+754,3,9,323.13,17,8,27,Online,Retail
+755,8,32,430.78,87,5,30,Phone,Construction
+756,7,4,7639.73,15,17,59,Sales rep,Construction
+757,7,6,5298.72,53,17,51,Phone,Manufacturing
+758,7,18,2085.91,13,54,41,Online,Retail
+759,2,5,225.57,11,10,42,Sales rep,Construction
+760,14,69,663.72,109,5,25,Online,Construction
+761,13,6,6299.79,40,9,39,Phone,Construction
+762,12,39,610.89,89,4,39,Phone,Manufacturing
+763,1,15,3982.26,25,63,42,Online,Hospitality
+764,14,35,794.72,91,14,28,Online,Manufacturing
+765,7,11,9673.06,40,18,50,Online,Construction
+766,1,8,293.32,6,29,33,Sales rep,Retail
+767,1,36,2098.24,11,51,40,Phone,Hospitality
+768,5,32,866.26,114,19,25,Online,Manufacturing
+769,1,5,734.41,10,11,33,Online,Manufacturing
+770,5,101,575.38,129,5,22,Phone,Manufacturing
+771,11,49,419.44,81,0,23,Phone,Hospitality
+772,3,7,11088.07,52,9,44,Online,Construction
+773,10,7,12993.97,20,12,41,Online,Construction
+774,12,61,938.72,88,10,24,Online,Manufacturing
+775,14,29,1136.07,168,7,29,Online,Hospitality
+776,8,10,12675.55,31,11,51,Phone,Construction
+777,5,3,14988.98,30,8,46,Online,Construction
+778,1,4,328.93,12,15,48,Sales rep,Retail
+779,18,35,1494.12,94,7,28,Online,Manufacturing
+780,3,2,226.48,7,10,26,Sales rep,Retail
+781,14,68,529.37,96,2,21,Sales rep,Retail
+782,9,7,1622.77,36,54,32,Sales rep,Hospitality
+783,6,8,9789.88,41,4,44,Online,Construction
+784,10,7,8611.27,25,32,58,Phone,Construction
+785,5,39,1521.39,30,46,35,Online,Hospitality
+786,2,4,394.59,9,16,30,Online,Hospitality
+787,14,76,461.46,86,27,40,Online,Retail
+788,11,106,715.43,104,4,32,Online,Manufacturing
+789,1,9,190.47,13,2,24,Sales rep,Manufacturing
+790,12,7,8282.74,54,28,47,Phone,Construction
+791,15,48,716.93,69,15,21,Phone,Manufacturing
+792,3,4,201.86,17,8,18,Phone,Retail
+793,3,9,492.77,9,50,36,Online,Retail
+794,3,5,838.31,16,14,21,Online,Retail
+795,18,40,1602.29,104,13,31,Sales rep,Manufacturing
+796,2,9,631.05,13,15,15,Sales rep,Retail
+797,12,14,16438.2,62,15,48,Phone,Construction
+798,12,42,1184.79,68,7,23,Phone,Manufacturing
+799,3,4,692.37,5,11,35,Online,Retail
+800,10,7,14699.54,28,20,42,Online,Construction
+801,1,5,306.85,4,8,30,Phone,Retail
+802,4,13,627.79,12,19,22,Phone,Retail
+803,7,4,6072.82,40,15,46,Sales rep,Construction
+804,8,5,12928.17,51,10,42,Online,Construction
+805,13,57,551.36,100,7,31,Phone,Manufacturing
+806,11,14,10171.36,34,24,55,Phone,Construction
+807,1,20,1006.9,35,36,28,Online,Retail
+808,4,4,549.18,10,23,14,Online,Retail
+809,13,52,1693.15,75,27,29,Sales rep,Hospitality
+810,9,6,8881.08,57,7,48,Sales rep,Construction
+811,8,39,749.28,99,2,29,Online,Retail
+812,5,4,230.21,8,21,32,Phone,Hospitality
+813,7,10,7035.85,49,7,59,Sales rep,Construction
+814,7,34,686.22,83,13,39,Online,Construction
+815,6,13,2050.82,27,68,23,Online,Hospitality
+816,5,5,683.9,2,33,42,Sales rep,Retail
+817,1,7,438.97,7,21,18,Sales rep,Retail
+818,8,6,10405.85,32,29,45,Sales rep,Construction
+819,11,36,845.18,76,19,32,Phone,Manufacturing
+820,5,3,292.41,18,0,37,Online,Retail
+821,16,85,933.51,100,3,34,Online,Manufacturing
+822,8,48,697.81,77,17,32,Sales rep,Manufacturing
+823,8,6,14293.93,6,32,46,Online,Construction
+824,7,10,5134.4,33,8,50,Sales rep,Construction
+825,4,6,416.48,13,32,28,Online,Hospitality
+826,5,20,998.12,31,44,38,Phone,Hospitality
+827,7,36,618.94,113,7,33,Sales rep,Manufacturing
+828,4,27,1493.88,20,84,43,Phone,Manufacturing
+829,12,5,13405.38,51,6,32,Sales rep,Retail
+830,4,8,7187.94,39,15,42,Online,Construction
+831,5,13,10430.84,66,16,48,Phone,Construction
+832,16,32,1290.51,98,15,37,Online,Retail
+833,18,56,1164.14,105,6,37,Online,Manufacturing
+834,14,52,1203.5,136,17,37,Sales rep,Manufacturing
+835,16,45,764.77,103,27,28,Sales rep,Manufacturing
+836,10,46,1055.41,115,13,19,Online,Hospitality
+837,2,27,1594.12,31,73,31,Online,Hospitality
+838,1,24,1993.15,34,72,55,Phone,Hospitality
+839,14,62,514.08,99,29,29,Online,Manufacturing
+840,5,12,2070.53,56,57,41,Online,Hospitality
+841,10,6,6606.73,38,22,50,Phone,Construction
+842,17,6,5148.94,31,5,51,Sales rep,Retail
+843,4,20,1701.68,24,82,45,Sales rep,Manufacturing
+844,6,8,7516.98,41,3,49,Phone,Construction
+845,7,8,13220.58,58,19,46,Online,Construction
+846,2,8,508.36,1,37,28,Phone,Retail
+847,9,8,14894.36,35,14,45,Sales rep,Hospitality
+848,12,10,9486.47,40,20,49,Online,Construction
+849,12,47,757.31,117,20,33,Online,Manufacturing
+850,12,46,907.11,72,10,26,Phone,Manufacturing
+851,1,4,184.46,4,11,28,Online,Retail
+852,13,6,7560.16,43,6,37,Online,Retail
+853,13,41,1049.78,102,8,35,Online,Manufacturing
+854,5,18,10504.16,65,16,55,Sales rep,Manufacturing
+855,2,3,1136.12,10,2,27,Phone,Retail
+856,8,6,12788.7,53,6,55,Phone,Retail
+857,1,15,1251.02,43,75,26,Online,Hospitality
+858,9,8,10772.13,46,14,37,Online,Manufacturing
+859,4,44,1163.59,17,71,27,Online,Manufacturing
+860,5,23,4089.39,24,76,39,Sales rep,Hospitality
+861,10,5,6370.09,35,4,41,Phone,Construction
+862,3,18,1198.45,26,65,30,Sales rep,Manufacturing
+863,3,7,980.68,7,38,24,Phone,Retail
+864,4,25,2179.15,29,38,41,Online,Hospitality
+865,3,9,11985.36,46,9,36,Sales rep,Construction
+866,12,7,3404.58,46,11,51,Sales rep,Retail
+867,3,11,11593.13,49,7,45,Sales rep,Construction
+868,3,5,995.98,8,5,37,Sales rep,Retail
+869,10,34,1800.15,128,33,32,Phone,Manufacturing
+870,6,10,7210.46,32,17,46,Sales rep,Construction
+871,9,23,2596.68,26,65,40,Sales rep,Construction
+872,6,20,1242.44,28,73,37,Phone,Hospitality
+873,14,38,407.19,70,6,37,Sales rep,Construction
+874,4,27,707.56,14,81,25,Online,Hospitality
+875,5,30,1871.28,35,69,30,Sales rep,Hospitality
+876,7,25,1479.59,18,64,39,Sales rep,Hospitality
+877,15,55,932.87,114,1,44,Online,Manufacturing
+878,3,5,301.31,10,31,24,Phone,Retail
+879,10,51,649.33,136,14,34,Online,Manufacturing
+880,12,65,553.67,95,7,21,Phone,Retail
+881,3,6,307.38,11,8,50,Sales rep,Retail
+882,6,34,1934.16,24,76,31,Phone,Hospitality
+883,8,28,1131.14,100,17,23,Online,Manufacturing
+884,12,42,624.87,112,34,28,Online,Manufacturing
+885,8,22,1293.71,37,65,32,Phone,Retail
+886,7,4,12321.67,20,21,43,Sales rep,Manufacturing
+887,10,6,7844.45,28,8,54,Sales rep,Hospitality
+888,9,50,660.29,95,12,36,Sales rep,Hospitality
+889,14,47,1245.7,96,14,28,Online,Manufacturing
+890,1,22,1444.28,23,61,28,Sales rep,Retail
+891,23,59,372.87,85,27,48,Online,Manufacturing
+892,20,35,1119.67,73,15,25,Sales rep,Retail
+893,20,31,1382.05,84,10,28,Phone,Manufacturing
+894,5,8,4125.36,35,11,27,Sales rep,Retail
+895,12,4,7164.72,39,23,40,Sales rep,Retail
+896,4,29,1937.87,43,62,45,Online,Hospitality
+897,17,54,1731.1,95,16,28,Online,Manufacturing
+898,9,6,19754.92,36,4,43,Phone,Construction
+899,13,16,6986.75,40,3,66,Online,Manufacturing
+900,2,29,5031.69,32,70,37,Sales rep,Manufacturing
+901,1,15,1283.56,23,72,38,Sales rep,Hospitality
+902,15,43,588.59,113,10,32,Phone,Manufacturing
+903,6,28,2303.09,39,68,32,Phone,Hospitality
+904,5,8,10930.37,30,24,40,Online,Construction
+905,16,54,516.9,112,19,34,Sales rep,Hospitality
+906,8,7,14884.92,20,6,42,Sales rep,Construction
+907,1,10,18589.52,33,10,54,Online,Construction
+908,6,6,9030.52,29,13,28,Sales rep,Construction
+909,9,7,5857.33,31,40,50,Phone,Construction
+910,11,41,1151.82,116,2,40,Online,Manufacturing
+911,3,32,826.34,31,68,42,Sales rep,Hospitality
+912,9,47,905.58,133,37,33,Phone,Manufacturing
+913,2,26,1853.66,32,74,38,Online,Retail
+914,2,4,7244.6,38,2,42,Sales rep,Retail
+915,14,60,774.58,95,12,31,Online,Manufacturing
+916,3,25,1752.94,52,66,49,Phone,Hospitality
+917,7,86,552.96,102,10,31,Sales rep,Construction
+918,16,44,767.18,82,15,34,Sales rep,Retail
+919,4,4,604.91,2,20,35,Sales rep,Retail
+920,11,5,6142.28,39,18,43,Sales rep,Construction
+921,12,42,399.2,107,2,21,Sales rep,Manufacturing
+922,12,35,453.58,100,24,35,Sales rep,Manufacturing
+923,16,28,941.31,102,0,27,Online,Construction
+924,16,64,418.82,71,2,25,Online,Retail
+925,9,6,6749.41,43,15,48,Sales rep,Hospitality
+926,16,34,576.53,76,14,25,Phone,Manufacturing
+927,5,7,557.54,17,21,40,Sales rep,Retail
+928,3,4,1027.25,10,12,35,Sales rep,Retail
+929,3,2,736.78,14,11,22,Online,Construction
+930,9,58,419.04,130,5,39,Sales rep,Manufacturing
+931,11,6,6816.14,33,15,54,Sales rep,Construction
+932,13,37,1289.71,106,4,30,Online,Manufacturing
+933,15,35,808.52,105,16,38,Sales rep,Manufacturing
+934,1,21,2094.99,10,77,42,Online,Hospitality
+935,9,33,725.55,50,21,41,Sales rep,Construction
+936,7,16,4606.43,31,70,35,Sales rep,Construction
+937,4,5,346.55,8,15,39,Phone,Retail
+938,15,50,911.49,81,47,24,Online,Manufacturing
+939,5,7,5768.75,34,8,48,Sales rep,Construction
+940,2,3,228.13,9,10,40,Online,Construction
+941,7,8,2403.77,22,55,38,Online,Retail
+942,5,14,2266.51,47,58,32,Online,Hospitality
+943,7,38,485.28,82,27,34,Online,Manufacturing
+944,3,6,5763.02,48,6,61,Online,Construction
+945,1,20,3756.47,20,67,59,Online,Hospitality
+946,4,14,1827.74,26,57,30,Online,Hospitality
+947,13,76,630.03,116,1,33,Online,Manufacturing
+948,7,10,11179.48,44,7,45,Phone,Construction
+949,3,9,178.77,14,8,27,Sales rep,Construction
+950,15,58,1215.93,68,8,27,Online,Manufacturing
+951,1,4,420.51,7,28,24,Online,Retail
+952,4,6,459.57,24,22,20,Sales rep,Retail
+953,11,55,945.81,90,5,28,Online,Manufacturing
+954,3,6,406.6,13,6,37,Sales rep,Hospitality
+955,3,11,1733.66,22,63,46,Online,Construction
+956,12,6,24681.86,37,39,51,Online,Construction
+957,7,4,11394.83,51,6,46,Online,Construction
+958,6,21,8528.7,51,7,43,Sales rep,Retail
+959,8,65,639.65,65,37,34,Online,Manufacturing
+960,10,48,470.94,103,23,36,Online,Manufacturing
+961,8,36,700.5,61,3,33,Online,Retail
+962,3,15,1414.97,45,80,41,Online,Retail
+963,11,8,7321.25,39,40,57,Online,Hospitality
+964,11,58,726.54,72,8,28,Sales rep,Manufacturing
+965,19,51,903.87,99,1,23,Sales rep,Manufacturing
+966,5,10,1500.38,36,47,49,Phone,Hospitality
+967,7,45,773.96,117,18,35,Online,Manufacturing
+968,5,8,893.47,6,17,30,Online,Retail
+969,11,6,17753.91,27,5,47,Online,Construction
+970,1,4,563.97,5,10,19,Phone,Retail
+971,3,34,1929.45,24,55,40,Online,Retail
+972,10,28,598.23,115,3,36,Online,Manufacturing
+973,14,42,1470.63,119,17,32,Phone,Manufacturing
+974,3,5,335.12,14,5,41,Online,Hospitality
+975,4,28,1998.62,20,71,41,Sales rep,Manufacturing
+976,14,40,295.21,45,15,26,Online,Manufacturing
+977,8,50,773.93,138,16,30,Online,Retail
+978,20,34,980.3,108,2,13,Sales rep,Manufacturing
+979,2,10,557.63,11,17,38,Phone,Retail
+980,12,4,9796.61,35,34,41,Sales rep,Construction
+981,7,35,2172.85,27,56,19,Phone,Hospitality
+982,9,57,922.86,83,17,40,Phone,Manufacturing
+983,7,39,383.34,49,13,26,Sales rep,Hospitality
+984,12,36,784.03,102,5,34,Online,Manufacturing
+985,14,27,684.86,74,9,30,Online,Manufacturing
+986,4,14,1389.03,39,56,36,Phone,Hospitality
+987,15,6,10646.17,44,24,57,Phone,Construction
+988,4,17,1774.21,16,66,40,Sales rep,Hospitality
+989,10,5,8126.6,17,10,46,Online,Retail
+990,5,4,772.99,17,24,40,Online,Construction
+991,14,49,1088.3,83,18,24,Sales rep,Construction
+992,7,8,20110.62,51,15,55,Online,Construction
+993,2,6,263.13,3,7,38,Sales rep,Hospitality
+994,4,8,8160.48,49,25,49,Sales rep,Construction
+995,11,29,1193.97,99,4,23,Sales rep,Construction
+996,10,50,434.74,94,1,36,Sales rep,Construction
+997,11,52,821.42,97,32,33,Phone,Hospitality
+998,7,23,1410.31,114,8,35,Sales rep,Hospitality
+999,4,40,3004.37,22,68,40,Online,Hospitality
+1000,9,8,5536.34,38,10,48,Phone,Construction
